@@ -1,0 +1,54 @@
+{
+  "n_total": 270,
+  "per_split": {
+    "train": 153,
+    "val": 27,
+    "test": 90
+  },
+  "per_split_category": {
+    "train": {
+      "Avaria técnica": 17,
+      "Cancelamento": 17,
+      "Dados pessoais": 17,
+      "Faturação": 17,
+      "Fora de âmbito": 17,
+      "Portabilidade": 17,
+      "Reclamação": 17,
+      "Roaming": 17,
+      "Tarifários": 17
+    },
+    "val": {
+      "Avaria técnica": 3,
+      "Cancelamento": 3,
+      "Dados pessoais": 3,
+      "Faturação": 3,
+      "Fora de âmbito": 3,
+      "Portabilidade": 3,
+      "Reclamação": 3,
+      "Roaming": 3,
+      "Tarifários": 3
+    },
+    "test": {
+      "Avaria técnica": 10,
+      "Cancelamento": 10,
+      "Dados pessoais": 10,
+      "Faturação": 10,
+      "Fora de âmbito": 10,
+      "Portabilidade": 10,
+      "Reclamação": 10,
+      "Roaming": 10,
+      "Tarifários": 10
+    }
+  },
+  "n_near_duplicate_groups": 270,
+  "dup_threshold": 0.9,
+  "test_nearest_train_cosine": {
+    "mean": 0.6167132258415222,
+    "max": 0.8571894764900208,
+    "p90": 0.7366623878479004,
+    "n_above_threshold": 0
+  },
+  "avg_words_request": 9.181481481481482,
+  "avg_words_answer": 25.166666666666668,
+  "avg_key_facts": 2.477777777777778
+}

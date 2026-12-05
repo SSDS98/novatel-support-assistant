@@ -1,0 +1,10 @@
+# Ambiente Python (4,8 GB) — reinstalar com requirements.txt
+.venv/
+__pycache__/
+*.pyc
+
+# Ficheiros temporários do Excel / sistema
+~$*
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini

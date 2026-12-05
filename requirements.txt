@@ -1,0 +1,18 @@
+accelerate==1.16.0
+bert-score==0.3.13
+datasets==5.2.0
+matplotlib==3.11.2
+numpy==2.5.5
+ollama==0.6.3
+openpyxl==3.1.5
+pandas==3.1.1
+peft==0.22.0
+rouge_score==0.1.2
+sacrebleu==2.6.0
+scikit-learn==1.9.1
+scipy==1.18.1
+sentence-transformers==6.3.0
+tabulate==0.10.0
+torch>=2.4  # local run used 2.15.0+xpu (Intel Arc); on Colab use the preinstalled CUDA build
+bitsandbytes; platform_system=="Linux"  # QLoRA path only
+transformers==5.24.1

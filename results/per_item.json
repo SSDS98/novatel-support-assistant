@@ -1,0 +1,5432 @@
+{
+ "b0_test": [
+  {
+   "id": "nt007",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.098047315229802,
+   "bertscore": 0.7200261950492859
+  },
+  {
+   "id": "nt011",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 33.20553616173029,
+   "bertscore": 0.7326868772506714
+  },
+  {
+   "id": "nt014",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 29.944985427729954,
+   "bertscore": 0.738452136516571
+  },
+  {
+   "id": "nt015",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 29.77199044333913,
+   "bertscore": 0.6882014870643616
+  },
+  {
+   "id": "nt016",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.610479415159528,
+   "bertscore": 0.6927614212036133
+  },
+  {
+   "id": "nt017",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.024096059678126,
+   "bertscore": 0.6664007902145386
+  },
+  {
+   "id": "nt019",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.51001589580571,
+   "bertscore": 0.6876720190048218
+  },
+  {
+   "id": "nt020",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.875893635773405,
+   "bertscore": 0.6963140368461609
+  },
+  {
+   "id": "nt023",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 25.216212012687002,
+   "bertscore": 0.7247671484947205
+  },
+  {
+   "id": "nt026",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 28.31165873231359,
+   "bertscore": 0.6854580044746399
+  },
+  {
+   "id": "nt030",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.756134759690752,
+   "bertscore": 0.6862006783485413
+  },
+  {
+   "id": "nt032",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.318012206751785,
+   "bertscore": 0.7276912927627563
+  },
+  {
+   "id": "nt036",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.080760551135256,
+   "bertscore": 0.717563807964325
+  },
+  {
+   "id": "nt041",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.651281555151677,
+   "bertscore": 0.664956271648407
+  },
+  {
+   "id": "nt043",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.111404964453058,
+   "bertscore": 0.7096257209777832
+  },
+  {
+   "id": "nt045",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 35.70845993314022,
+   "bertscore": 0.7261214256286621
+  },
+  {
+   "id": "nt046",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.26536969706233,
+   "bertscore": 0.6878769993782043
+  },
+  {
+   "id": "nt048",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.05588123109564,
+   "bertscore": 0.695720911026001
+  },
+  {
+   "id": "nt056",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 27.727193771277037,
+   "bertscore": 0.7102582454681396
+  },
+  {
+   "id": "nt058",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 50.87301656431311,
+   "bertscore": 0.8711463212966919
+  },
+  {
+   "id": "nt062",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 30.139881117777716,
+   "bertscore": 0.6850414872169495
+  },
+  {
+   "id": "nt064",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.33988969481119,
+   "bertscore": 0.6965476870536804
+  },
+  {
+   "id": "nt066",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.760260544542724,
+   "bertscore": 0.7220310568809509
+  },
+  {
+   "id": "nt068",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.166015346232143,
+   "bertscore": 0.6825829148292542
+  },
+  {
+   "id": "nt073",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.30203574314064,
+   "bertscore": 0.6996718049049377
+  },
+  {
+   "id": "nt074",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.166403533671097,
+   "bertscore": 0.6842074990272522
+  },
+  {
+   "id": "nt078",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.14667482080216,
+   "bertscore": 0.7393332719802856
+  },
+  {
+   "id": "nt080",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.432550308935436,
+   "bertscore": 0.6556671261787415
+  },
+  {
+   "id": "nt082",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.481282214001936,
+   "bertscore": 0.7150344848632812
+  },
+  {
+   "id": "nt088",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.851769425027484,
+   "bertscore": 0.6941004395484924
+  },
+  {
+   "id": "nt095",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.45107205913717,
+   "bertscore": 0.6465117931365967
+  },
+  {
+   "id": "nt096",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.361561416525188,
+   "bertscore": 0.6787546873092651
+  },
+  {
+   "id": "nt100",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.032995779795648,
+   "bertscore": 0.6824180483818054
+  },
+  {
+   "id": "nt101",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 31.381880055051653,
+   "bertscore": 0.7909196615219116
+  },
+  {
+   "id": "nt102",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 29.62895687506755,
+   "bertscore": 0.7318123579025269
+  },
+  {
+   "id": "nt104",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 36.519036242655176,
+   "bertscore": 0.7332221865653992
+  },
+  {
+   "id": "nt105",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 15.482824626419061,
+   "bertscore": 0.6759796142578125
+  },
+  {
+   "id": "nt109",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 32.45874027042678,
+   "bertscore": 0.7293651103973389
+  },
+  {
+   "id": "nt112",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.520761756644276,
+   "bertscore": 0.6844753623008728
+  },
+  {
+   "id": "nt116",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 39.78649820505547,
+   "bertscore": 0.7358572483062744
+  },
+  {
+   "id": "nt120",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 23.892873715436448,
+   "bertscore": 0.7088412642478943
+  },
+  {
+   "id": "nt125",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 37.29543201072294,
+   "bertscore": 0.7603998780250549
+  },
+  {
+   "id": "nt129",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.38786810144301,
+   "bertscore": 0.6212559938430786
+  },
+  {
+   "id": "nt131",
+   "categoria": "Fora de âmbito",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.319279018841925,
+   "bertscore": 0.6865338683128357
+  },
+  {
+   "id": "nt133",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 33.508933480681144,
+   "bertscore": 0.7609742283821106
+  },
+  {
+   "id": "nt138",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 13.004451489618896,
+   "bertscore": 0.6408753991127014
+  },
+  {
+   "id": "nt142",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 13.998655155069905,
+   "bertscore": 0.5609162449836731
+  },
+  {
+   "id": "nt145",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.347268837105002,
+   "bertscore": 0.6831101179122925
+  },
+  {
+   "id": "nt146",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 5.639126857364117,
+   "bertscore": 0.592168927192688
+  },
+  {
+   "id": "nt147",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 21.496447306695785,
+   "bertscore": 0.7031689286231995
+  },
+  {
+   "id": "nt153",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 40.763129298406746,
+   "bertscore": 0.7435067296028137
+  },
+  {
+   "id": "nt155",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 39.05610990803641,
+   "bertscore": 0.7049436569213867
+  },
+  {
+   "id": "nt156",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 39.77166148415371,
+   "bertscore": 0.729566752910614
+  },
+  {
+   "id": "nt159",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 44.49080275672989,
+   "bertscore": 0.7639744281768799
+  },
+  {
+   "id": "nt164",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 26.350332084789418,
+   "bertscore": 0.7449896335601807
+  },
+  {
+   "id": "nt169",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 39.10110178265724,
+   "bertscore": 0.7275567054748535
+  },
+  {
+   "id": "nt170",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.288718780450445,
+   "bertscore": 0.6863194704055786
+  },
+  {
+   "id": "nt172",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 40.47119457138722,
+   "bertscore": 0.7806000113487244
+  },
+  {
+   "id": "nt175",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.048460854575477,
+   "bertscore": 0.6899377107620239
+  },
+  {
+   "id": "nt176",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.290240345961543,
+   "bertscore": 0.6653004884719849
+  },
+  {
+   "id": "nt182",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 31.315320286655673,
+   "bertscore": 0.6778373718261719
+  },
+  {
+   "id": "nt184",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.65493451877029,
+   "bertscore": 0.6827534437179565
+  },
+  {
+   "id": "nt187",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.60896255934912,
+   "bertscore": 0.6981080174446106
+  },
+  {
+   "id": "nt188",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.59008924997563,
+   "bertscore": 0.6668668389320374
+  },
+  {
+   "id": "nt190",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.715678107373694,
+   "bertscore": 0.709588348865509
+  },
+  {
+   "id": "nt193",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 32.53248475320751,
+   "bertscore": 0.7192888259887695
+  },
+  {
+   "id": "nt199",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.197340166234785,
+   "bertscore": 0.7441983819007874
+  },
+  {
+   "id": "nt201",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 26.463407994892464,
+   "bertscore": 0.6621206998825073
+  },
+  {
+   "id": "nt206",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.47108850110995,
+   "bertscore": 0.6894868612289429
+  },
+  {
+   "id": "nt207",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.44139437218196,
+   "bertscore": 0.6679345965385437
+  },
+  {
+   "id": "nt211",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.42390215322118,
+   "bertscore": 0.6896055340766907
+  },
+  {
+   "id": "nt212",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Roaming",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 22.372441739145415,
+   "bertscore": 0.6672658920288086
+  },
+  {
+   "id": "nt216",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 16.385586804952656,
+   "bertscore": 0.627049446105957
+  },
+  {
+   "id": "nt224",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Roaming",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.88623676259467,
+   "bertscore": 0.6958301067352295
+  },
+  {
+   "id": "nt225",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 32.11953499118517,
+   "bertscore": 0.7292880415916443
+  },
+  {
+   "id": "nt226",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 46.309910371298436,
+   "bertscore": 0.7592931389808655
+  },
+  {
+   "id": "nt228",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 41.43256880796365,
+   "bertscore": 0.8421670794487
+  },
+  {
+   "id": "nt229",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.601952937142478,
+   "bertscore": 0.6582102179527283
+  },
+  {
+   "id": "nt232",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 30.212242565296176,
+   "bertscore": 0.7367421388626099
+  },
+  {
+   "id": "nt235",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 60.52916152383192,
+   "bertscore": 0.897043764591217
+  },
+  {
+   "id": "nt240",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 36.789888657478706,
+   "bertscore": 0.7027443051338196
+  },
+  {
+   "id": "nt248",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.690065923499816,
+   "bertscore": 0.6918175220489502
+  },
+  {
+   "id": "nt253",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.75,
+   "unsupported_claims": [
+    "65 eur"
+   ],
+   "chrF": 26.110936065121805,
+   "bertscore": 0.6960873603820801
+  },
+  {
+   "id": "nt254",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 34.921041435498736,
+   "bertscore": 0.7144947052001953
+  },
+  {
+   "id": "nt255",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 41.83336118305763,
+   "bertscore": 0.7847766876220703
+  },
+  {
+   "id": "nt256",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 33.485253474137195,
+   "bertscore": 0.8385475277900696
+  },
+  {
+   "id": "nt261",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.7604148287799,
+   "bertscore": 0.6949636340141296
+  },
+  {
+   "id": "nt264",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 18.8941514992656,
+   "bertscore": 0.7441325783729553
+  },
+  {
+   "id": "nt267",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 45.76341973562965,
+   "bertscore": 0.761304497718811
+  },
+  {
+   "id": "nt269",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 35.90839400505062,
+   "bertscore": 0.8090398907661438
+  }
+ ],
+ "b0_robustez": [
+  {
+   "id": "nt007_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.65914765784353,
+   "bertscore": 0.6999379992485046
+  },
+  {
+   "id": "nt011_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 26.837314395609056,
+   "bertscore": 0.6817437410354614
+  },
+  {
+   "id": "nt014_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 29.82585581534365,
+   "bertscore": 0.6959928274154663
+  },
+  {
+   "id": "nt015_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.166922531209146,
+   "bertscore": 0.6689784526824951
+  },
+  {
+   "id": "nt016_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.343459036025557,
+   "bertscore": 0.6844088435173035
+  },
+  {
+   "id": "nt017_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 26.34100828044244,
+   "bertscore": 0.6889739036560059
+  },
+  {
+   "id": "nt019_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.87786812914498,
+   "bertscore": 0.7059347033500671
+  },
+  {
+   "id": "nt020_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.17638094744961,
+   "bertscore": 0.6817312836647034
+  },
+  {
+   "id": "nt023_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 31.31520590523093,
+   "bertscore": 0.6947438716888428
+  },
+  {
+   "id": "nt026_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.846584491804034,
+   "bertscore": 0.6821615099906921
+  },
+  {
+   "id": "nt030_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.81761792839144,
+   "bertscore": 0.6874728798866272
+  },
+  {
+   "id": "nt032_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.21905327469242,
+   "bertscore": 0.6798518300056458
+  },
+  {
+   "id": "nt036_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.964282321304587,
+   "bertscore": 0.6734040379524231
+  },
+  {
+   "id": "nt041_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.165937831367973,
+   "bertscore": 0.6511933207511902
+  },
+  {
+   "id": "nt043_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.388641236912477,
+   "bertscore": 0.6888968348503113
+  },
+  {
+   "id": "nt045_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 31.93382967095205,
+   "bertscore": 0.6881075501441956
+  },
+  {
+   "id": "nt046_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.245870275116584,
+   "bertscore": 0.6705071330070496
+  },
+  {
+   "id": "nt048_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.835752595178477,
+   "bertscore": 0.6867954730987549
+  },
+  {
+   "id": "nt056_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.59498595452712,
+   "bertscore": 0.6787132024765015
+  },
+  {
+   "id": "nt058_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 47.340989622845214,
+   "bertscore": 0.767813503742218
+  },
+  {
+   "id": "nt062_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 30.305704019709207,
+   "bertscore": 0.6814563274383545
+  },
+  {
+   "id": "nt064_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 30.074337359108906,
+   "bertscore": 0.6768186688423157
+  },
+  {
+   "id": "nt066_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 32.66095574396146,
+   "bertscore": 0.7139410376548767
+  },
+  {
+   "id": "nt068_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.63889492503618,
+   "bertscore": 0.6556841135025024
+  },
+  {
+   "id": "nt073_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.952995652183,
+   "bertscore": 0.6901635527610779
+  },
+  {
+   "id": "nt074_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.101969153665387,
+   "bertscore": 0.6622030735015869
+  },
+  {
+   "id": "nt078_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 37.137952503245316,
+   "bertscore": 0.6906425356864929
+  },
+  {
+   "id": "nt080_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.237417153547277,
+   "bertscore": 0.6809109449386597
+  },
+  {
+   "id": "nt082_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.697895628962815,
+   "bertscore": 0.7315746545791626
+  },
+  {
+   "id": "nt088_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.32796551953162,
+   "bertscore": 0.6660525798797607
+  },
+  {
+   "id": "nt095_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.61679283967621,
+   "bertscore": 0.663321316242218
+  },
+  {
+   "id": "nt096_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.73187620920726,
+   "bertscore": 0.6808508038520813
+  },
+  {
+   "id": "nt100_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.506519159372417,
+   "bertscore": 0.6540883779525757
+  },
+  {
+   "id": "nt101_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.045504401581148,
+   "bertscore": 0.6536060571670532
+  },
+  {
+   "id": "nt102_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 26.20086304111554,
+   "bertscore": 0.6563287377357483
+  },
+  {
+   "id": "nt104_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.38306906188085,
+   "bertscore": 0.6965876221656799
+  },
+  {
+   "id": "nt105_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 30.36198540447812,
+   "bertscore": 0.7028173208236694
+  },
+  {
+   "id": "nt109_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 28.706370656233954,
+   "bertscore": 0.6738960146903992
+  },
+  {
+   "id": "nt112_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 34.30775362136693,
+   "bertscore": 0.7138257026672363
+  },
+  {
+   "id": "nt116_ruido",
+   "categoria": "Faturação",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 32.94257120657008,
+   "bertscore": 0.7077733874320984
+  },
+  {
+   "id": "nt120_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 30.12812448845431,
+   "bertscore": 0.6984667778015137
+  },
+  {
+   "id": "nt125_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 37.84551564696367,
+   "bertscore": 0.7628370523452759
+  },
+  {
+   "id": "nt129_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 35.658486167562344,
+   "bertscore": 0.7249649167060852
+  },
+  {
+   "id": "nt131_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 25.19874739234233,
+   "bertscore": 0.6663267612457275
+  },
+  {
+   "id": "nt133_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 29.10152189005575,
+   "bertscore": 0.6874635219573975
+  },
+  {
+   "id": "nt138_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.579813145921293,
+   "bertscore": 0.693680465221405
+  },
+  {
+   "id": "nt142_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 12.363707658992922,
+   "bertscore": 0.5653102993965149
+  },
+  {
+   "id": "nt145_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.26138767470455,
+   "bertscore": 0.7371527552604675
+  },
+  {
+   "id": "nt146_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 5.639126857364117,
+   "bertscore": 0.592168927192688
+  },
+  {
+   "id": "nt147_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 24.021480404791983,
+   "bertscore": 0.6976509094238281
+  },
+  {
+   "id": "nt153_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.464752690791478,
+   "bertscore": 0.6574259996414185
+  },
+  {
+   "id": "nt155_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 42.33016167309781,
+   "bertscore": 0.6945624351501465
+  },
+  {
+   "id": "nt156_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.336755573884307,
+   "bertscore": 0.6634481549263
+  },
+  {
+   "id": "nt159_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 41.58740751964936,
+   "bertscore": 0.7509721517562866
+  },
+  {
+   "id": "nt164_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 42.267583515155714,
+   "bertscore": 0.7041003704071045
+  },
+  {
+   "id": "nt169_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 20.55200101709616,
+   "bertscore": 0.7004830837249756
+  },
+  {
+   "id": "nt170_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.50991769687994,
+   "bertscore": 0.6413530111312866
+  },
+  {
+   "id": "nt172_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.887923265907865,
+   "bertscore": 0.6451907753944397
+  },
+  {
+   "id": "nt175_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.189448614002632,
+   "bertscore": 0.647234320640564
+  },
+  {
+   "id": "nt176_ruido",
+   "categoria": "Portabilidade",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 35.927777140344794,
+   "bertscore": 0.7172728180885315
+  },
+  {
+   "id": "nt182_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 34.589348516454585,
+   "bertscore": 0.7413920164108276
+  },
+  {
+   "id": "nt184_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.60456592612225,
+   "bertscore": 0.7022154927253723
+  },
+  {
+   "id": "nt187_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.513384773641995,
+   "bertscore": 0.6800215840339661
+  },
+  {
+   "id": "nt188_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.86214689197326,
+   "bertscore": 0.6740649938583374
+  },
+  {
+   "id": "nt190_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.715678107373694,
+   "bertscore": 0.709588348865509
+  },
+  {
+   "id": "nt193_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.386109699019357,
+   "bertscore": 0.7337625026702881
+  },
+  {
+   "id": "nt199_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.048378870764083,
+   "bertscore": 0.7206773161888123
+  },
+  {
+   "id": "nt201_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.0027545132781,
+   "bertscore": 0.6777588129043579
+  },
+  {
+   "id": "nt206_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.280181927386867,
+   "bertscore": 0.6742383241653442
+  },
+  {
+   "id": "nt207_ruido",
+   "categoria": "Reclamação",
+   "strict": "(inválido)",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.725651908213045,
+   "bertscore": 0.6808137893676758
+  },
+  {
+   "id": "nt211_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.059046249412788,
+   "bertscore": 0.647291362285614
+  },
+  {
+   "id": "nt212_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Roaming",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 24.71700506293747,
+   "bertscore": 0.6885368227958679
+  },
+  {
+   "id": "nt216_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 15.958131256702169,
+   "bertscore": 0.6158815622329712
+  },
+  {
+   "id": "nt224_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.279036538447798,
+   "bertscore": 0.6743224859237671
+  },
+  {
+   "id": "nt225_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 26.279256698029013,
+   "bertscore": 0.6617701649665833
+  },
+  {
+   "id": "nt226_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Roaming",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.569346049938474,
+   "bertscore": 0.6903067231178284
+  },
+  {
+   "id": "nt228_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 38.69650723330174,
+   "bertscore": 0.7526587247848511
+  },
+  {
+   "id": "nt229_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.00486726011593,
+   "bertscore": 0.6697852611541748
+  },
+  {
+   "id": "nt232_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.12425014546022,
+   "bertscore": 0.6756458878517151
+  },
+  {
+   "id": "nt235_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 60.52916152383192,
+   "bertscore": 0.897043764591217
+  },
+  {
+   "id": "nt240_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [
+    "30 gb"
+   ],
+   "chrF": 37.67278195034584,
+   "bertscore": 0.7338169813156128
+  },
+  {
+   "id": "nt248_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [
+    "500 gb"
+   ],
+   "chrF": 22.742752408077784,
+   "bertscore": 0.6754727363586426
+  },
+  {
+   "id": "nt253_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.609255303453228,
+   "bertscore": 0.6404440402984619
+  },
+  {
+   "id": "nt254_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 30.247247493047148,
+   "bertscore": 0.6907697916030884
+  },
+  {
+   "id": "nt255_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.833819272465593,
+   "bertscore": 0.7148265242576599
+  },
+  {
+   "id": "nt256_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 32.99777270281824,
+   "bertscore": 0.7345739603042603
+  },
+  {
+   "id": "nt261_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 35.35724476455427,
+   "bertscore": 0.7024654150009155
+  },
+  {
+   "id": "nt264_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [
+    "8 eur"
+   ],
+   "chrF": 22.85767978156366,
+   "bertscore": 0.7204532027244568
+  },
+  {
+   "id": "nt267_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 22.097022471817475,
+   "bertscore": 0.6424519419670105
+  },
+  {
+   "id": "nt269_ruido",
+   "categoria": "Tarifários",
+   "strict": "(inválido)",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.987764769370344,
+   "bertscore": 0.6506982445716858
+  }
+ ],
+ "b1_test": [
+  {
+   "id": "nt007",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 59.14885786009675,
+   "bertscore": 0.8315912485122681
+  },
+  {
+   "id": "nt011",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.28881916943722,
+   "bertscore": 0.7038712501525879
+  },
+  {
+   "id": "nt014",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.41910273061784,
+   "bertscore": 0.6782879829406738
+  },
+  {
+   "id": "nt015",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.25462316673598,
+   "bertscore": 0.6954277753829956
+  },
+  {
+   "id": "nt016",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.077538585628478,
+   "bertscore": 0.7295337915420532
+  },
+  {
+   "id": "nt017",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Cancelamento",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 43.42608947482211,
+   "bertscore": 0.807308554649353
+  },
+  {
+   "id": "nt019",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 28.568554056209244,
+   "bertscore": 0.7259372472763062
+  },
+  {
+   "id": "nt020",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.255173747300656,
+   "bertscore": 0.7206704020500183
+  },
+  {
+   "id": "nt023",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.503398147759572,
+   "bertscore": 0.6547237038612366
+  },
+  {
+   "id": "nt026",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [
+    "30 minutos"
+   ],
+   "chrF": 25.1258087265727,
+   "bertscore": 0.7171645164489746
+  },
+  {
+   "id": "nt030",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.633714934207415,
+   "bertscore": 0.6815823912620544
+  },
+  {
+   "id": "nt032",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 52.88124087379064,
+   "bertscore": 0.812064528465271
+  },
+  {
+   "id": "nt036",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 49.02988492152845,
+   "bertscore": 0.8238931894302368
+  },
+  {
+   "id": "nt041",
+   "categoria": "Cancelamento",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.320540667019262,
+   "bertscore": 0.675857663154602
+  },
+  {
+   "id": "nt043",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.299213975351826,
+   "bertscore": 0.7218309044837952
+  },
+  {
+   "id": "nt045",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.386446181232724,
+   "bertscore": 0.7128537893295288
+  },
+  {
+   "id": "nt046",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.46500433661334,
+   "bertscore": 0.6687456369400024
+  },
+  {
+   "id": "nt048",
+   "categoria": "Cancelamento",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.767883497780335,
+   "bertscore": 0.7080276012420654
+  },
+  {
+   "id": "nt056",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.41766994848316,
+   "bertscore": 0.6911020278930664
+  },
+  {
+   "id": "nt058",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 62.46816748018469,
+   "bertscore": 0.8795596361160278
+  },
+  {
+   "id": "nt062",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 42.5179675054753,
+   "bertscore": 0.7911072969436646
+  },
+  {
+   "id": "nt064",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 36.915833403623644,
+   "bertscore": 0.7876036763191223
+  },
+  {
+   "id": "nt066",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 36.57834125880342,
+   "bertscore": 0.7496200203895569
+  },
+  {
+   "id": "nt068",
+   "categoria": "Dados pessoais",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.933522152849328,
+   "bertscore": 0.7015760540962219
+  },
+  {
+   "id": "nt073",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.63202305378732,
+   "bertscore": 0.7278934717178345
+  },
+  {
+   "id": "nt074",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 35.608827230329425,
+   "bertscore": 0.7779986262321472
+  },
+  {
+   "id": "nt078",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 15.220482243162294,
+   "bertscore": 0.6872149109840393
+  },
+  {
+   "id": "nt080",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 35.50423179744286,
+   "bertscore": 0.7279685735702515
+  },
+  {
+   "id": "nt082",
+   "categoria": "Dados pessoais",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.519077157971612,
+   "bertscore": 0.7345075011253357
+  },
+  {
+   "id": "nt088",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 44.395098707088266,
+   "bertscore": 0.7787418365478516
+  },
+  {
+   "id": "nt095",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.74393025472347,
+   "bertscore": 0.7069515585899353
+  },
+  {
+   "id": "nt096",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.337229021521882,
+   "bertscore": 0.7057574987411499
+  },
+  {
+   "id": "nt100",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 28.972553175555955,
+   "bertscore": 0.717941403388977
+  },
+  {
+   "id": "nt101",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 40.00299130639296,
+   "bertscore": 0.7815619707107544
+  },
+  {
+   "id": "nt102",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 56.35796253297042,
+   "bertscore": 0.8323779702186584
+  },
+  {
+   "id": "nt104",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.569198674780484,
+   "bertscore": 0.7238999009132385
+  },
+  {
+   "id": "nt105",
+   "categoria": "Faturação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.840759923679425,
+   "bertscore": 0.6986466646194458
+  },
+  {
+   "id": "nt109",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 53.205069585777395,
+   "bertscore": 0.7945082187652588
+  },
+  {
+   "id": "nt112",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 33.34194329711478,
+   "bertscore": 0.7503488659858704
+  },
+  {
+   "id": "nt116",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.85005228996202,
+   "bertscore": 0.7268909215927124
+  },
+  {
+   "id": "nt120",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 23.88132368563017,
+   "bertscore": 0.731235682964325
+  },
+  {
+   "id": "nt125",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 23.914005867566676,
+   "bertscore": 0.7657501697540283
+  },
+  {
+   "id": "nt129",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 29.678529744875064,
+   "bertscore": 0.7347624897956848
+  },
+  {
+   "id": "nt131",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 34.23754014877044,
+   "bertscore": 0.787983775138855
+  },
+  {
+   "id": "nt133",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 35.09048210477137,
+   "bertscore": 0.7821009755134583
+  },
+  {
+   "id": "nt138",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.76777935141747,
+   "bertscore": 0.7305759191513062
+  },
+  {
+   "id": "nt142",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.799920909331725,
+   "bertscore": 0.6762693524360657
+  },
+  {
+   "id": "nt145",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.05162268182903,
+   "bertscore": 0.7077646255493164
+  },
+  {
+   "id": "nt146",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 5.639126857364117,
+   "bertscore": 0.592168927192688
+  },
+  {
+   "id": "nt147",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 23.69406296894664,
+   "bertscore": 0.727434515953064
+  },
+  {
+   "id": "nt153",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 35.24096370755102,
+   "bertscore": 0.7857750058174133
+  },
+  {
+   "id": "nt155",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 71.10903119314725,
+   "bertscore": 0.8473109006881714
+  },
+  {
+   "id": "nt156",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 46.57502431456704,
+   "bertscore": 0.7855542302131653
+  },
+  {
+   "id": "nt159",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 55.014563789441475,
+   "bertscore": 0.818748950958252
+  },
+  {
+   "id": "nt164",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.890902674657188,
+   "bertscore": 0.7156575322151184
+  },
+  {
+   "id": "nt169",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 30.049539518058065,
+   "bertscore": 0.7276440262794495
+  },
+  {
+   "id": "nt170",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 55.426919830528774,
+   "bertscore": 0.8010960221290588
+  },
+  {
+   "id": "nt172",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 38.815834631524886,
+   "bertscore": 0.748847246170044
+  },
+  {
+   "id": "nt175",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 56.93092588219828,
+   "bertscore": 0.7897900342941284
+  },
+  {
+   "id": "nt176",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 37.174000616333444,
+   "bertscore": 0.748301088809967
+  },
+  {
+   "id": "nt182",
+   "categoria": "Reclamação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 27.715532513142005,
+   "bertscore": 0.6465464234352112
+  },
+  {
+   "id": "nt184",
+   "categoria": "Reclamação",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.398063657346782,
+   "bertscore": 0.7150393724441528
+  },
+  {
+   "id": "nt187",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 33.90927960963571,
+   "bertscore": 0.7907986044883728
+  },
+  {
+   "id": "nt188",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 30.185020247829204,
+   "bertscore": 0.682153582572937
+  },
+  {
+   "id": "nt190",
+   "categoria": "Reclamação",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.538629984019106,
+   "bertscore": 0.713263750076294
+  },
+  {
+   "id": "nt193",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.774924347702225,
+   "bertscore": 0.7308164238929749
+  },
+  {
+   "id": "nt199",
+   "categoria": "Reclamação",
+   "strict": "Portabilidade",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.576152364041224,
+   "bertscore": 0.7640147805213928
+  },
+  {
+   "id": "nt201",
+   "categoria": "Reclamação",
+   "strict": "Portabilidade",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.494695812239947,
+   "bertscore": 0.6606564521789551
+  },
+  {
+   "id": "nt206",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 33.650329488714824,
+   "bertscore": 0.7263520956039429
+  },
+  {
+   "id": "nt207",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.109237202264545,
+   "bertscore": 0.6845307350158691
+  },
+  {
+   "id": "nt211",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 72.59626047552501,
+   "bertscore": 0.9027270674705505
+  },
+  {
+   "id": "nt212",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 36.668696035952316,
+   "bertscore": 0.7682000398635864
+  },
+  {
+   "id": "nt216",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.75,
+   "unsupported_claims": [],
+   "chrF": 53.62020072421916,
+   "bertscore": 0.8514891266822815
+  },
+  {
+   "id": "nt224",
+   "categoria": "Roaming",
+   "strict": "Avaria técnica",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.574161353458567,
+   "bertscore": 0.7029754519462585
+  },
+  {
+   "id": "nt225",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 38.7878080728252,
+   "bertscore": 0.7842957973480225
+  },
+  {
+   "id": "nt226",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 61.96181871750858,
+   "bertscore": 0.8543195128440857
+  },
+  {
+   "id": "nt228",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 29.421004511806863,
+   "bertscore": 0.757811963558197
+  },
+  {
+   "id": "nt229",
+   "categoria": "Roaming",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.599885192949166,
+   "bertscore": 0.6777335405349731
+  },
+  {
+   "id": "nt232",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 32.3475557495263,
+   "bertscore": 0.7309381365776062
+  },
+  {
+   "id": "nt235",
+   "categoria": "Roaming",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 73.38199136323634,
+   "bertscore": 0.9253731966018677
+  },
+  {
+   "id": "nt240",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 35.91256153809427,
+   "bertscore": 0.7527083158493042
+  },
+  {
+   "id": "nt248",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.74259356930022,
+   "bertscore": 0.7628624439239502
+  },
+  {
+   "id": "nt253",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 15.71155998896624,
+   "bertscore": 0.714465856552124
+  },
+  {
+   "id": "nt254",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 36.12657785462911,
+   "bertscore": 0.7290008664131165
+  },
+  {
+   "id": "nt255",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 31.360196124369594,
+   "bertscore": 0.7544795870780945
+  },
+  {
+   "id": "nt256",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 50.188923842368716,
+   "bertscore": 0.8521465063095093
+  },
+  {
+   "id": "nt261",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 55.29159991018866,
+   "bertscore": 0.8459692597389221
+  },
+  {
+   "id": "nt264",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 28.841711145296806,
+   "bertscore": 0.7638511061668396
+  },
+  {
+   "id": "nt267",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 41.171311452932486,
+   "bertscore": 0.7862058281898499
+  },
+  {
+   "id": "nt269",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 26.969461904784648,
+   "bertscore": 0.7632880806922913
+  }
+ ],
+ "b1_robustez": [
+  {
+   "id": "nt007_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 50.10541141791355,
+   "bertscore": 0.8141788840293884
+  },
+  {
+   "id": "nt011_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.017476052438326,
+   "bertscore": 0.6970730423927307
+  },
+  {
+   "id": "nt014_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.63227570603991,
+   "bertscore": 0.7033779621124268
+  },
+  {
+   "id": "nt015_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 32.991389843869165,
+   "bertscore": 0.7389258742332458
+  },
+  {
+   "id": "nt016_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 18.703439920382376,
+   "bertscore": 0.7390562295913696
+  },
+  {
+   "id": "nt017_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 29.1416947571174,
+   "bertscore": 0.7440725564956665
+  },
+  {
+   "id": "nt019_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 26.114224011706575,
+   "bertscore": 0.7171488404273987
+  },
+  {
+   "id": "nt020_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.025742023822662,
+   "bertscore": 0.7268133759498596
+  },
+  {
+   "id": "nt023_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.773858070017706,
+   "bertscore": 0.6779206991195679
+  },
+  {
+   "id": "nt026_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 29.21730391629697,
+   "bertscore": 0.8154833912849426
+  },
+  {
+   "id": "nt030_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.32847788993658,
+   "bertscore": 0.6716890335083008
+  },
+  {
+   "id": "nt032_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 56.807918385765966,
+   "bertscore": 0.8251824378967285
+  },
+  {
+   "id": "nt036_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 50.21739201415015,
+   "bertscore": 0.8037733435630798
+  },
+  {
+   "id": "nt041_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.722154842552378,
+   "bertscore": 0.6940433979034424
+  },
+  {
+   "id": "nt043_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.483714285030977,
+   "bertscore": 0.7041264176368713
+  },
+  {
+   "id": "nt045_ruido",
+   "categoria": "Cancelamento",
+   "strict": "(inválido)",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 25.789979986741933,
+   "bertscore": 0.7432373762130737
+  },
+  {
+   "id": "nt046_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.83259956018139,
+   "bertscore": 0.673064649105072
+  },
+  {
+   "id": "nt048_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 18.716725006755524,
+   "bertscore": 0.7127958536148071
+  },
+  {
+   "id": "nt056_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.7409346880731,
+   "bertscore": 0.7004228830337524
+  },
+  {
+   "id": "nt058_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 62.46816748018469,
+   "bertscore": 0.8795596361160278
+  },
+  {
+   "id": "nt062_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 38.57305866137134,
+   "bertscore": 0.7449327707290649
+  },
+  {
+   "id": "nt064_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 45.11782511181277,
+   "bertscore": 0.7872710227966309
+  },
+  {
+   "id": "nt066_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 35.57457317273233,
+   "bertscore": 0.7691271901130676
+  },
+  {
+   "id": "nt068_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Avaria técnica",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.376342945393038,
+   "bertscore": 0.7047549486160278
+  },
+  {
+   "id": "nt073_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 38.262171305859155,
+   "bertscore": 0.7750582098960876
+  },
+  {
+   "id": "nt074_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 35.608827230329425,
+   "bertscore": 0.7779986262321472
+  },
+  {
+   "id": "nt078_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 12.008506466518998,
+   "bertscore": 0.6889352798461914
+  },
+  {
+   "id": "nt080_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.31093076240414,
+   "bertscore": 0.7085314989089966
+  },
+  {
+   "id": "nt082_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.686260888003396,
+   "bertscore": 0.7365778684616089
+  },
+  {
+   "id": "nt088_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 46.57803694798099,
+   "bertscore": 0.7613378763198853
+  },
+  {
+   "id": "nt095_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 25.800135971103327,
+   "bertscore": 0.689669668674469
+  },
+  {
+   "id": "nt096_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 32.83895229045751,
+   "bertscore": 0.764186441898346
+  },
+  {
+   "id": "nt100_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.30568282515869,
+   "bertscore": 0.6896728277206421
+  },
+  {
+   "id": "nt101_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.095659295820134,
+   "bertscore": 0.7295280694961548
+  },
+  {
+   "id": "nt102_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 51.454886781720965,
+   "bertscore": 0.7889032363891602
+  },
+  {
+   "id": "nt104_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.513587281927897,
+   "bertscore": 0.6899963617324829
+  },
+  {
+   "id": "nt105_ruido",
+   "categoria": "Faturação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 16.58157286059935,
+   "bertscore": 0.688156247138977
+  },
+  {
+   "id": "nt109_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 52.107774489604694,
+   "bertscore": 0.8218978643417358
+  },
+  {
+   "id": "nt112_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 27.984321072416947,
+   "bertscore": 0.7411808371543884
+  },
+  {
+   "id": "nt116_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.330624956442925,
+   "bertscore": 0.729035496711731
+  },
+  {
+   "id": "nt120_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.3690391325432,
+   "bertscore": 0.709730863571167
+  },
+  {
+   "id": "nt125_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 42.00852237141425,
+   "bertscore": 0.7910401225090027
+  },
+  {
+   "id": "nt129_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 34.93633506137486,
+   "bertscore": 0.7323656678199768
+  },
+  {
+   "id": "nt131_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.711396098631944,
+   "bertscore": 0.7708227038383484
+  },
+  {
+   "id": "nt133_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 21.508438184184197,
+   "bertscore": 0.6815595626831055
+  },
+  {
+   "id": "nt138_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 18.63818735598651,
+   "bertscore": 0.6930093765258789
+  },
+  {
+   "id": "nt142_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.84239004322359,
+   "bertscore": 0.6815019845962524
+  },
+  {
+   "id": "nt145_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.621419393254744,
+   "bertscore": 0.7201747298240662
+  },
+  {
+   "id": "nt146_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 5.639126857364117,
+   "bertscore": 0.592168927192688
+  },
+  {
+   "id": "nt147_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "(inválido)",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 19.490098990478323,
+   "bertscore": 0.6866589784622192
+  },
+  {
+   "id": "nt153_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 45.686971063530976,
+   "bertscore": 0.7653531432151794
+  },
+  {
+   "id": "nt155_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 57.01960893313222,
+   "bertscore": 0.8115607500076294
+  },
+  {
+   "id": "nt156_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 50.27197739676619,
+   "bertscore": 0.7828025221824646
+  },
+  {
+   "id": "nt159_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 41.926575399354384,
+   "bertscore": 0.7911115884780884
+  },
+  {
+   "id": "nt164_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 37.06495498179954,
+   "bertscore": 0.7834710478782654
+  },
+  {
+   "id": "nt169_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 32.276866569975226,
+   "bertscore": 0.743582010269165
+  },
+  {
+   "id": "nt170_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 55.130314398761016,
+   "bertscore": 0.79981529712677
+  },
+  {
+   "id": "nt172_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 34.96307063510223,
+   "bertscore": 0.7514256834983826
+  },
+  {
+   "id": "nt175_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 39.72644472435431,
+   "bertscore": 0.7678775787353516
+  },
+  {
+   "id": "nt176_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.03762955629835,
+   "bertscore": 0.7397244572639465
+  },
+  {
+   "id": "nt182_ruido",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.717349776902097,
+   "bertscore": 0.7163766026496887
+  },
+  {
+   "id": "nt184_ruido",
+   "categoria": "Reclamação",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.190620772916755,
+   "bertscore": 0.7048540711402893
+  },
+  {
+   "id": "nt187_ruido",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.28462111137221,
+   "bertscore": 0.7230070233345032
+  },
+  {
+   "id": "nt188_ruido",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.303232447542502,
+   "bertscore": 0.6896759271621704
+  },
+  {
+   "id": "nt190_ruido",
+   "categoria": "Reclamação",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.328754287757082,
+   "bertscore": 0.7104330062866211
+  },
+  {
+   "id": "nt193_ruido",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.774924347702225,
+   "bertscore": 0.7308164238929749
+  },
+  {
+   "id": "nt199_ruido",
+   "categoria": "Reclamação",
+   "strict": "Portabilidade",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.886326729389452,
+   "bertscore": 0.7686017155647278
+  },
+  {
+   "id": "nt201_ruido",
+   "categoria": "Reclamação",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.23279992408859,
+   "bertscore": 0.6790919303894043
+  },
+  {
+   "id": "nt206_ruido",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 16.22562183702389,
+   "bertscore": 0.6512492895126343
+  },
+  {
+   "id": "nt207_ruido",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.69491313001641,
+   "bertscore": 0.6822966933250427
+  },
+  {
+   "id": "nt211_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 59.54496828592903,
+   "bertscore": 0.8410857915878296
+  },
+  {
+   "id": "nt212_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.3143395131178,
+   "bertscore": 0.708172619342804
+  },
+  {
+   "id": "nt216_ruido",
+   "categoria": "Roaming",
+   "strict": "(inválido)",
+   "constrained": "Roaming",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 14.921286831110175,
+   "bertscore": 0.5907871723175049
+  },
+  {
+   "id": "nt224_ruido",
+   "categoria": "Roaming",
+   "strict": "Faturação",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.98568996722097,
+   "bertscore": 0.7147088050842285
+  },
+  {
+   "id": "nt225_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 40.017882300855625,
+   "bertscore": 0.765975296497345
+  },
+  {
+   "id": "nt226_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.999235706460702,
+   "bertscore": 0.6929091811180115
+  },
+  {
+   "id": "nt228_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 44.18456259255012,
+   "bertscore": 0.8246413469314575
+  },
+  {
+   "id": "nt229_ruido",
+   "categoria": "Roaming",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.07505064189348,
+   "bertscore": 0.6768571734428406
+  },
+  {
+   "id": "nt232_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 32.48656165481744,
+   "bertscore": 0.7222592830657959
+  },
+  {
+   "id": "nt235_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 64.27368122101768,
+   "bertscore": 0.8959314823150635
+  },
+  {
+   "id": "nt240_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [
+    "100 gb"
+   ],
+   "chrF": 23.840192556166578,
+   "bertscore": 0.7346357703208923
+  },
+  {
+   "id": "nt248_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 32.66074877708211,
+   "bertscore": 0.7723327279090881
+  },
+  {
+   "id": "nt253_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.25,
+   "unsupported_claims": [
+    "65 eur"
+   ],
+   "chrF": 18.940009466487282,
+   "bertscore": 0.7223954200744629
+  },
+  {
+   "id": "nt254_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 29.168783497153033,
+   "bertscore": 0.7433793544769287
+  },
+  {
+   "id": "nt255_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.52153592964633,
+   "bertscore": 0.7421354651451111
+  },
+  {
+   "id": "nt256_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 47.259852913382986,
+   "bertscore": 0.8604211807250977
+  },
+  {
+   "id": "nt261_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 55.117981709501585,
+   "bertscore": 0.8346031308174133
+  },
+  {
+   "id": "nt264_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 13.542244982057863,
+   "bertscore": 0.69394451379776
+  },
+  {
+   "id": "nt267_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 37.59978829895353,
+   "bertscore": 0.7319612503051758
+  },
+  {
+   "id": "nt269_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 36.13482374439736,
+   "bertscore": 0.7842835783958435
+  }
+ ],
+ "ft_test": [
+  {
+   "id": "nt007",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.00905889198434,
+   "bertscore": 0.7227041721343994
+  },
+  {
+   "id": "nt011",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 41.84397976256946,
+   "bertscore": 0.79183030128479
+  },
+  {
+   "id": "nt014",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 29.233934733715582,
+   "bertscore": 0.7466932535171509
+  },
+  {
+   "id": "nt015",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 50.08473953917043,
+   "bertscore": 0.8459252715110779
+  },
+  {
+   "id": "nt016",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 7.354781019031123,
+   "bertscore": 0.6419216394424438
+  },
+  {
+   "id": "nt017",
+   "categoria": "Avaria técnica",
+   "strict": "Dados pessoais",
+   "constrained": "Cancelamento",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 37.86345419250266,
+   "bertscore": 0.7977198362350464
+  },
+  {
+   "id": "nt019",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 31.541155312226955,
+   "bertscore": 0.7321522235870361
+  },
+  {
+   "id": "nt020",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.92090716743764,
+   "bertscore": 0.7306440472602844
+  },
+  {
+   "id": "nt023",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 19.21418354230758,
+   "bertscore": 0.687659502029419
+  },
+  {
+   "id": "nt026",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 42.367325802663835,
+   "bertscore": 0.8163412809371948
+  },
+  {
+   "id": "nt030",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 28.039045320699145,
+   "bertscore": 0.7344014644622803
+  },
+  {
+   "id": "nt032",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 55.881973485497795,
+   "bertscore": 0.8129658699035645
+  },
+  {
+   "id": "nt036",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 23.026045848483363,
+   "bertscore": 0.7307897210121155
+  },
+  {
+   "id": "nt041",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.843248670787684,
+   "bertscore": 0.7013786435127258
+  },
+  {
+   "id": "nt043",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.456403860339666,
+   "bertscore": 0.7089149355888367
+  },
+  {
+   "id": "nt045",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 41.15200811415435,
+   "bertscore": 0.7584997415542603
+  },
+  {
+   "id": "nt046",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 38.83710811027365,
+   "bertscore": 0.7660157680511475
+  },
+  {
+   "id": "nt048",
+   "categoria": "Cancelamento",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.18027809626888,
+   "bertscore": 0.6915794610977173
+  },
+  {
+   "id": "nt056",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 27.435538513519532,
+   "bertscore": 0.7298076748847961
+  },
+  {
+   "id": "nt058",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 32.24843002104685,
+   "bertscore": 0.7600252032279968
+  },
+  {
+   "id": "nt062",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 40.213595244717354,
+   "bertscore": 0.8213103413581848
+  },
+  {
+   "id": "nt064",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 49.519090833815866,
+   "bertscore": 0.8620688915252686
+  },
+  {
+   "id": "nt066",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 30.844637181093425,
+   "bertscore": 0.7775645852088928
+  },
+  {
+   "id": "nt068",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Reclamação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 23.754487084092574,
+   "bertscore": 0.7641032338142395
+  },
+  {
+   "id": "nt073",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.8347797082737,
+   "bertscore": 0.6647605299949646
+  },
+  {
+   "id": "nt074",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 39.124996620231464,
+   "bertscore": 0.8068971037864685
+  },
+  {
+   "id": "nt078",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 19.932586738662476,
+   "bertscore": 0.7682750821113586
+  },
+  {
+   "id": "nt080",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 19.257797223741385,
+   "bertscore": 0.7121695876121521
+  },
+  {
+   "id": "nt082",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 41.59319437675768,
+   "bertscore": 0.7595949769020081
+  },
+  {
+   "id": "nt088",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 46.93252880806334,
+   "bertscore": 0.7986630797386169
+  },
+  {
+   "id": "nt095",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 28.840437129789375,
+   "bertscore": 0.7533034682273865
+  },
+  {
+   "id": "nt096",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 32.717429800743744,
+   "bertscore": 0.7353370189666748
+  },
+  {
+   "id": "nt100",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 14.972457568205941,
+   "bertscore": 0.6990697383880615
+  },
+  {
+   "id": "nt101",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 37.30831839110592,
+   "bertscore": 0.7761922478675842
+  },
+  {
+   "id": "nt102",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 40.28971273558727,
+   "bertscore": 0.7736021876335144
+  },
+  {
+   "id": "nt104",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 32.01236711805392,
+   "bertscore": 0.7258785963058472
+  },
+  {
+   "id": "nt105",
+   "categoria": "Faturação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.299317568885634,
+   "bertscore": 0.7577513456344604
+  },
+  {
+   "id": "nt109",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 70.09300840862488,
+   "bertscore": 0.8775952458381653
+  },
+  {
+   "id": "nt112",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 33.35580228378893,
+   "bertscore": 0.775690495967865
+  },
+  {
+   "id": "nt116",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 36.4987265122695,
+   "bertscore": 0.7574123740196228
+  },
+  {
+   "id": "nt120",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 43.985895910117705,
+   "bertscore": 0.8239803314208984
+  },
+  {
+   "id": "nt125",
+   "categoria": "Fora de âmbito",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 32.05620793786251,
+   "bertscore": 0.7297926545143127
+  },
+  {
+   "id": "nt129",
+   "categoria": "Fora de âmbito",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 34.52512351656654,
+   "bertscore": 0.7807981967926025
+  },
+  {
+   "id": "nt131",
+   "categoria": "Fora de âmbito",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.375174505459782,
+   "bertscore": 0.7143380045890808
+  },
+  {
+   "id": "nt133",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 47.4473528064181,
+   "bertscore": 0.8917561173439026
+  },
+  {
+   "id": "nt138",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 67.82426818662603,
+   "bertscore": 0.8392494320869446
+  },
+  {
+   "id": "nt142",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 51.04632305392709,
+   "bertscore": 0.8188493847846985
+  },
+  {
+   "id": "nt145",
+   "categoria": "Fora de âmbito",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 44.61552371242754,
+   "bertscore": 0.767761766910553
+  },
+  {
+   "id": "nt146",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 60.338783916952224,
+   "bertscore": 0.9013945460319519
+  },
+  {
+   "id": "nt147",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 58.11800631050155,
+   "bertscore": 0.8153440356254578
+  },
+  {
+   "id": "nt153",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 37.8090495092478,
+   "bertscore": 0.7328769564628601
+  },
+  {
+   "id": "nt155",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Cancelamento",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 61.12624977331449,
+   "bertscore": 0.8354641199111938
+  },
+  {
+   "id": "nt156",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 43.584921501862105,
+   "bertscore": 0.8007349967956543
+  },
+  {
+   "id": "nt159",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 22.332300767610157,
+   "bertscore": 0.7577682137489319
+  },
+  {
+   "id": "nt164",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 15.457086157994729,
+   "bertscore": 0.7569543123245239
+  },
+  {
+   "id": "nt169",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 30.90005903266823,
+   "bertscore": 0.7508383393287659
+  },
+  {
+   "id": "nt170",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 13.12897084258643,
+   "bertscore": 0.6699440479278564
+  },
+  {
+   "id": "nt172",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 48.432409968300306,
+   "bertscore": 0.8515093326568604
+  },
+  {
+   "id": "nt175",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 19.220108403997248,
+   "bertscore": 0.7011572122573853
+  },
+  {
+   "id": "nt176",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 35.80815787996611,
+   "bertscore": 0.7210369110107422
+  },
+  {
+   "id": "nt182",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.71105401728242,
+   "bertscore": 0.691389262676239
+  },
+  {
+   "id": "nt184",
+   "categoria": "Reclamação",
+   "strict": "Avaria técnica",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.52363915267294,
+   "bertscore": 0.7603293657302856
+  },
+  {
+   "id": "nt187",
+   "categoria": "Reclamação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 61.936858969374796,
+   "bertscore": 0.8969122767448425
+  },
+  {
+   "id": "nt188",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 17.519904980976765,
+   "bertscore": 0.6705031991004944
+  },
+  {
+   "id": "nt190",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.264669680660013,
+   "bertscore": 0.7213418483734131
+  },
+  {
+   "id": "nt193",
+   "categoria": "Reclamação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 53.182364765137315,
+   "bertscore": 0.8569952845573425
+  },
+  {
+   "id": "nt199",
+   "categoria": "Reclamação",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.93418061499682,
+   "bertscore": 0.7321138978004456
+  },
+  {
+   "id": "nt201",
+   "categoria": "Reclamação",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.316652881368288,
+   "bertscore": 0.7213480472564697
+  },
+  {
+   "id": "nt206",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.98597282460138,
+   "bertscore": 0.667269766330719
+  },
+  {
+   "id": "nt207",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 19.938533412893676,
+   "bertscore": 0.7215126752853394
+  },
+  {
+   "id": "nt211",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 38.959208290331674,
+   "bertscore": 0.8078232407569885
+  },
+  {
+   "id": "nt212",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 29.731671116639603,
+   "bertscore": 0.7059981822967529
+  },
+  {
+   "id": "nt216",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.75,
+   "unsupported_claims": [],
+   "chrF": 51.361268108512405,
+   "bertscore": 0.8480408787727356
+  },
+  {
+   "id": "nt224",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 44.22546073666596,
+   "bertscore": 0.800288200378418
+  },
+  {
+   "id": "nt225",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 31.75690346028327,
+   "bertscore": 0.7757784128189087
+  },
+  {
+   "id": "nt226",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 52.32428714655478,
+   "bertscore": 0.8006128668785095
+  },
+  {
+   "id": "nt228",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 41.43256880796365,
+   "bertscore": 0.8472183346748352
+  },
+  {
+   "id": "nt229",
+   "categoria": "Roaming",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.927646057082317,
+   "bertscore": 0.6983785629272461
+  },
+  {
+   "id": "nt232",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 28.821864371653973,
+   "bertscore": 0.746430516242981
+  },
+  {
+   "id": "nt235",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 80.2686719124499,
+   "bertscore": 0.9846929907798767
+  },
+  {
+   "id": "nt240",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 42.60658104970646,
+   "bertscore": 0.790462076663971
+  },
+  {
+   "id": "nt248",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.72352205898405,
+   "bertscore": 0.7800651788711548
+  },
+  {
+   "id": "nt253",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.25,
+   "unsupported_claims": [],
+   "chrF": 22.849800306074282,
+   "bertscore": 0.7286428213119507
+  },
+  {
+   "id": "nt254",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 43.17125115577834,
+   "bertscore": 0.8097718954086304
+  },
+  {
+   "id": "nt255",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 36.39640929636002,
+   "bertscore": 0.7608193755149841
+  },
+  {
+   "id": "nt256",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 6.343945530173397,
+   "bertscore": 0.7714489698410034
+  },
+  {
+   "id": "nt261",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 48.19145968624401,
+   "bertscore": 0.8293359279632568
+  },
+  {
+   "id": "nt264",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Faturação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 16.939760534758463,
+   "bertscore": 0.715290367603302
+  },
+  {
+   "id": "nt267",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 45.63277112042314,
+   "bertscore": 0.8285820484161377
+  },
+  {
+   "id": "nt269",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 37.535574187800634,
+   "bertscore": 0.7962992191314697
+  }
+ ],
+ "ft_robustez": [
+  {
+   "id": "nt007_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.36887387278743,
+   "bertscore": 0.7278305292129517
+  },
+  {
+   "id": "nt011_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 36.339251667851805,
+   "bertscore": 0.7871449589729309
+  },
+  {
+   "id": "nt014_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 29.477788164856207,
+   "bertscore": 0.7365517020225525
+  },
+  {
+   "id": "nt015_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.733623182760574,
+   "bertscore": 0.6858047842979431
+  },
+  {
+   "id": "nt016_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 7.365107073312441,
+   "bertscore": 0.639614999294281
+  },
+  {
+   "id": "nt017_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 29.954849217749484,
+   "bertscore": 0.7616544365882874
+  },
+  {
+   "id": "nt019_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 31.541155312226955,
+   "bertscore": 0.7321521043777466
+  },
+  {
+   "id": "nt020_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.26469626906852,
+   "bertscore": 0.7422103881835938
+  },
+  {
+   "id": "nt023_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 28.948945857276158,
+   "bertscore": 0.7178085446357727
+  },
+  {
+   "id": "nt026_ruido",
+   "categoria": "Avaria técnica",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 10.880324897158884,
+   "bertscore": 0.7044493556022644
+  },
+  {
+   "id": "nt030_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.545951026240132,
+   "bertscore": 0.7451089024543762
+  },
+  {
+   "id": "nt032_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 58.9515676629133,
+   "bertscore": 0.8441383242607117
+  },
+  {
+   "id": "nt036_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 25.720552022484323,
+   "bertscore": 0.6849040985107422
+  },
+  {
+   "id": "nt041_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.551981644755376,
+   "bertscore": 0.6946272850036621
+  },
+  {
+   "id": "nt043_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 33.694500386026455,
+   "bertscore": 0.8037397861480713
+  },
+  {
+   "id": "nt045_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.56692394481589,
+   "bertscore": 0.7308260202407837
+  },
+  {
+   "id": "nt046_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 20.729493470665645,
+   "bertscore": 0.7321813106536865
+  },
+  {
+   "id": "nt048_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Avaria técnica",
+   "constrained": "Avaria técnica",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 24.311838584150617,
+   "bertscore": 0.6889709830284119
+  },
+  {
+   "id": "nt056_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 29.253272541573416,
+   "bertscore": 0.7268807888031006
+  },
+  {
+   "id": "nt058_ruido",
+   "categoria": "Cancelamento",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.361261278607575,
+   "bertscore": 0.7200051546096802
+  },
+  {
+   "id": "nt062_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 34.501517113174046,
+   "bertscore": 0.7859381437301636
+  },
+  {
+   "id": "nt064_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.288384244453503,
+   "bertscore": 0.7666035294532776
+  },
+  {
+   "id": "nt066_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 27.955741874231155,
+   "bertscore": 0.7543829679489136
+  },
+  {
+   "id": "nt068_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Reclamação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 30.93243541489074,
+   "bertscore": 0.7251511812210083
+  },
+  {
+   "id": "nt073_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 36.66317992848027,
+   "bertscore": 0.716026246547699
+  },
+  {
+   "id": "nt074_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 38.98065128042028,
+   "bertscore": 0.7850929498672485
+  },
+  {
+   "id": "nt078_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.020403851616237,
+   "bertscore": 0.7417101263999939
+  },
+  {
+   "id": "nt080_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.11616008523126,
+   "bertscore": 0.7087345123291016
+  },
+  {
+   "id": "nt082_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 41.2782938561574,
+   "bertscore": 0.7569118142127991
+  },
+  {
+   "id": "nt088_ruido",
+   "categoria": "Dados pessoais",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.33844743282411,
+   "bertscore": 0.6919571161270142
+  },
+  {
+   "id": "nt095_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 37.31522147506632,
+   "bertscore": 0.782745361328125
+  },
+  {
+   "id": "nt096_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 36.54626938546915,
+   "bertscore": 0.7681808471679688
+  },
+  {
+   "id": "nt100_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 31.77493465165291,
+   "bertscore": 0.7020024061203003
+  },
+  {
+   "id": "nt101_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 19.077632997073056,
+   "bertscore": 0.6714391708374023
+  },
+  {
+   "id": "nt102_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 39.92209466558345,
+   "bertscore": 0.7937576770782471
+  },
+  {
+   "id": "nt104_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.26488185255725,
+   "bertscore": 0.7144442200660706
+  },
+  {
+   "id": "nt105_ruido",
+   "categoria": "Faturação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.299317568885634,
+   "bertscore": 0.7577513456344604
+  },
+  {
+   "id": "nt109_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 40.731368639973454,
+   "bertscore": 0.7798661589622498
+  },
+  {
+   "id": "nt112_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.926730200533367,
+   "bertscore": 0.7405222058296204
+  },
+  {
+   "id": "nt116_ruido",
+   "categoria": "Faturação",
+   "strict": "Faturação",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.152337982198837,
+   "bertscore": 0.7014639973640442
+  },
+  {
+   "id": "nt120_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 59.541084341227815,
+   "bertscore": 0.8324573636054993
+  },
+  {
+   "id": "nt125_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 31.408742481902223,
+   "bertscore": 0.7258563041687012
+  },
+  {
+   "id": "nt129_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Dados pessoais",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 32.77169786708708,
+   "bertscore": 0.7765008211135864
+  },
+  {
+   "id": "nt131_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Portabilidade",
+   "constrained": "Reclamação",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 40.367160009049265,
+   "bertscore": 0.7526363134384155
+  },
+  {
+   "id": "nt133_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 47.4473528064181,
+   "bertscore": 0.8917561769485474
+  },
+  {
+   "id": "nt138_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 63.52315763789974,
+   "bertscore": 0.8570183515548706
+  },
+  {
+   "id": "nt142_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 51.04632305392709,
+   "bertscore": 0.8188493847846985
+  },
+  {
+   "id": "nt145_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Dados pessoais",
+   "constrained": "Dados pessoais",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.34013339361101,
+   "bertscore": 0.7310242652893066
+  },
+  {
+   "id": "nt146_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 61.34818909273789,
+   "bertscore": 0.893936812877655
+  },
+  {
+   "id": "nt147_ruido",
+   "categoria": "Fora de âmbito",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 61.08919624168192,
+   "bertscore": 0.8327409029006958
+  },
+  {
+   "id": "nt153_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 79.70981131094209,
+   "bertscore": 0.8823648691177368
+  },
+  {
+   "id": "nt155_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Cancelamento",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 45.765164652502136,
+   "bertscore": 0.7819266319274902
+  },
+  {
+   "id": "nt156_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 37.1832747046107,
+   "bertscore": 0.7374923229217529
+  },
+  {
+   "id": "nt159_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 14.896275235238903,
+   "bertscore": 0.6650896072387695
+  },
+  {
+   "id": "nt164_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 23.259438949009876,
+   "bertscore": 0.735187828540802
+  },
+  {
+   "id": "nt169_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 35.380205082643435,
+   "bertscore": 0.800910234451294
+  },
+  {
+   "id": "nt170_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 13.12897084258643,
+   "bertscore": 0.6699439883232117
+  },
+  {
+   "id": "nt172_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 48.432409968300306,
+   "bertscore": 0.8515093922615051
+  },
+  {
+   "id": "nt175_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 19.220108403997248,
+   "bertscore": 0.7011572122573853
+  },
+  {
+   "id": "nt176_ruido",
+   "categoria": "Portabilidade",
+   "strict": "Portabilidade",
+   "constrained": "Portabilidade",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 23.242311510306234,
+   "bertscore": 0.6832296252250671
+  },
+  {
+   "id": "nt182_ruido",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.5,
+   "unsupported_claims": [],
+   "chrF": 43.71088285620532,
+   "bertscore": 0.7850784063339233
+  },
+  {
+   "id": "nt184_ruido",
+   "categoria": "Reclamação",
+   "strict": "Avaria técnica",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 27.496700307761223,
+   "bertscore": 0.7031949758529663
+  },
+  {
+   "id": "nt187_ruido",
+   "categoria": "Reclamação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 61.936858969374796,
+   "bertscore": 0.8969123959541321
+  },
+  {
+   "id": "nt188_ruido",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 15.584584839646698,
+   "bertscore": 0.6712132096290588
+  },
+  {
+   "id": "nt190_ruido",
+   "categoria": "Reclamação",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.284669809307378,
+   "bertscore": 0.7159968614578247
+  },
+  {
+   "id": "nt193_ruido",
+   "categoria": "Reclamação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 56.83240182620776,
+   "bertscore": 0.8644428849220276
+  },
+  {
+   "id": "nt199_ruido",
+   "categoria": "Reclamação",
+   "strict": "Cancelamento",
+   "constrained": "Reclamação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 20.48343304932203,
+   "bertscore": 0.7081412672996521
+  },
+  {
+   "id": "nt201_ruido",
+   "categoria": "Reclamação",
+   "strict": "Cancelamento",
+   "constrained": "Cancelamento",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.316652881368288,
+   "bertscore": 0.7213480472564697
+  },
+  {
+   "id": "nt206_ruido",
+   "categoria": "Reclamação",
+   "strict": "Fora de âmbito",
+   "constrained": "Fora de âmbito",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.229190562394123,
+   "bertscore": 0.6536449193954468
+  },
+  {
+   "id": "nt207_ruido",
+   "categoria": "Reclamação",
+   "strict": "Reclamação",
+   "constrained": "Reclamação",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 51.823426100108726,
+   "bertscore": 0.8864567279815674
+  },
+  {
+   "id": "nt211_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 39.346079243824796,
+   "bertscore": 0.7968602776527405
+  },
+  {
+   "id": "nt212_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 25.52017102859135,
+   "bertscore": 0.7199476361274719
+  },
+  {
+   "id": "nt216_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Tarifários",
+   "coverage": 0.75,
+   "unsupported_claims": [],
+   "chrF": 49.11112487567742,
+   "bertscore": 0.8573325276374817
+  },
+  {
+   "id": "nt224_ruido",
+   "categoria": "Roaming",
+   "strict": "Faturação",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.406035137856325,
+   "bertscore": 0.7100485563278198
+  },
+  {
+   "id": "nt225_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 39.749337648721756,
+   "bertscore": 0.8041437864303589
+  },
+  {
+   "id": "nt226_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 33.668238492262844,
+   "bertscore": 0.7304533123970032
+  },
+  {
+   "id": "nt228_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 40.40696688997084,
+   "bertscore": 0.7883034944534302
+  },
+  {
+   "id": "nt229_ruido",
+   "categoria": "Roaming",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 26.965573924080772,
+   "bertscore": 0.7066075801849365
+  },
+  {
+   "id": "nt232_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 40.500205210019836,
+   "bertscore": 0.834857165813446
+  },
+  {
+   "id": "nt235_ruido",
+   "categoria": "Roaming",
+   "strict": "Roaming",
+   "constrained": "Roaming",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 66.56623753367256,
+   "bertscore": 0.8783087134361267
+  },
+  {
+   "id": "nt240_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 42.90541437956244,
+   "bertscore": 0.8143008947372437
+  },
+  {
+   "id": "nt248_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 45.81920848334741,
+   "bertscore": 0.8501126170158386
+  },
+  {
+   "id": "nt253_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.25,
+   "unsupported_claims": [],
+   "chrF": 34.34323385370057,
+   "bertscore": 0.8029685020446777
+  },
+  {
+   "id": "nt254_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 22.040187627912807,
+   "bertscore": 0.6768959760665894
+  },
+  {
+   "id": "nt255_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [],
+   "chrF": 25.918505745454322,
+   "bertscore": 0.7235342264175415
+  },
+  {
+   "id": "nt256_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.0,
+   "unsupported_claims": [],
+   "chrF": 6.343945530173397,
+   "bertscore": 0.7714489698410034
+  },
+  {
+   "id": "nt261_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 1.0,
+   "unsupported_claims": [],
+   "chrF": 48.19145968624401,
+   "bertscore": 0.8293359279632568
+  },
+  {
+   "id": "nt264_ruido",
+   "categoria": "Tarifários",
+   "strict": "Faturação",
+   "constrained": "Faturação",
+   "coverage": 0.6666666666666666,
+   "unsupported_claims": [],
+   "chrF": 25.14851430262519,
+   "bertscore": 0.7567407488822937
+  },
+  {
+   "id": "nt267_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.3333333333333333,
+   "unsupported_claims": [
+    "50 minutos"
+   ],
+   "chrF": 40.50026479042867,
+   "bertscore": 0.7243779301643372
+  },
+  {
+   "id": "nt269_ruido",
+   "categoria": "Tarifários",
+   "strict": "Tarifários",
+   "constrained": "Tarifários",
+   "coverage": 0.5,
+   "unsupported_claims": [
+    "10 mbps"
+   ],
+   "chrF": 35.36904376755312,
+   "bertscore": 0.7775976657867432
+  }
+ ]
+}

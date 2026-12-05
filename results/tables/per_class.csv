@@ -1,0 +1,55 @@
+system,mode,categoria,precision,recall,f1
+b0,strict,Faturação,0.0,0.0,0.0
+b0,strict,Avaria técnica,0.0,0.0,0.0
+b0,strict,Tarifários,0.0,0.0,0.0
+b0,strict,Cancelamento,0.0,0.0,0.0
+b0,strict,Portabilidade,0.0,0.0,0.0
+b0,strict,Roaming,0.0,0.0,0.0
+b0,strict,Dados pessoais,0.0,0.0,0.0
+b0,strict,Reclamação,0.0,0.0,0.0
+b0,strict,Fora de âmbito,0.0,0.0,0.0
+b0,constrained,Faturação,0.75,0.9,0.8181818181818182
+b0,constrained,Avaria técnica,0.4090909090909091,0.9,0.5625
+b0,constrained,Tarifários,0.4,1.0,0.5714285714285714
+b0,constrained,Cancelamento,0.4375,0.7,0.5384615384615384
+b0,constrained,Portabilidade,1.0,0.1,0.18181818181818182
+b0,constrained,Roaming,1.0,0.2,0.3333333333333333
+b0,constrained,Dados pessoais,0.0,0.0,0.0
+b0,constrained,Reclamação,0.5,0.2,0.2857142857142857
+b0,constrained,Fora de âmbito,0.5,0.4,0.4444444444444444
+b1,strict,Faturação,0.6923076923076923,0.9,0.782608695652174
+b1,strict,Avaria técnica,0.6923076923076923,0.9,0.782608695652174
+b1,strict,Tarifários,0.7692307692307693,1.0,0.8695652173913043
+b1,strict,Cancelamento,1.0,0.6,0.75
+b1,strict,Portabilidade,0.8333333333333334,1.0,0.9090909090909091
+b1,strict,Roaming,1.0,0.7,0.8235294117647058
+b1,strict,Dados pessoais,1.0,0.8,0.8888888888888888
+b1,strict,Reclamação,0.5,0.1,0.16666666666666666
+b1,strict,Fora de âmbito,0.75,0.9,0.8181818181818182
+b1,constrained,Faturação,0.8181818181818182,0.9,0.8571428571428571
+b1,constrained,Avaria técnica,0.6,0.9,0.72
+b1,constrained,Tarifários,0.6666666666666666,1.0,0.8
+b1,constrained,Cancelamento,0.7272727272727273,0.8,0.7619047619047619
+b1,constrained,Portabilidade,1.0,1.0,1.0
+b1,constrained,Roaming,1.0,0.6,0.75
+b1,constrained,Dados pessoais,1.0,0.7,0.8235294117647058
+b1,constrained,Reclamação,0.5,0.1,0.16666666666666666
+b1,constrained,Fora de âmbito,0.7692307692307693,1.0,0.8695652173913043
+ft,strict,Faturação,0.75,0.9,0.8181818181818182
+ft,strict,Avaria técnica,0.8181818181818182,0.9,0.8571428571428571
+ft,strict,Tarifários,0.9090909090909091,1.0,0.9523809523809523
+ft,strict,Cancelamento,0.8181818181818182,0.9,0.8571428571428571
+ft,strict,Portabilidade,1.0,1.0,1.0
+ft,strict,Roaming,1.0,0.9,0.9473684210526315
+ft,strict,Dados pessoais,0.7692307692307693,1.0,0.8695652173913043
+ft,strict,Reclamação,0.5,0.2,0.2857142857142857
+ft,strict,Fora de âmbito,0.6666666666666666,0.6,0.631578947368421
+ft,constrained,Faturação,0.75,0.9,0.8181818181818182
+ft,constrained,Avaria técnica,0.9,0.9,0.9
+ft,constrained,Tarifários,0.75,0.9,0.8181818181818182
+ft,constrained,Cancelamento,0.6666666666666666,0.8,0.7272727272727273
+ft,constrained,Portabilidade,1.0,0.8,0.8888888888888888
+ft,constrained,Roaming,1.0,0.9,0.9473684210526315
+ft,constrained,Dados pessoais,0.8181818181818182,0.9,0.8571428571428571
+ft,constrained,Reclamação,0.5714285714285714,0.4,0.47058823529411764
+ft,constrained,Fora de âmbito,0.6666666666666666,0.6,0.631578947368421

@@ -1,0 +1,99 @@
+{
+  "selection": "all items",
+  "n_items": 30,
+  "raters": [
+    "folha_avaliacao_preenchida"
+  ],
+  "n_ratings": 90,
+  "human_means": {
+    "b0": {
+      "correcao": 2.367,
+      "completude": 1.867,
+      "tom": 2.867,
+      "proximo_passo": 2.167
+    },
+    "b1": {
+      "correcao": 2.633,
+      "completude": 2.533,
+      "tom": 3.5,
+      "proximo_passo": 2.5
+    },
+    "ft": {
+      "correcao": 3.033,
+      "completude": 2.833,
+      "tom": 3.833,
+      "proximo_passo": 2.8
+    }
+  },
+  "judge_vs_human": {
+    "correcao": {
+      "spearman": 0.7174237956729926,
+      "qwk": 0.6876446089773254,
+      "mean_abs_diff": 0.7
+    },
+    "completude": {
+      "spearman": 0.7564562370488227,
+      "qwk": 0.7571555434114352,
+      "mean_abs_diff": 0.6333333333333333
+    },
+    "tom": {
+      "spearman": 0.3326589123685654,
+      "qwk": 0.3190184049079755,
+      "mean_abs_diff": 0.7888888888888889
+    },
+    "proximo_passo": {
+      "spearman": 0.6196071480924206,
+      "qwk": 0.5206515016150093,
+      "mean_abs_diff": 0.9444444444444444
+    }
+  },
+  "n_judge_human_pairs": 90,
+  "judge_means_same_items": {
+    "b0": {
+      "correcao": 2.9,
+      "completude": 2.5,
+      "tom": 3.4,
+      "proximo_passo": 1.633
+    },
+    "b1": {
+      "correcao": 3.233,
+      "completude": 2.7,
+      "tom": 3.767,
+      "proximo_passo": 1.6
+    },
+    "ft": {
+      "correcao": 3.133,
+      "completude": 2.733,
+      "tom": 3.667,
+      "proximo_passo": 1.8
+    }
+  },
+  "human_mean_score": {
+    "b0": 2.317,
+    "b1": 2.792,
+    "ft": 3.125
+  },
+  "human_paired_tests": {
+    "b0_vs_b1": {
+      "mean_diff": 0.475,
+      "b1_better": 17,
+      "b0_better": 10,
+      "ties": 3,
+      "wilcoxon_p": 0.08935778198865185
+    },
+    "b1_vs_ft": {
+      "mean_diff": 0.333,
+      "ft_better": 18,
+      "b1_better": 10,
+      "ties": 2,
+      "wilcoxon_p": 0.14085145482620237
+    },
+    "b0_vs_ft": {
+      "mean_diff": 0.808,
+      "ft_better": 18,
+      "b0_better": 7,
+      "ties": 5,
+      "wilcoxon_p": 0.004473744302667804
+    }
+  }
+}

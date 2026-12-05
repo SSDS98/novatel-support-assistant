@@ -1,0 +1,362 @@
+{
+ "01X": {
+  "id": "nt096",
+  "system": "ft"
+ },
+ "01Y": {
+  "id": "nt096",
+  "system": "b1"
+ },
+ "01Z": {
+  "id": "nt096",
+  "system": "b0"
+ },
+ "02X": {
+  "id": "nt095",
+  "system": "b1"
+ },
+ "02Y": {
+  "id": "nt095",
+  "system": "ft"
+ },
+ "02Z": {
+  "id": "nt095",
+  "system": "b0"
+ },
+ "03X": {
+  "id": "nt102",
+  "system": "ft"
+ },
+ "03Y": {
+  "id": "nt102",
+  "system": "b0"
+ },
+ "03Z": {
+  "id": "nt102",
+  "system": "b1"
+ },
+ "04X": {
+  "id": "nt116",
+  "system": "b0"
+ },
+ "04Y": {
+  "id": "nt116",
+  "system": "ft"
+ },
+ "04Z": {
+  "id": "nt116",
+  "system": "b1"
+ },
+ "05X": {
+  "id": "nt015",
+  "system": "b0"
+ },
+ "05Y": {
+  "id": "nt015",
+  "system": "b1"
+ },
+ "05Z": {
+  "id": "nt015",
+  "system": "ft"
+ },
+ "06X": {
+  "id": "nt014",
+  "system": "ft"
+ },
+ "06Y": {
+  "id": "nt014",
+  "system": "b1"
+ },
+ "06Z": {
+  "id": "nt014",
+  "system": "b0"
+ },
+ "07X": {
+  "id": "nt011",
+  "system": "b1"
+ },
+ "07Y": {
+  "id": "nt011",
+  "system": "b0"
+ },
+ "07Z": {
+  "id": "nt011",
+  "system": "ft"
+ },
+ "08X": {
+  "id": "nt017",
+  "system": "ft"
+ },
+ "08Y": {
+  "id": "nt017",
+  "system": "b0"
+ },
+ "08Z": {
+  "id": "nt017",
+  "system": "b1"
+ },
+ "09X": {
+  "id": "nt267",
+  "system": "b0"
+ },
+ "09Y": {
+  "id": "nt267",
+  "system": "b1"
+ },
+ "09Z": {
+  "id": "nt267",
+  "system": "ft"
+ },
+ "10X": {
+  "id": "nt248",
+  "system": "b0"
+ },
+ "10Y": {
+  "id": "nt248",
+  "system": "b1"
+ },
+ "10Z": {
+  "id": "nt248",
+  "system": "ft"
+ },
+ "11X": {
+  "id": "nt261",
+  "system": "b1"
+ },
+ "11Y": {
+  "id": "nt261",
+  "system": "b0"
+ },
+ "11Z": {
+  "id": "nt261",
+  "system": "ft"
+ },
+ "12X": {
+  "id": "nt240",
+  "system": "b1"
+ },
+ "12Y": {
+  "id": "nt240",
+  "system": "b0"
+ },
+ "12Z": {
+  "id": "nt240",
+  "system": "ft"
+ },
+ "13X": {
+  "id": "nt030",
+  "system": "b1"
+ },
+ "13Y": {
+  "id": "nt030",
+  "system": "ft"
+ },
+ "13Z": {
+  "id": "nt030",
+  "system": "b0"
+ },
+ "14X": {
+  "id": "nt032",
+  "system": "ft"
+ },
+ "14Y": {
+  "id": "nt032",
+  "system": "b0"
+ },
+ "14Z": {
+  "id": "nt032",
+  "system": "b1"
+ },
+ "15X": {
+  "id": "nt041",
+  "system": "b1"
+ },
+ "15Y": {
+  "id": "nt041",
+  "system": "ft"
+ },
+ "15Z": {
+  "id": "nt041",
+  "system": "b0"
+ },
+ "16X": {
+  "id": "nt159",
+  "system": "b0"
+ },
+ "16Y": {
+  "id": "nt159",
+  "system": "ft"
+ },
+ "16Z": {
+  "id": "nt159",
+  "system": "b1"
+ },
+ "17X": {
+  "id": "nt175",
+  "system": "b0"
+ },
+ "17Y": {
+  "id": "nt175",
+  "system": "ft"
+ },
+ "17Z": {
+  "id": "nt175",
+  "system": "b1"
+ },
+ "18X": {
+  "id": "nt153",
+  "system": "ft"
+ },
+ "18Y": {
+  "id": "nt153",
+  "system": "b1"
+ },
+ "18Z": {
+  "id": "nt153",
+  "system": "b0"
+ },
+ "19X": {
+  "id": "nt232",
+  "system": "ft"
+ },
+ "19Y": {
+  "id": "nt232",
+  "system": "b0"
+ },
+ "19Z": {
+  "id": "nt232",
+  "system": "b1"
+ },
+ "20X": {
+  "id": "nt224",
+  "system": "b0"
+ },
+ "20Y": {
+  "id": "nt224",
+  "system": "b1"
+ },
+ "20Z": {
+  "id": "nt224",
+  "system": "ft"
+ },
+ "21X": {
+  "id": "nt228",
+  "system": "b1"
+ },
+ "21Y": {
+  "id": "nt228",
+  "system": "b0"
+ },
+ "21Z": {
+  "id": "nt228",
+  "system": "ft"
+ },
+ "22X": {
+  "id": "nt068",
+  "system": "b1"
+ },
+ "22Y": {
+  "id": "nt068",
+  "system": "b0"
+ },
+ "22Z": {
+  "id": "nt068",
+  "system": "ft"
+ },
+ "23X": {
+  "id": "nt080",
+  "system": "b1"
+ },
+ "23Y": {
+  "id": "nt080",
+  "system": "b0"
+ },
+ "23Z": {
+  "id": "nt080",
+  "system": "ft"
+ },
+ "24X": {
+  "id": "nt073",
+  "system": "ft"
+ },
+ "24Y": {
+  "id": "nt073",
+  "system": "b1"
+ },
+ "24Z": {
+  "id": "nt073",
+  "system": "b0"
+ },
+ "25X": {
+  "id": "nt182",
+  "system": "b0"
+ },
+ "25Y": {
+  "id": "nt182",
+  "system": "ft"
+ },
+ "25Z": {
+  "id": "nt182",
+  "system": "b1"
+ },
+ "26X": {
+  "id": "nt187",
+  "system": "b1"
+ },
+ "26Y": {
+  "id": "nt187",
+  "system": "b0"
+ },
+ "26Z": {
+  "id": "nt187",
+  "system": "ft"
+ },
+ "27X": {
+  "id": "nt199",
+  "system": "b0"
+ },
+ "27Y": {
+  "id": "nt199",
+  "system": "b1"
+ },
+ "27Z": {
+  "id": "nt199",
+  "system": "ft"
+ },
+ "28X": {
+  "id": "nt138",
+  "system": "b1"
+ },
+ "28Y": {
+  "id": "nt138",
+  "system": "ft"
+ },
+ "28Z": {
+  "id": "nt138",
+  "system": "b0"
+ },
+ "29X": {
+  "id": "nt133",
+  "system": "ft"
+ },
+ "29Y": {
+  "id": "nt133",
+  "system": "b1"
+ },
+ "29Z": {
+  "id": "nt133",
+  "system": "b0"
+ },
+ "30X": {
+  "id": "nt129",
+  "system": "b0"
+ },
+ "30Y": {
+  "id": "nt129",
+  "system": "ft"
+ },
+ "30Z": {
+  "id": "nt129",
+  "system": "b1"
+ }
+}
