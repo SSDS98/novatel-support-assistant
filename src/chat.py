@@ -1,51 +1,52 @@
-"""Testar o modelo à mão (FT = base + adaptador LoRA do Proj3).
+"""Interactive console for the assistant (FT = base model + LoRA adapter).
 
 usage:
-  python chat.py                       # modo interativo (FT); escreva 'sair' para terminar
-  python chat.py --system b0           # modelo base sem ajuste, para comparar
-  python chat.py --pedido "Estou sem internet desde ontem"   # uma só pergunta
+  python chat.py                                   # interactive session (FT); type 'exit' to quit
+  python chat.py --system b0                       # base model without fine-tuning, for comparison
+  python chat.py --request "Estou sem internet desde ontem"   # single request
 """
 import argparse
 import os
 
-os.environ.setdefault("HF_HUB_OFFLINE", "1")  # o modelo já está em cache: não tentar contactar o Hub
+os.environ.setdefault("HF_HUB_OFFLINE", "1")  # use the cached base model; set HF_HUB_OFFLINE=0 on first run
 
-from common import RESULTS
-from infer import generate, load_model, parse_output
-from prompts import build_messages, few_shot_demos
+from common import CATEGORY_EN, RESULTS  # noqa: E402
+from infer import generate, load_model, parse_output  # noqa: E402
+from prompts import build_messages, few_shot_demos  # noqa: E402
 
 
-def responder(tok, model, dev, pedido, demos):
-    raw, dt, _, _ = generate(tok, model, dev, build_messages(pedido, demos))
+def answer(tok, model, dev, request, demos):
+    raw, dt, _, _ = generate(tok, model, dev, build_messages(request, demos))
     cat, resp, ok = parse_output(raw)
-    print(f"\n[categoria] {cat}   [JSON válido] {ok}   [{dt:.1f}s]")
-    print(f"[resposta]  {resp}\n")
+    label = f"{cat} ({CATEGORY_EN[cat]})" if cat else None
+    print(f"\n[category] {label}   [valid JSON] {ok}   [{dt:.1f}s]")
+    print(f"[response] {resp}\n")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--system", default="ft", choices=["b0", "b1", "ft"])
-    ap.add_argument("--pedido", default=None)
+    ap.add_argument("--request", default=None)
     args = ap.parse_args()
 
     adapter = str(RESULTS / "lora_adapter") if args.system == "ft" else None
     demos = few_shot_demos() if args.system == "b1" else None
-    print(f"A carregar o modelo ({args.system})...")
+    print(f"Loading model ({args.system})...")
     tok, model, dev = load_model(adapter)
-    print(f"Pronto em {dev}.")
+    print(f"Ready on {dev}.")
 
-    if args.pedido:
-        responder(tok, model, dev, args.pedido, demos)
+    if args.request:
+        answer(tok, model, dev, args.request, demos)
         return
     while True:
         try:
-            pedido = input("Cliente> ").strip()
+            request = input("Customer> ").strip()
         except (EOFError, KeyboardInterrupt):
             break
-        if pedido.lower() in {"sair", "exit", "quit"}:
+        if request.lower() in {"exit", "quit", "sair"}:
             break
-        if pedido:
-            responder(tok, model, dev, pedido, demos)
+        if request:
+            answer(tok, model, dev, request, demos)
 
 
 if __name__ == "__main__":

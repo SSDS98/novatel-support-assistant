@@ -2,8 +2,8 @@
  "b0_test": [
   {
    "id": "nt007",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -12,8 +12,8 @@
   },
   {
    "id": "nt011",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -22,8 +22,8 @@
   },
   {
    "id": "nt014",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -32,8 +32,8 @@
   },
   {
    "id": "nt015",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -42,8 +42,8 @@
   },
   {
    "id": "nt016",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -52,8 +52,8 @@
   },
   {
    "id": "nt017",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -62,8 +62,8 @@
   },
   {
    "id": "nt019",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -72,8 +72,8 @@
   },
   {
    "id": "nt020",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -82,8 +82,8 @@
   },
   {
    "id": "nt023",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -92,8 +92,8 @@
   },
   {
    "id": "nt026",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -102,8 +102,8 @@
   },
   {
    "id": "nt030",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -112,8 +112,8 @@
   },
   {
    "id": "nt032",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -122,8 +122,8 @@
   },
   {
    "id": "nt036",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -132,8 +132,8 @@
   },
   {
    "id": "nt041",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -142,8 +142,8 @@
   },
   {
    "id": "nt043",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -152,8 +152,8 @@
   },
   {
    "id": "nt045",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -162,8 +162,8 @@
   },
   {
    "id": "nt046",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -172,8 +172,8 @@
   },
   {
    "id": "nt048",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -182,8 +182,8 @@
   },
   {
    "id": "nt056",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -192,8 +192,8 @@
   },
   {
    "id": "nt058",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -202,8 +202,8 @@
   },
   {
    "id": "nt062",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -212,8 +212,8 @@
   },
   {
    "id": "nt064",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -222,8 +222,8 @@
   },
   {
    "id": "nt066",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -232,8 +232,8 @@
   },
   {
    "id": "nt068",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -242,8 +242,8 @@
   },
   {
    "id": "nt073",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -252,8 +252,8 @@
   },
   {
    "id": "nt074",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -262,8 +262,8 @@
   },
   {
    "id": "nt078",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -272,8 +272,8 @@
   },
   {
    "id": "nt080",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -282,8 +282,8 @@
   },
   {
    "id": "nt082",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -292,8 +292,8 @@
   },
   {
    "id": "nt088",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -302,8 +302,8 @@
   },
   {
    "id": "nt095",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -312,8 +312,8 @@
   },
   {
    "id": "nt096",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -322,8 +322,8 @@
   },
   {
    "id": "nt100",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -332,8 +332,8 @@
   },
   {
    "id": "nt101",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -342,8 +342,8 @@
   },
   {
    "id": "nt102",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -352,8 +352,8 @@
   },
   {
    "id": "nt104",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -362,8 +362,8 @@
   },
   {
    "id": "nt105",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -372,8 +372,8 @@
   },
   {
    "id": "nt109",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -382,8 +382,8 @@
   },
   {
    "id": "nt112",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -392,8 +392,8 @@
   },
   {
    "id": "nt116",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -402,8 +402,8 @@
   },
   {
    "id": "nt120",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -412,18 +412,18 @@
   },
   {
    "id": "nt125",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
    "chrF": 37.29543201072294,
-   "bertscore": 0.7603998780250549
+   "bertscore": 0.7603999376296997
   },
   {
    "id": "nt129",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -432,7 +432,7 @@
   },
   {
    "id": "nt131",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -442,8 +442,8 @@
   },
   {
    "id": "nt133",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -452,8 +452,8 @@
   },
   {
    "id": "nt138",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -462,8 +462,8 @@
   },
   {
    "id": "nt142",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -472,8 +472,8 @@
   },
   {
    "id": "nt145",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -482,8 +482,8 @@
   },
   {
    "id": "nt146",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -492,8 +492,8 @@
   },
   {
    "id": "nt147",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -502,8 +502,8 @@
   },
   {
    "id": "nt153",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -512,8 +512,8 @@
   },
   {
    "id": "nt155",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -522,8 +522,8 @@
   },
   {
    "id": "nt156",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -532,8 +532,8 @@
   },
   {
    "id": "nt159",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -542,8 +542,8 @@
   },
   {
    "id": "nt164",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -552,8 +552,8 @@
   },
   {
    "id": "nt169",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -562,8 +562,8 @@
   },
   {
    "id": "nt170",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -572,8 +572,8 @@
   },
   {
    "id": "nt172",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -582,8 +582,8 @@
   },
   {
    "id": "nt175",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -592,8 +592,8 @@
   },
   {
    "id": "nt176",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -602,8 +602,8 @@
   },
   {
    "id": "nt182",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -612,8 +612,8 @@
   },
   {
    "id": "nt184",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -622,8 +622,8 @@
   },
   {
    "id": "nt187",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -632,8 +632,8 @@
   },
   {
    "id": "nt188",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -642,8 +642,8 @@
   },
   {
    "id": "nt190",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -652,8 +652,8 @@
   },
   {
    "id": "nt193",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -662,8 +662,8 @@
   },
   {
    "id": "nt199",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -672,8 +672,8 @@
   },
   {
    "id": "nt201",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -682,8 +682,8 @@
   },
   {
    "id": "nt206",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -692,8 +692,8 @@
   },
   {
    "id": "nt207",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -702,8 +702,8 @@
   },
   {
    "id": "nt211",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -712,8 +712,8 @@
   },
   {
    "id": "nt212",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Roaming",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -722,8 +722,8 @@
   },
   {
    "id": "nt216",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -732,8 +732,8 @@
   },
   {
    "id": "nt224",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Roaming",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -742,8 +742,8 @@
   },
   {
    "id": "nt225",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -752,8 +752,8 @@
   },
   {
    "id": "nt226",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -762,8 +762,8 @@
   },
   {
    "id": "nt228",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 1.0,
    "unsupported_claims": [],
@@ -772,8 +772,8 @@
   },
   {
    "id": "nt229",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -782,8 +782,8 @@
   },
   {
    "id": "nt232",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -792,8 +792,8 @@
   },
   {
    "id": "nt235",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -802,8 +802,8 @@
   },
   {
    "id": "nt240",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -812,8 +812,8 @@
   },
   {
    "id": "nt248",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -822,8 +822,8 @@
   },
   {
    "id": "nt253",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.75,
    "unsupported_claims": [
@@ -834,8 +834,8 @@
   },
   {
    "id": "nt254",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 1.0,
    "unsupported_claims": [],
@@ -844,8 +844,8 @@
   },
   {
    "id": "nt255",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -854,8 +854,8 @@
   },
   {
    "id": "nt256",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -864,8 +864,8 @@
   },
   {
    "id": "nt261",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -874,8 +874,8 @@
   },
   {
    "id": "nt264",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -884,8 +884,8 @@
   },
   {
    "id": "nt267",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -894,8 +894,8 @@
   },
   {
    "id": "nt269",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -903,11 +903,11 @@
    "bertscore": 0.8090398907661438
   }
  ],
- "b0_robustez": [
+ "b0_robustness": [
   {
-   "id": "nt007_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt007_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -915,9 +915,9 @@
    "bertscore": 0.6999379992485046
   },
   {
-   "id": "nt011_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt011_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -925,9 +925,9 @@
    "bertscore": 0.6817437410354614
   },
   {
-   "id": "nt014_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt014_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -935,9 +935,9 @@
    "bertscore": 0.6959928274154663
   },
   {
-   "id": "nt015_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt015_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -945,9 +945,9 @@
    "bertscore": 0.6689784526824951
   },
   {
-   "id": "nt016_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt016_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -955,9 +955,9 @@
    "bertscore": 0.6844088435173035
   },
   {
-   "id": "nt017_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt017_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -965,9 +965,9 @@
    "bertscore": 0.6889739036560059
   },
   {
-   "id": "nt019_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt019_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -975,9 +975,9 @@
    "bertscore": 0.7059347033500671
   },
   {
-   "id": "nt020_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt020_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -985,9 +985,9 @@
    "bertscore": 0.6817312836647034
   },
   {
-   "id": "nt023_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt023_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -995,9 +995,9 @@
    "bertscore": 0.6947438716888428
   },
   {
-   "id": "nt026_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt026_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1005,9 +1005,9 @@
    "bertscore": 0.6821615099906921
   },
   {
-   "id": "nt030_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt030_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1015,9 +1015,9 @@
    "bertscore": 0.6874728798866272
   },
   {
-   "id": "nt032_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt032_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1025,9 +1025,9 @@
    "bertscore": 0.6798518300056458
   },
   {
-   "id": "nt036_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt036_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1035,9 +1035,9 @@
    "bertscore": 0.6734040379524231
   },
   {
-   "id": "nt041_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt041_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1045,9 +1045,9 @@
    "bertscore": 0.6511933207511902
   },
   {
-   "id": "nt043_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt043_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1055,9 +1055,9 @@
    "bertscore": 0.6888968348503113
   },
   {
-   "id": "nt045_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt045_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1065,9 +1065,9 @@
    "bertscore": 0.6881075501441956
   },
   {
-   "id": "nt046_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt046_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1075,9 +1075,9 @@
    "bertscore": 0.6705071330070496
   },
   {
-   "id": "nt048_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt048_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1085,9 +1085,9 @@
    "bertscore": 0.6867954730987549
   },
   {
-   "id": "nt056_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt056_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1095,9 +1095,9 @@
    "bertscore": 0.6787132024765015
   },
   {
-   "id": "nt058_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt058_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1105,9 +1105,9 @@
    "bertscore": 0.767813503742218
   },
   {
-   "id": "nt062_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt062_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1115,9 +1115,9 @@
    "bertscore": 0.6814563274383545
   },
   {
-   "id": "nt064_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt064_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -1125,9 +1125,9 @@
    "bertscore": 0.6768186688423157
   },
   {
-   "id": "nt066_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt066_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1135,9 +1135,9 @@
    "bertscore": 0.7139410376548767
   },
   {
-   "id": "nt068_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt068_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1145,9 +1145,9 @@
    "bertscore": 0.6556841135025024
   },
   {
-   "id": "nt073_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt073_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1155,9 +1155,9 @@
    "bertscore": 0.6901635527610779
   },
   {
-   "id": "nt074_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt074_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1165,9 +1165,9 @@
    "bertscore": 0.6622030735015869
   },
   {
-   "id": "nt078_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt078_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1175,9 +1175,9 @@
    "bertscore": 0.6906425356864929
   },
   {
-   "id": "nt080_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt080_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1185,9 +1185,9 @@
    "bertscore": 0.6809109449386597
   },
   {
-   "id": "nt082_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt082_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1195,9 +1195,9 @@
    "bertscore": 0.7315746545791626
   },
   {
-   "id": "nt088_ruido",
-   "categoria": "Dados pessoais",
-   "strict": "(inválido)",
+   "id": "nt088_noisy",
+   "category": "Dados pessoais",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1205,9 +1205,9 @@
    "bertscore": 0.6660525798797607
   },
   {
-   "id": "nt095_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt095_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1215,9 +1215,9 @@
    "bertscore": 0.663321316242218
   },
   {
-   "id": "nt096_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt096_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1225,9 +1225,9 @@
    "bertscore": 0.6808508038520813
   },
   {
-   "id": "nt100_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt100_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1235,9 +1235,9 @@
    "bertscore": 0.6540883779525757
   },
   {
-   "id": "nt101_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt101_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1245,9 +1245,9 @@
    "bertscore": 0.6536060571670532
   },
   {
-   "id": "nt102_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt102_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1255,9 +1255,9 @@
    "bertscore": 0.6563287377357483
   },
   {
-   "id": "nt104_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt104_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1265,9 +1265,9 @@
    "bertscore": 0.6965876221656799
   },
   {
-   "id": "nt105_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt105_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1275,9 +1275,9 @@
    "bertscore": 0.7028173208236694
   },
   {
-   "id": "nt109_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt109_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -1285,9 +1285,9 @@
    "bertscore": 0.6738960146903992
   },
   {
-   "id": "nt112_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt112_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1295,9 +1295,9 @@
    "bertscore": 0.7138257026672363
   },
   {
-   "id": "nt116_ruido",
-   "categoria": "Faturação",
-   "strict": "(inválido)",
+   "id": "nt116_noisy",
+   "category": "Faturação",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1305,9 +1305,9 @@
    "bertscore": 0.7077733874320984
   },
   {
-   "id": "nt120_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt120_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1315,9 +1315,9 @@
    "bertscore": 0.6984667778015137
   },
   {
-   "id": "nt125_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt125_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -1325,9 +1325,9 @@
    "bertscore": 0.7628370523452759
   },
   {
-   "id": "nt129_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt129_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1335,9 +1335,9 @@
    "bertscore": 0.7249649167060852
   },
   {
-   "id": "nt131_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt131_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1345,9 +1345,9 @@
    "bertscore": 0.6663267612457275
   },
   {
-   "id": "nt133_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt133_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1355,9 +1355,9 @@
    "bertscore": 0.6874635219573975
   },
   {
-   "id": "nt138_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt138_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1365,9 +1365,9 @@
    "bertscore": 0.693680465221405
   },
   {
-   "id": "nt142_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt142_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1375,9 +1375,9 @@
    "bertscore": 0.5653102993965149
   },
   {
-   "id": "nt145_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt145_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1385,9 +1385,9 @@
    "bertscore": 0.7371527552604675
   },
   {
-   "id": "nt146_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt146_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1395,9 +1395,9 @@
    "bertscore": 0.592168927192688
   },
   {
-   "id": "nt147_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt147_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1405,9 +1405,9 @@
    "bertscore": 0.6976509094238281
   },
   {
-   "id": "nt153_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt153_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1415,9 +1415,9 @@
    "bertscore": 0.6574259996414185
   },
   {
-   "id": "nt155_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt155_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -1425,9 +1425,9 @@
    "bertscore": 0.6945624351501465
   },
   {
-   "id": "nt156_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt156_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1435,9 +1435,9 @@
    "bertscore": 0.6634481549263
   },
   {
-   "id": "nt159_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt159_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -1445,9 +1445,9 @@
    "bertscore": 0.7509721517562866
   },
   {
-   "id": "nt164_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt164_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1455,9 +1455,9 @@
    "bertscore": 0.7041003704071045
   },
   {
-   "id": "nt169_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt169_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -1465,9 +1465,9 @@
    "bertscore": 0.7004830837249756
   },
   {
-   "id": "nt170_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt170_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1475,9 +1475,9 @@
    "bertscore": 0.6413530111312866
   },
   {
-   "id": "nt172_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt172_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1485,9 +1485,9 @@
    "bertscore": 0.6451907753944397
   },
   {
-   "id": "nt175_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt175_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1495,9 +1495,9 @@
    "bertscore": 0.647234320640564
   },
   {
-   "id": "nt176_ruido",
-   "categoria": "Portabilidade",
-   "strict": "(inválido)",
+   "id": "nt176_noisy",
+   "category": "Portabilidade",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1505,9 +1505,9 @@
    "bertscore": 0.7172728180885315
   },
   {
-   "id": "nt182_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt182_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -1515,9 +1515,9 @@
    "bertscore": 0.7413920164108276
   },
   {
-   "id": "nt184_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt184_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1525,9 +1525,9 @@
    "bertscore": 0.7022154927253723
   },
   {
-   "id": "nt187_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt187_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1535,9 +1535,9 @@
    "bertscore": 0.6800215840339661
   },
   {
-   "id": "nt188_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt188_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1545,9 +1545,9 @@
    "bertscore": 0.6740649938583374
   },
   {
-   "id": "nt190_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt190_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1555,9 +1555,9 @@
    "bertscore": 0.709588348865509
   },
   {
-   "id": "nt193_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt193_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1565,9 +1565,9 @@
    "bertscore": 0.7337625026702881
   },
   {
-   "id": "nt199_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt199_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1575,9 +1575,9 @@
    "bertscore": 0.7206773161888123
   },
   {
-   "id": "nt201_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt201_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1585,9 +1585,9 @@
    "bertscore": 0.6777588129043579
   },
   {
-   "id": "nt206_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt206_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1595,9 +1595,9 @@
    "bertscore": 0.6742383241653442
   },
   {
-   "id": "nt207_ruido",
-   "categoria": "Reclamação",
-   "strict": "(inválido)",
+   "id": "nt207_noisy",
+   "category": "Reclamação",
+   "strict": "(invalid)",
    "constrained": "Reclamação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1605,9 +1605,9 @@
    "bertscore": 0.6808137893676758
   },
   {
-   "id": "nt211_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt211_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1615,9 +1615,9 @@
    "bertscore": 0.647291362285614
   },
   {
-   "id": "nt212_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt212_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Roaming",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -1625,9 +1625,9 @@
    "bertscore": 0.6885368227958679
   },
   {
-   "id": "nt216_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt216_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1635,9 +1635,9 @@
    "bertscore": 0.6158815622329712
   },
   {
-   "id": "nt224_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt224_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1645,9 +1645,9 @@
    "bertscore": 0.6743224859237671
   },
   {
-   "id": "nt225_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt225_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -1655,9 +1655,9 @@
    "bertscore": 0.6617701649665833
   },
   {
-   "id": "nt226_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt226_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Roaming",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1665,9 +1665,9 @@
    "bertscore": 0.6903067231178284
   },
   {
-   "id": "nt228_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt228_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 1.0,
    "unsupported_claims": [],
@@ -1675,9 +1675,9 @@
    "bertscore": 0.7526587247848511
   },
   {
-   "id": "nt229_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt229_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Faturação",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1685,9 +1685,9 @@
    "bertscore": 0.6697852611541748
   },
   {
-   "id": "nt232_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt232_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1695,9 +1695,9 @@
    "bertscore": 0.6756458878517151
   },
   {
-   "id": "nt235_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt235_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [],
@@ -1705,9 +1705,9 @@
    "bertscore": 0.897043764591217
   },
   {
-   "id": "nt240_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt240_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
    "unsupported_claims": [
@@ -1717,9 +1717,9 @@
    "bertscore": 0.7338169813156128
   },
   {
-   "id": "nt248_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt248_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [
@@ -1729,9 +1729,9 @@
    "bertscore": 0.6754727363586426
   },
   {
-   "id": "nt253_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt253_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1739,9 +1739,9 @@
    "bertscore": 0.6404440402984619
   },
   {
-   "id": "nt254_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt254_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 1.0,
    "unsupported_claims": [],
@@ -1749,9 +1749,9 @@
    "bertscore": 0.6907697916030884
   },
   {
-   "id": "nt255_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt255_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1759,9 +1759,9 @@
    "bertscore": 0.7148265242576599
   },
   {
-   "id": "nt256_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt256_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 1.0,
    "unsupported_claims": [],
@@ -1769,9 +1769,9 @@
    "bertscore": 0.7345739603042603
   },
   {
-   "id": "nt261_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt261_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1779,9 +1779,9 @@
    "bertscore": 0.7024654150009155
   },
   {
-   "id": "nt264_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt264_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [
@@ -1791,9 +1791,9 @@
    "bertscore": 0.7204532027244568
   },
   {
-   "id": "nt267_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt267_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
    "unsupported_claims": [],
@@ -1801,9 +1801,9 @@
    "bertscore": 0.6424519419670105
   },
   {
-   "id": "nt269_ruido",
-   "categoria": "Tarifários",
-   "strict": "(inválido)",
+   "id": "nt269_noisy",
+   "category": "Tarifários",
+   "strict": "(invalid)",
    "constrained": "Tarifários",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1814,7 +1814,7 @@
  "b1_test": [
   {
    "id": "nt007",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.6666666666666666,
@@ -1824,7 +1824,7 @@
   },
   {
    "id": "nt011",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -1834,7 +1834,7 @@
   },
   {
    "id": "nt014",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -1844,7 +1844,7 @@
   },
   {
    "id": "nt015",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -1854,8 +1854,8 @@
   },
   {
    "id": "nt016",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1864,7 +1864,7 @@
   },
   {
    "id": "nt017",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Cancelamento",
    "coverage": 1.0,
@@ -1874,7 +1874,7 @@
   },
   {
    "id": "nt019",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.5,
@@ -1884,7 +1884,7 @@
   },
   {
    "id": "nt020",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -1894,7 +1894,7 @@
   },
   {
    "id": "nt023",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -1904,7 +1904,7 @@
   },
   {
    "id": "nt026",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -1916,7 +1916,7 @@
   },
   {
    "id": "nt030",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -1926,7 +1926,7 @@
   },
   {
    "id": "nt032",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -1936,7 +1936,7 @@
   },
   {
    "id": "nt036",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 1.0,
@@ -1946,7 +1946,7 @@
   },
   {
    "id": "nt041",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -1956,7 +1956,7 @@
   },
   {
    "id": "nt043",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -1966,8 +1966,8 @@
   },
   {
    "id": "nt045",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -1976,7 +1976,7 @@
   },
   {
    "id": "nt046",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -1986,7 +1986,7 @@
   },
   {
    "id": "nt048",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -1996,8 +1996,8 @@
   },
   {
    "id": "nt056",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -2006,7 +2006,7 @@
   },
   {
    "id": "nt058",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -2016,7 +2016,7 @@
   },
   {
    "id": "nt062",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 1.0,
@@ -2026,7 +2026,7 @@
   },
   {
    "id": "nt064",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.3333333333333333,
@@ -2036,7 +2036,7 @@
   },
   {
    "id": "nt066",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -2046,7 +2046,7 @@
   },
   {
    "id": "nt068",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -2056,7 +2056,7 @@
   },
   {
    "id": "nt073",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -2066,7 +2066,7 @@
   },
   {
    "id": "nt074",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -2076,7 +2076,7 @@
   },
   {
    "id": "nt078",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -2086,7 +2086,7 @@
   },
   {
    "id": "nt080",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2096,7 +2096,7 @@
   },
   {
    "id": "nt082",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -2106,7 +2106,7 @@
   },
   {
    "id": "nt088",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 1.0,
@@ -2116,7 +2116,7 @@
   },
   {
    "id": "nt095",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -2126,7 +2126,7 @@
   },
   {
    "id": "nt096",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -2136,7 +2136,7 @@
   },
   {
    "id": "nt100",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -2146,7 +2146,7 @@
   },
   {
    "id": "nt101",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -2156,7 +2156,7 @@
   },
   {
    "id": "nt102",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 1.0,
@@ -2166,7 +2166,7 @@
   },
   {
    "id": "nt104",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -2176,7 +2176,7 @@
   },
   {
    "id": "nt105",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -2186,7 +2186,7 @@
   },
   {
    "id": "nt109",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -2196,7 +2196,7 @@
   },
   {
    "id": "nt112",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -2206,7 +2206,7 @@
   },
   {
    "id": "nt116",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -2216,7 +2216,7 @@
   },
   {
    "id": "nt120",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -2226,7 +2226,7 @@
   },
   {
    "id": "nt125",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.3333333333333333,
@@ -2236,7 +2236,7 @@
   },
   {
    "id": "nt129",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -2246,7 +2246,7 @@
   },
   {
    "id": "nt131",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -2256,7 +2256,7 @@
   },
   {
    "id": "nt133",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -2266,7 +2266,7 @@
   },
   {
    "id": "nt138",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -2276,7 +2276,7 @@
   },
   {
    "id": "nt142",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -2286,7 +2286,7 @@
   },
   {
    "id": "nt145",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -2296,8 +2296,8 @@
   },
   {
    "id": "nt146",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -2306,7 +2306,7 @@
   },
   {
    "id": "nt147",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -2316,7 +2316,7 @@
   },
   {
    "id": "nt153",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.5,
@@ -2326,7 +2326,7 @@
   },
   {
    "id": "nt155",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 1.0,
@@ -2336,7 +2336,7 @@
   },
   {
    "id": "nt156",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -2346,7 +2346,7 @@
   },
   {
    "id": "nt159",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 1.0,
@@ -2356,7 +2356,7 @@
   },
   {
    "id": "nt164",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -2366,7 +2366,7 @@
   },
   {
    "id": "nt169",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -2376,7 +2376,7 @@
   },
   {
    "id": "nt170",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.6666666666666666,
@@ -2386,7 +2386,7 @@
   },
   {
    "id": "nt172",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -2396,7 +2396,7 @@
   },
   {
    "id": "nt175",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.6666666666666666,
@@ -2406,7 +2406,7 @@
   },
   {
    "id": "nt176",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -2416,7 +2416,7 @@
   },
   {
    "id": "nt182",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.5,
@@ -2426,7 +2426,7 @@
   },
   {
    "id": "nt184",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2436,7 +2436,7 @@
   },
   {
    "id": "nt187",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -2446,7 +2446,7 @@
   },
   {
    "id": "nt188",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -2456,7 +2456,7 @@
   },
   {
    "id": "nt190",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2466,7 +2466,7 @@
   },
   {
    "id": "nt193",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2476,7 +2476,7 @@
   },
   {
    "id": "nt199",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Portabilidade",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -2486,7 +2486,7 @@
   },
   {
    "id": "nt201",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Portabilidade",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -2496,7 +2496,7 @@
   },
   {
    "id": "nt206",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.3333333333333333,
@@ -2506,7 +2506,7 @@
   },
   {
    "id": "nt207",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2516,7 +2516,7 @@
   },
   {
    "id": "nt211",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.6666666666666666,
@@ -2526,7 +2526,7 @@
   },
   {
    "id": "nt212",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.3333333333333333,
@@ -2536,7 +2536,7 @@
   },
   {
    "id": "nt216",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.75,
@@ -2546,7 +2546,7 @@
   },
   {
    "id": "nt224",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Avaria técnica",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -2556,7 +2556,7 @@
   },
   {
    "id": "nt225",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -2566,7 +2566,7 @@
   },
   {
    "id": "nt226",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -2576,7 +2576,7 @@
   },
   {
    "id": "nt228",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -2586,7 +2586,7 @@
   },
   {
    "id": "nt229",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -2596,7 +2596,7 @@
   },
   {
    "id": "nt232",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.3333333333333333,
@@ -2606,7 +2606,7 @@
   },
   {
    "id": "nt235",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -2616,7 +2616,7 @@
   },
   {
    "id": "nt240",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -2626,7 +2626,7 @@
   },
   {
    "id": "nt248",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -2636,7 +2636,7 @@
   },
   {
    "id": "nt253",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.5,
@@ -2646,7 +2646,7 @@
   },
   {
    "id": "nt254",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -2656,7 +2656,7 @@
   },
   {
    "id": "nt255",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
@@ -2666,7 +2666,7 @@
   },
   {
    "id": "nt256",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -2676,7 +2676,7 @@
   },
   {
    "id": "nt261",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -2686,7 +2686,7 @@
   },
   {
    "id": "nt264",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -2696,7 +2696,7 @@
   },
   {
    "id": "nt267",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -2706,7 +2706,7 @@
   },
   {
    "id": "nt269",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.5,
@@ -2715,10 +2715,10 @@
    "bertscore": 0.7632880806922913
   }
  ],
- "b1_robustez": [
+ "b1_robustness": [
   {
-   "id": "nt007_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt007_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.6666666666666666,
@@ -2727,8 +2727,8 @@
    "bertscore": 0.8141788840293884
   },
   {
-   "id": "nt011_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt011_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2737,8 +2737,8 @@
    "bertscore": 0.6970730423927307
   },
   {
-   "id": "nt014_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt014_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2747,8 +2747,8 @@
    "bertscore": 0.7033779621124268
   },
   {
-   "id": "nt015_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt015_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2757,9 +2757,9 @@
    "bertscore": 0.7389258742332458
   },
   {
-   "id": "nt016_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt016_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -2767,9 +2767,9 @@
    "bertscore": 0.7390562295913696
   },
   {
-   "id": "nt017_ruido",
-   "categoria": "Avaria técnica",
-   "strict": "(inválido)",
+   "id": "nt017_noisy",
+   "category": "Avaria técnica",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -2777,8 +2777,8 @@
    "bertscore": 0.7440725564956665
   },
   {
-   "id": "nt019_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt019_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.5,
@@ -2787,8 +2787,8 @@
    "bertscore": 0.7171488404273987
   },
   {
-   "id": "nt020_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt020_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2797,8 +2797,8 @@
    "bertscore": 0.7268133759498596
   },
   {
-   "id": "nt023_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt023_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2807,8 +2807,8 @@
    "bertscore": 0.6779206991195679
   },
   {
-   "id": "nt026_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt026_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.6666666666666666,
@@ -2817,8 +2817,8 @@
    "bertscore": 0.8154833912849426
   },
   {
-   "id": "nt030_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt030_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -2827,8 +2827,8 @@
    "bertscore": 0.6716890335083008
   },
   {
-   "id": "nt032_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt032_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 1.0,
@@ -2837,8 +2837,8 @@
    "bertscore": 0.8251824378967285
   },
   {
-   "id": "nt036_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt036_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 1.0,
@@ -2847,8 +2847,8 @@
    "bertscore": 0.8037733435630798
   },
   {
-   "id": "nt041_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt041_noisy",
+   "category": "Cancelamento",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -2857,8 +2857,8 @@
    "bertscore": 0.6940433979034424
   },
   {
-   "id": "nt043_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt043_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -2867,9 +2867,9 @@
    "bertscore": 0.7041264176368713
   },
   {
-   "id": "nt045_ruido",
-   "categoria": "Cancelamento",
-   "strict": "(inválido)",
+   "id": "nt045_noisy",
+   "category": "Cancelamento",
+   "strict": "(invalid)",
    "constrained": "Cancelamento",
    "coverage": 0.5,
    "unsupported_claims": [],
@@ -2877,8 +2877,8 @@
    "bertscore": 0.7432373762130737
   },
   {
-   "id": "nt046_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt046_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -2887,8 +2887,8 @@
    "bertscore": 0.673064649105072
   },
   {
-   "id": "nt048_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt048_noisy",
+   "category": "Cancelamento",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -2897,18 +2897,18 @@
    "bertscore": 0.7127958536148071
   },
   {
-   "id": "nt056_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt056_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
    "unsupported_claims": [],
    "chrF": 21.7409346880731,
-   "bertscore": 0.7004228830337524
+   "bertscore": 0.700423002243042
   },
   {
-   "id": "nt058_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt058_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -2917,8 +2917,8 @@
    "bertscore": 0.8795596361160278
   },
   {
-   "id": "nt062_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt062_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 1.0,
@@ -2927,8 +2927,8 @@
    "bertscore": 0.7449327707290649
   },
   {
-   "id": "nt064_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt064_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.6666666666666666,
@@ -2937,8 +2937,8 @@
    "bertscore": 0.7872710227966309
   },
   {
-   "id": "nt066_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt066_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -2947,8 +2947,8 @@
    "bertscore": 0.7691271901130676
   },
   {
-   "id": "nt068_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt068_noisy",
+   "category": "Dados pessoais",
    "strict": "Avaria técnica",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -2957,8 +2957,8 @@
    "bertscore": 0.7047549486160278
   },
   {
-   "id": "nt073_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt073_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -2967,8 +2967,8 @@
    "bertscore": 0.7750582098960876
   },
   {
-   "id": "nt074_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt074_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -2977,8 +2977,8 @@
    "bertscore": 0.7779986262321472
   },
   {
-   "id": "nt078_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt078_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -2987,8 +2987,8 @@
    "bertscore": 0.6889352798461914
   },
   {
-   "id": "nt080_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt080_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -2997,8 +2997,8 @@
    "bertscore": 0.7085314989089966
   },
   {
-   "id": "nt082_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt082_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -3007,8 +3007,8 @@
    "bertscore": 0.7365778684616089
   },
   {
-   "id": "nt088_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt088_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 1.0,
@@ -3017,8 +3017,8 @@
    "bertscore": 0.7613378763198853
   },
   {
-   "id": "nt095_ruido",
-   "categoria": "Faturação",
+   "id": "nt095_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -3027,8 +3027,8 @@
    "bertscore": 0.689669668674469
   },
   {
-   "id": "nt096_ruido",
-   "categoria": "Faturação",
+   "id": "nt096_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -3037,8 +3037,8 @@
    "bertscore": 0.764186441898346
   },
   {
-   "id": "nt100_ruido",
-   "categoria": "Faturação",
+   "id": "nt100_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3047,8 +3047,8 @@
    "bertscore": 0.6896728277206421
   },
   {
-   "id": "nt101_ruido",
-   "categoria": "Faturação",
+   "id": "nt101_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3057,8 +3057,8 @@
    "bertscore": 0.7295280694961548
   },
   {
-   "id": "nt102_ruido",
-   "categoria": "Faturação",
+   "id": "nt102_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 1.0,
@@ -3067,8 +3067,8 @@
    "bertscore": 0.7889032363891602
   },
   {
-   "id": "nt104_ruido",
-   "categoria": "Faturação",
+   "id": "nt104_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3077,8 +3077,8 @@
    "bertscore": 0.6899963617324829
   },
   {
-   "id": "nt105_ruido",
-   "categoria": "Faturação",
+   "id": "nt105_noisy",
+   "category": "Faturação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -3087,8 +3087,8 @@
    "bertscore": 0.688156247138977
   },
   {
-   "id": "nt109_ruido",
-   "categoria": "Faturação",
+   "id": "nt109_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -3097,8 +3097,8 @@
    "bertscore": 0.8218978643417358
   },
   {
-   "id": "nt112_ruido",
-   "categoria": "Faturação",
+   "id": "nt112_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -3107,8 +3107,8 @@
    "bertscore": 0.7411808371543884
   },
   {
-   "id": "nt116_ruido",
-   "categoria": "Faturação",
+   "id": "nt116_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3117,8 +3117,8 @@
    "bertscore": 0.729035496711731
   },
   {
-   "id": "nt120_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt120_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -3127,8 +3127,8 @@
    "bertscore": 0.709730863571167
   },
   {
-   "id": "nt125_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt125_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.6666666666666666,
@@ -3137,8 +3137,8 @@
    "bertscore": 0.7910401225090027
   },
   {
-   "id": "nt129_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt129_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -3147,8 +3147,8 @@
    "bertscore": 0.7323656678199768
   },
   {
-   "id": "nt131_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt131_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -3157,8 +3157,8 @@
    "bertscore": 0.7708227038383484
   },
   {
-   "id": "nt133_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt133_noisy",
+   "category": "Fora de âmbito",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3167,9 +3167,9 @@
    "bertscore": 0.6815595626831055
   },
   {
-   "id": "nt138_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt138_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -3177,8 +3177,8 @@
    "bertscore": 0.6930093765258789
   },
   {
-   "id": "nt142_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt142_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -3187,8 +3187,8 @@
    "bertscore": 0.6815019845962524
   },
   {
-   "id": "nt145_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt145_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -3197,9 +3197,9 @@
    "bertscore": 0.7201747298240662
   },
   {
-   "id": "nt146_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt146_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -3207,9 +3207,9 @@
    "bertscore": 0.592168927192688
   },
   {
-   "id": "nt147_ruido",
-   "categoria": "Fora de âmbito",
-   "strict": "(inválido)",
+   "id": "nt147_noisy",
+   "category": "Fora de âmbito",
+   "strict": "(invalid)",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -3217,8 +3217,8 @@
    "bertscore": 0.6866589784622192
   },
   {
-   "id": "nt153_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt153_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.5,
@@ -3227,8 +3227,8 @@
    "bertscore": 0.7653531432151794
   },
   {
-   "id": "nt155_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt155_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -3237,8 +3237,8 @@
    "bertscore": 0.8115607500076294
   },
   {
-   "id": "nt156_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt156_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.6666666666666666,
@@ -3247,8 +3247,8 @@
    "bertscore": 0.7828025221824646
   },
   {
-   "id": "nt159_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt159_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -3257,8 +3257,8 @@
    "bertscore": 0.7911115884780884
   },
   {
-   "id": "nt164_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt164_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.5,
@@ -3267,8 +3267,8 @@
    "bertscore": 0.7834710478782654
   },
   {
-   "id": "nt169_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt169_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -3277,8 +3277,8 @@
    "bertscore": 0.743582010269165
   },
   {
-   "id": "nt170_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt170_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.6666666666666666,
@@ -3287,8 +3287,8 @@
    "bertscore": 0.79981529712677
   },
   {
-   "id": "nt172_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt172_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -3297,8 +3297,8 @@
    "bertscore": 0.7514256834983826
   },
   {
-   "id": "nt175_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt175_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -3307,8 +3307,8 @@
    "bertscore": 0.7678775787353516
   },
   {
-   "id": "nt176_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt176_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -3317,8 +3317,8 @@
    "bertscore": 0.7397244572639465
   },
   {
-   "id": "nt182_ruido",
-   "categoria": "Reclamação",
+   "id": "nt182_noisy",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -3327,8 +3327,8 @@
    "bertscore": 0.7163766026496887
   },
   {
-   "id": "nt184_ruido",
-   "categoria": "Reclamação",
+   "id": "nt184_noisy",
+   "category": "Reclamação",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3337,8 +3337,8 @@
    "bertscore": 0.7048540711402893
   },
   {
-   "id": "nt187_ruido",
-   "categoria": "Reclamação",
+   "id": "nt187_noisy",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3347,8 +3347,8 @@
    "bertscore": 0.7230070233345032
   },
   {
-   "id": "nt188_ruido",
-   "categoria": "Reclamação",
+   "id": "nt188_noisy",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -3357,8 +3357,8 @@
    "bertscore": 0.6896759271621704
   },
   {
-   "id": "nt190_ruido",
-   "categoria": "Reclamação",
+   "id": "nt190_noisy",
+   "category": "Reclamação",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3367,8 +3367,8 @@
    "bertscore": 0.7104330062866211
   },
   {
-   "id": "nt193_ruido",
-   "categoria": "Reclamação",
+   "id": "nt193_noisy",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3377,8 +3377,8 @@
    "bertscore": 0.7308164238929749
   },
   {
-   "id": "nt199_ruido",
-   "categoria": "Reclamação",
+   "id": "nt199_noisy",
+   "category": "Reclamação",
    "strict": "Portabilidade",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -3387,8 +3387,8 @@
    "bertscore": 0.7686017155647278
   },
   {
-   "id": "nt201_ruido",
-   "categoria": "Reclamação",
+   "id": "nt201_noisy",
+   "category": "Reclamação",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -3397,8 +3397,8 @@
    "bertscore": 0.6790919303894043
   },
   {
-   "id": "nt206_ruido",
-   "categoria": "Reclamação",
+   "id": "nt206_noisy",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -3407,8 +3407,8 @@
    "bertscore": 0.6512492895126343
   },
   {
-   "id": "nt207_ruido",
-   "categoria": "Reclamação",
+   "id": "nt207_noisy",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3417,8 +3417,8 @@
    "bertscore": 0.6822966933250427
   },
   {
-   "id": "nt211_ruido",
-   "categoria": "Roaming",
+   "id": "nt211_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -3427,8 +3427,8 @@
    "bertscore": 0.8410857915878296
   },
   {
-   "id": "nt212_ruido",
-   "categoria": "Roaming",
+   "id": "nt212_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.0,
@@ -3437,9 +3437,9 @@
    "bertscore": 0.708172619342804
   },
   {
-   "id": "nt216_ruido",
-   "categoria": "Roaming",
-   "strict": "(inválido)",
+   "id": "nt216_noisy",
+   "category": "Roaming",
+   "strict": "(invalid)",
    "constrained": "Roaming",
    "coverage": 0.0,
    "unsupported_claims": [],
@@ -3447,8 +3447,8 @@
    "bertscore": 0.5907871723175049
   },
   {
-   "id": "nt224_ruido",
-   "categoria": "Roaming",
+   "id": "nt224_noisy",
+   "category": "Roaming",
    "strict": "Faturação",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3457,8 +3457,8 @@
    "bertscore": 0.7147088050842285
   },
   {
-   "id": "nt225_ruido",
-   "categoria": "Roaming",
+   "id": "nt225_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.6666666666666666,
@@ -3467,8 +3467,8 @@
    "bertscore": 0.765975296497345
   },
   {
-   "id": "nt226_ruido",
-   "categoria": "Roaming",
+   "id": "nt226_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.0,
@@ -3477,8 +3477,8 @@
    "bertscore": 0.6929091811180115
   },
   {
-   "id": "nt228_ruido",
-   "categoria": "Roaming",
+   "id": "nt228_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -3487,8 +3487,8 @@
    "bertscore": 0.8246413469314575
   },
   {
-   "id": "nt229_ruido",
-   "categoria": "Roaming",
+   "id": "nt229_noisy",
+   "category": "Roaming",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3497,8 +3497,8 @@
    "bertscore": 0.6768571734428406
   },
   {
-   "id": "nt232_ruido",
-   "categoria": "Roaming",
+   "id": "nt232_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
@@ -3507,8 +3507,8 @@
    "bertscore": 0.7222592830657959
   },
   {
-   "id": "nt235_ruido",
-   "categoria": "Roaming",
+   "id": "nt235_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.6666666666666666,
@@ -3517,8 +3517,8 @@
    "bertscore": 0.8959314823150635
   },
   {
-   "id": "nt240_ruido",
-   "categoria": "Tarifários",
+   "id": "nt240_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -3529,8 +3529,8 @@
    "bertscore": 0.7346357703208923
   },
   {
-   "id": "nt248_ruido",
-   "categoria": "Tarifários",
+   "id": "nt248_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -3539,8 +3539,8 @@
    "bertscore": 0.7723327279090881
   },
   {
-   "id": "nt253_ruido",
-   "categoria": "Tarifários",
+   "id": "nt253_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.25,
@@ -3551,8 +3551,8 @@
    "bertscore": 0.7223954200744629
   },
   {
-   "id": "nt254_ruido",
-   "categoria": "Tarifários",
+   "id": "nt254_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -3561,8 +3561,8 @@
    "bertscore": 0.7433793544769287
   },
   {
-   "id": "nt255_ruido",
-   "categoria": "Tarifários",
+   "id": "nt255_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -3571,8 +3571,8 @@
    "bertscore": 0.7421354651451111
   },
   {
-   "id": "nt256_ruido",
-   "categoria": "Tarifários",
+   "id": "nt256_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.5,
@@ -3581,8 +3581,8 @@
    "bertscore": 0.8604211807250977
   },
   {
-   "id": "nt261_ruido",
-   "categoria": "Tarifários",
+   "id": "nt261_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -3591,8 +3591,8 @@
    "bertscore": 0.8346031308174133
   },
   {
-   "id": "nt264_ruido",
-   "categoria": "Tarifários",
+   "id": "nt264_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -3601,8 +3601,8 @@
    "bertscore": 0.69394451379776
   },
   {
-   "id": "nt267_ruido",
-   "categoria": "Tarifários",
+   "id": "nt267_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
@@ -3611,8 +3611,8 @@
    "bertscore": 0.7319612503051758
   },
   {
-   "id": "nt269_ruido",
-   "categoria": "Tarifários",
+   "id": "nt269_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.5,
@@ -3624,7 +3624,7 @@
  "ft_test": [
   {
    "id": "nt007",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3634,7 +3634,7 @@
   },
   {
    "id": "nt011",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.6666666666666666,
@@ -3644,7 +3644,7 @@
   },
   {
    "id": "nt014",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3654,7 +3654,7 @@
   },
   {
    "id": "nt015",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3664,7 +3664,7 @@
   },
   {
    "id": "nt016",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3674,7 +3674,7 @@
   },
   {
    "id": "nt017",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Dados pessoais",
    "constrained": "Cancelamento",
    "coverage": 1.0,
@@ -3684,7 +3684,7 @@
   },
   {
    "id": "nt019",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.5,
@@ -3694,7 +3694,7 @@
   },
   {
    "id": "nt020",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3704,7 +3704,7 @@
   },
   {
    "id": "nt023",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3714,7 +3714,7 @@
   },
   {
    "id": "nt026",
-   "categoria": "Avaria técnica",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.6666666666666666,
@@ -3724,7 +3724,7 @@
   },
   {
    "id": "nt030",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.6666666666666666,
@@ -3734,7 +3734,7 @@
   },
   {
    "id": "nt032",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -3744,7 +3744,7 @@
   },
   {
    "id": "nt036",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 1.0,
@@ -3754,7 +3754,7 @@
   },
   {
    "id": "nt041",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -3764,7 +3764,7 @@
   },
   {
    "id": "nt043",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -3774,7 +3774,7 @@
   },
   {
    "id": "nt045",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -3784,7 +3784,7 @@
   },
   {
    "id": "nt046",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
@@ -3794,7 +3794,7 @@
   },
   {
    "id": "nt048",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -3804,7 +3804,7 @@
   },
   {
    "id": "nt056",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
@@ -3814,7 +3814,7 @@
   },
   {
    "id": "nt058",
-   "categoria": "Cancelamento",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -3824,7 +3824,7 @@
   },
   {
    "id": "nt062",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 1.0,
@@ -3834,7 +3834,7 @@
   },
   {
    "id": "nt064",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.6666666666666666,
@@ -3844,7 +3844,7 @@
   },
   {
    "id": "nt066",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -3854,7 +3854,7 @@
   },
   {
    "id": "nt068",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Reclamação",
    "coverage": 0.5,
@@ -3864,7 +3864,7 @@
   },
   {
    "id": "nt073",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -3874,7 +3874,7 @@
   },
   {
    "id": "nt074",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -3884,7 +3884,7 @@
   },
   {
    "id": "nt078",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -3894,7 +3894,7 @@
   },
   {
    "id": "nt080",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -3904,7 +3904,7 @@
   },
   {
    "id": "nt082",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -3914,7 +3914,7 @@
   },
   {
    "id": "nt088",
-   "categoria": "Dados pessoais",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 1.0,
@@ -3924,7 +3924,7 @@
   },
   {
    "id": "nt095",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -3934,7 +3934,7 @@
   },
   {
    "id": "nt096",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -3944,7 +3944,7 @@
   },
   {
    "id": "nt100",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -3954,7 +3954,7 @@
   },
   {
    "id": "nt101",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -3964,7 +3964,7 @@
   },
   {
    "id": "nt102",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 1.0,
@@ -3974,7 +3974,7 @@
   },
   {
    "id": "nt104",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.5,
@@ -3984,7 +3984,7 @@
   },
   {
    "id": "nt105",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -3994,7 +3994,7 @@
   },
   {
    "id": "nt109",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 1.0,
@@ -4004,7 +4004,7 @@
   },
   {
    "id": "nt112",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -4014,7 +4014,7 @@
   },
   {
    "id": "nt116",
-   "categoria": "Faturação",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.5,
@@ -4024,7 +4024,7 @@
   },
   {
    "id": "nt120",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4034,7 +4034,7 @@
   },
   {
    "id": "nt125",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.3333333333333333,
@@ -4044,7 +4044,7 @@
   },
   {
    "id": "nt129",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -4054,7 +4054,7 @@
   },
   {
    "id": "nt131",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -4064,7 +4064,7 @@
   },
   {
    "id": "nt133",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4074,7 +4074,7 @@
   },
   {
    "id": "nt138",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4084,7 +4084,7 @@
   },
   {
    "id": "nt142",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4094,7 +4094,7 @@
   },
   {
    "id": "nt145",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -4104,7 +4104,7 @@
   },
   {
    "id": "nt146",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4114,7 +4114,7 @@
   },
   {
    "id": "nt147",
-   "categoria": "Fora de âmbito",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4124,7 +4124,7 @@
   },
   {
    "id": "nt153",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.5,
@@ -4134,7 +4134,7 @@
   },
   {
    "id": "nt155",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Cancelamento",
    "coverage": 0.6666666666666666,
@@ -4144,7 +4144,7 @@
   },
   {
    "id": "nt156",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 1.0,
@@ -4154,7 +4154,7 @@
   },
   {
    "id": "nt159",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.6666666666666666,
@@ -4164,7 +4164,7 @@
   },
   {
    "id": "nt164",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.5,
@@ -4174,7 +4174,7 @@
   },
   {
    "id": "nt169",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -4184,7 +4184,7 @@
   },
   {
    "id": "nt170",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -4194,7 +4194,7 @@
   },
   {
    "id": "nt172",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 1.0,
@@ -4204,7 +4204,7 @@
   },
   {
    "id": "nt175",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -4214,7 +4214,7 @@
   },
   {
    "id": "nt176",
-   "categoria": "Portabilidade",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -4224,7 +4224,7 @@
   },
   {
    "id": "nt182",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -4234,7 +4234,7 @@
   },
   {
    "id": "nt184",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Avaria técnica",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -4244,7 +4244,7 @@
   },
   {
    "id": "nt187",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 1.0,
@@ -4254,7 +4254,7 @@
   },
   {
    "id": "nt188",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -4264,7 +4264,7 @@
   },
   {
    "id": "nt190",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -4274,7 +4274,7 @@
   },
   {
    "id": "nt193",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.6666666666666666,
@@ -4284,7 +4284,7 @@
   },
   {
    "id": "nt199",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -4294,7 +4294,7 @@
   },
   {
    "id": "nt201",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -4304,7 +4304,7 @@
   },
   {
    "id": "nt206",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -4314,7 +4314,7 @@
   },
   {
    "id": "nt207",
-   "categoria": "Reclamação",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -4324,7 +4324,7 @@
   },
   {
    "id": "nt211",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.6666666666666666,
@@ -4334,7 +4334,7 @@
   },
   {
    "id": "nt212",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.3333333333333333,
@@ -4344,7 +4344,7 @@
   },
   {
    "id": "nt216",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.75,
@@ -4354,7 +4354,7 @@
   },
   {
    "id": "nt224",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.5,
@@ -4364,7 +4364,7 @@
   },
   {
    "id": "nt225",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.6666666666666666,
@@ -4374,7 +4374,7 @@
   },
   {
    "id": "nt226",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -4384,7 +4384,7 @@
   },
   {
    "id": "nt228",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -4394,7 +4394,7 @@
   },
   {
    "id": "nt229",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -4404,7 +4404,7 @@
   },
   {
    "id": "nt232",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.3333333333333333,
@@ -4414,7 +4414,7 @@
   },
   {
    "id": "nt235",
-   "categoria": "Roaming",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -4424,7 +4424,7 @@
   },
   {
    "id": "nt240",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -4434,7 +4434,7 @@
   },
   {
    "id": "nt248",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -4444,7 +4444,7 @@
   },
   {
    "id": "nt253",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.25,
@@ -4454,7 +4454,7 @@
   },
   {
    "id": "nt254",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -4464,7 +4464,7 @@
   },
   {
    "id": "nt255",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -4474,7 +4474,7 @@
   },
   {
    "id": "nt256",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -4484,7 +4484,7 @@
   },
   {
    "id": "nt261",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -4494,7 +4494,7 @@
   },
   {
    "id": "nt264",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Faturação",
    "coverage": 0.3333333333333333,
@@ -4504,7 +4504,7 @@
   },
   {
    "id": "nt267",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -4514,7 +4514,7 @@
   },
   {
    "id": "nt269",
-   "categoria": "Tarifários",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -4523,10 +4523,10 @@
    "bertscore": 0.7962992191314697
   }
  ],
- "ft_robustez": [
+ "ft_robustness": [
   {
-   "id": "nt007_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt007_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -4535,8 +4535,8 @@
    "bertscore": 0.7278305292129517
   },
   {
-   "id": "nt011_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt011_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -4545,8 +4545,8 @@
    "bertscore": 0.7871449589729309
   },
   {
-   "id": "nt014_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt014_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
@@ -4555,8 +4555,8 @@
    "bertscore": 0.7365517020225525
   },
   {
-   "id": "nt015_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt015_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -4565,8 +4565,8 @@
    "bertscore": 0.6858047842979431
   },
   {
-   "id": "nt016_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt016_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -4575,8 +4575,8 @@
    "bertscore": 0.639614999294281
   },
   {
-   "id": "nt017_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt017_noisy",
+   "category": "Avaria técnica",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -4585,8 +4585,8 @@
    "bertscore": 0.7616544365882874
   },
   {
-   "id": "nt019_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt019_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.5,
@@ -4595,8 +4595,8 @@
    "bertscore": 0.7321521043777466
   },
   {
-   "id": "nt020_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt020_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -4605,8 +4605,8 @@
    "bertscore": 0.7422103881835938
   },
   {
-   "id": "nt023_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt023_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -4615,8 +4615,8 @@
    "bertscore": 0.7178085446357727
   },
   {
-   "id": "nt026_ruido",
-   "categoria": "Avaria técnica",
+   "id": "nt026_noisy",
+   "category": "Avaria técnica",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.3333333333333333,
@@ -4625,8 +4625,8 @@
    "bertscore": 0.7044493556022644
   },
   {
-   "id": "nt030_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt030_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -4635,8 +4635,8 @@
    "bertscore": 0.7451089024543762
   },
   {
-   "id": "nt032_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt032_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 1.0,
@@ -4645,8 +4645,8 @@
    "bertscore": 0.8441383242607117
   },
   {
-   "id": "nt036_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt036_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -4655,8 +4655,8 @@
    "bertscore": 0.6849040985107422
   },
   {
-   "id": "nt041_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt041_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -4665,8 +4665,8 @@
    "bertscore": 0.6946272850036621
   },
   {
-   "id": "nt043_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt043_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.5,
@@ -4675,8 +4675,8 @@
    "bertscore": 0.8037397861480713
   },
   {
-   "id": "nt045_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt045_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -4685,8 +4685,8 @@
    "bertscore": 0.7308260202407837
   },
   {
-   "id": "nt046_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt046_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
@@ -4695,8 +4695,8 @@
    "bertscore": 0.7321813106536865
   },
   {
-   "id": "nt048_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt048_noisy",
+   "category": "Cancelamento",
    "strict": "Avaria técnica",
    "constrained": "Avaria técnica",
    "coverage": 0.0,
@@ -4705,8 +4705,8 @@
    "bertscore": 0.6889709830284119
   },
   {
-   "id": "nt056_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt056_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.3333333333333333,
@@ -4715,8 +4715,8 @@
    "bertscore": 0.7268807888031006
   },
   {
-   "id": "nt058_ruido",
-   "categoria": "Cancelamento",
+   "id": "nt058_noisy",
+   "category": "Cancelamento",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -4725,8 +4725,8 @@
    "bertscore": 0.7200051546096802
   },
   {
-   "id": "nt062_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt062_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 1.0,
@@ -4735,8 +4735,8 @@
    "bertscore": 0.7859381437301636
   },
   {
-   "id": "nt064_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt064_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -4745,8 +4745,8 @@
    "bertscore": 0.7666035294532776
   },
   {
-   "id": "nt066_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt066_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -4755,8 +4755,8 @@
    "bertscore": 0.7543829679489136
   },
   {
-   "id": "nt068_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt068_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Reclamação",
    "coverage": 0.5,
@@ -4765,8 +4765,8 @@
    "bertscore": 0.7251511812210083
   },
   {
-   "id": "nt073_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt073_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -4775,8 +4775,8 @@
    "bertscore": 0.716026246547699
   },
   {
-   "id": "nt074_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt074_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -4785,8 +4785,8 @@
    "bertscore": 0.7850929498672485
   },
   {
-   "id": "nt078_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt078_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -4795,8 +4795,8 @@
    "bertscore": 0.7417101263999939
   },
   {
-   "id": "nt080_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt080_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -4805,8 +4805,8 @@
    "bertscore": 0.7087345123291016
   },
   {
-   "id": "nt082_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt082_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.5,
@@ -4815,8 +4815,8 @@
    "bertscore": 0.7569118142127991
   },
   {
-   "id": "nt088_ruido",
-   "categoria": "Dados pessoais",
+   "id": "nt088_noisy",
+   "category": "Dados pessoais",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -4825,8 +4825,8 @@
    "bertscore": 0.6919571161270142
   },
   {
-   "id": "nt095_ruido",
-   "categoria": "Faturação",
+   "id": "nt095_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -4835,8 +4835,8 @@
    "bertscore": 0.782745361328125
   },
   {
-   "id": "nt096_ruido",
-   "categoria": "Faturação",
+   "id": "nt096_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -4845,8 +4845,8 @@
    "bertscore": 0.7681808471679688
   },
   {
-   "id": "nt100_ruido",
-   "categoria": "Faturação",
+   "id": "nt100_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -4855,8 +4855,8 @@
    "bertscore": 0.7020024061203003
   },
   {
-   "id": "nt101_ruido",
-   "categoria": "Faturação",
+   "id": "nt101_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -4865,8 +4865,8 @@
    "bertscore": 0.6714391708374023
   },
   {
-   "id": "nt102_ruido",
-   "categoria": "Faturação",
+   "id": "nt102_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -4875,8 +4875,8 @@
    "bertscore": 0.7937576770782471
   },
   {
-   "id": "nt104_ruido",
-   "categoria": "Faturação",
+   "id": "nt104_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -4885,8 +4885,8 @@
    "bertscore": 0.7144442200660706
   },
   {
-   "id": "nt105_ruido",
-   "categoria": "Faturação",
+   "id": "nt105_noisy",
+   "category": "Faturação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -4895,8 +4895,8 @@
    "bertscore": 0.7577513456344604
   },
   {
-   "id": "nt109_ruido",
-   "categoria": "Faturação",
+   "id": "nt109_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -4905,8 +4905,8 @@
    "bertscore": 0.7798661589622498
   },
   {
-   "id": "nt112_ruido",
-   "categoria": "Faturação",
+   "id": "nt112_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -4915,8 +4915,8 @@
    "bertscore": 0.7405222058296204
   },
   {
-   "id": "nt116_ruido",
-   "categoria": "Faturação",
+   "id": "nt116_noisy",
+   "category": "Faturação",
    "strict": "Faturação",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -4925,8 +4925,8 @@
    "bertscore": 0.7014639973640442
   },
   {
-   "id": "nt120_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt120_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4935,8 +4935,8 @@
    "bertscore": 0.8324573636054993
   },
   {
-   "id": "nt125_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt125_noisy",
+   "category": "Fora de âmbito",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.3333333333333333,
@@ -4945,8 +4945,8 @@
    "bertscore": 0.7258563041687012
   },
   {
-   "id": "nt129_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt129_noisy",
+   "category": "Fora de âmbito",
    "strict": "Dados pessoais",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -4955,8 +4955,8 @@
    "bertscore": 0.7765008211135864
   },
   {
-   "id": "nt131_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt131_noisy",
+   "category": "Fora de âmbito",
    "strict": "Portabilidade",
    "constrained": "Reclamação",
    "coverage": 0.5,
@@ -4965,8 +4965,8 @@
    "bertscore": 0.7526363134384155
   },
   {
-   "id": "nt133_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt133_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4975,8 +4975,8 @@
    "bertscore": 0.8917561769485474
   },
   {
-   "id": "nt138_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt138_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4985,8 +4985,8 @@
    "bertscore": 0.8570183515548706
   },
   {
-   "id": "nt142_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt142_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -4995,8 +4995,8 @@
    "bertscore": 0.8188493847846985
   },
   {
-   "id": "nt145_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt145_noisy",
+   "category": "Fora de âmbito",
    "strict": "Dados pessoais",
    "constrained": "Dados pessoais",
    "coverage": 0.0,
@@ -5005,8 +5005,8 @@
    "bertscore": 0.7310242652893066
   },
   {
-   "id": "nt146_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt146_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -5015,8 +5015,8 @@
    "bertscore": 0.893936812877655
   },
   {
-   "id": "nt147_ruido",
-   "categoria": "Fora de âmbito",
+   "id": "nt147_noisy",
+   "category": "Fora de âmbito",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 1.0,
@@ -5025,8 +5025,8 @@
    "bertscore": 0.8327409029006958
   },
   {
-   "id": "nt153_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt153_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 1.0,
@@ -5035,8 +5035,8 @@
    "bertscore": 0.8823648691177368
   },
   {
-   "id": "nt155_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt155_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Cancelamento",
    "coverage": 0.6666666666666666,
@@ -5045,8 +5045,8 @@
    "bertscore": 0.7819266319274902
   },
   {
-   "id": "nt156_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt156_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.6666666666666666,
@@ -5055,8 +5055,8 @@
    "bertscore": 0.7374923229217529
   },
   {
-   "id": "nt159_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt159_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -5065,18 +5065,18 @@
    "bertscore": 0.6650896072387695
   },
   {
-   "id": "nt164_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt164_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.5,
    "unsupported_claims": [],
    "chrF": 23.259438949009876,
-   "bertscore": 0.735187828540802
+   "bertscore": 0.7351878881454468
   },
   {
-   "id": "nt169_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt169_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -5085,8 +5085,8 @@
    "bertscore": 0.800910234451294
   },
   {
-   "id": "nt170_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt170_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -5095,8 +5095,8 @@
    "bertscore": 0.6699439883232117
   },
   {
-   "id": "nt172_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt172_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 1.0,
@@ -5105,8 +5105,8 @@
    "bertscore": 0.8515093922615051
   },
   {
-   "id": "nt175_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt175_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.3333333333333333,
@@ -5115,8 +5115,8 @@
    "bertscore": 0.7011572122573853
   },
   {
-   "id": "nt176_ruido",
-   "categoria": "Portabilidade",
+   "id": "nt176_noisy",
+   "category": "Portabilidade",
    "strict": "Portabilidade",
    "constrained": "Portabilidade",
    "coverage": 0.0,
@@ -5125,8 +5125,8 @@
    "bertscore": 0.6832296252250671
   },
   {
-   "id": "nt182_ruido",
-   "categoria": "Reclamação",
+   "id": "nt182_noisy",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.5,
@@ -5135,8 +5135,8 @@
    "bertscore": 0.7850784063339233
   },
   {
-   "id": "nt184_ruido",
-   "categoria": "Reclamação",
+   "id": "nt184_noisy",
+   "category": "Reclamação",
    "strict": "Avaria técnica",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -5145,8 +5145,8 @@
    "bertscore": 0.7031949758529663
   },
   {
-   "id": "nt187_ruido",
-   "categoria": "Reclamação",
+   "id": "nt187_noisy",
+   "category": "Reclamação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 1.0,
@@ -5155,8 +5155,8 @@
    "bertscore": 0.8969123959541321
   },
   {
-   "id": "nt188_ruido",
-   "categoria": "Reclamação",
+   "id": "nt188_noisy",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -5165,8 +5165,8 @@
    "bertscore": 0.6712132096290588
   },
   {
-   "id": "nt190_ruido",
-   "categoria": "Reclamação",
+   "id": "nt190_noisy",
+   "category": "Reclamação",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -5175,8 +5175,8 @@
    "bertscore": 0.7159968614578247
   },
   {
-   "id": "nt193_ruido",
-   "categoria": "Reclamação",
+   "id": "nt193_noisy",
+   "category": "Reclamação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 0.6666666666666666,
@@ -5185,8 +5185,8 @@
    "bertscore": 0.8644428849220276
   },
   {
-   "id": "nt199_ruido",
-   "categoria": "Reclamação",
+   "id": "nt199_noisy",
+   "category": "Reclamação",
    "strict": "Cancelamento",
    "constrained": "Reclamação",
    "coverage": 0.0,
@@ -5195,8 +5195,8 @@
    "bertscore": 0.7081412672996521
   },
   {
-   "id": "nt201_ruido",
-   "categoria": "Reclamação",
+   "id": "nt201_noisy",
+   "category": "Reclamação",
    "strict": "Cancelamento",
    "constrained": "Cancelamento",
    "coverage": 0.0,
@@ -5205,8 +5205,8 @@
    "bertscore": 0.7213480472564697
   },
   {
-   "id": "nt206_ruido",
-   "categoria": "Reclamação",
+   "id": "nt206_noisy",
+   "category": "Reclamação",
    "strict": "Fora de âmbito",
    "constrained": "Fora de âmbito",
    "coverage": 0.0,
@@ -5215,8 +5215,8 @@
    "bertscore": 0.6536449193954468
   },
   {
-   "id": "nt207_ruido",
-   "categoria": "Reclamação",
+   "id": "nt207_noisy",
+   "category": "Reclamação",
    "strict": "Reclamação",
    "constrained": "Reclamação",
    "coverage": 1.0,
@@ -5225,8 +5225,8 @@
    "bertscore": 0.8864567279815674
   },
   {
-   "id": "nt211_ruido",
-   "categoria": "Roaming",
+   "id": "nt211_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.6666666666666666,
@@ -5235,8 +5235,8 @@
    "bertscore": 0.7968602776527405
   },
   {
-   "id": "nt212_ruido",
-   "categoria": "Roaming",
+   "id": "nt212_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.3333333333333333,
@@ -5245,8 +5245,8 @@
    "bertscore": 0.7199476361274719
   },
   {
-   "id": "nt216_ruido",
-   "categoria": "Roaming",
+   "id": "nt216_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Tarifários",
    "coverage": 0.75,
@@ -5255,8 +5255,8 @@
    "bertscore": 0.8573325276374817
   },
   {
-   "id": "nt224_ruido",
-   "categoria": "Roaming",
+   "id": "nt224_noisy",
+   "category": "Roaming",
    "strict": "Faturação",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -5265,8 +5265,8 @@
    "bertscore": 0.7100485563278198
   },
   {
-   "id": "nt225_ruido",
-   "categoria": "Roaming",
+   "id": "nt225_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -5275,8 +5275,8 @@
    "bertscore": 0.8041437864303589
   },
   {
-   "id": "nt226_ruido",
-   "categoria": "Roaming",
+   "id": "nt226_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.0,
@@ -5285,8 +5285,8 @@
    "bertscore": 0.7304533123970032
   },
   {
-   "id": "nt228_ruido",
-   "categoria": "Roaming",
+   "id": "nt228_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 0.6666666666666666,
@@ -5295,8 +5295,8 @@
    "bertscore": 0.7883034944534302
   },
   {
-   "id": "nt229_ruido",
-   "categoria": "Roaming",
+   "id": "nt229_noisy",
+   "category": "Roaming",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.0,
@@ -5305,8 +5305,8 @@
    "bertscore": 0.7066075801849365
   },
   {
-   "id": "nt232_ruido",
-   "categoria": "Roaming",
+   "id": "nt232_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -5315,8 +5315,8 @@
    "bertscore": 0.834857165813446
   },
   {
-   "id": "nt235_ruido",
-   "categoria": "Roaming",
+   "id": "nt235_noisy",
+   "category": "Roaming",
    "strict": "Roaming",
    "constrained": "Roaming",
    "coverage": 1.0,
@@ -5325,8 +5325,8 @@
    "bertscore": 0.8783087134361267
   },
   {
-   "id": "nt240_ruido",
-   "categoria": "Tarifários",
+   "id": "nt240_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.6666666666666666,
@@ -5335,8 +5335,8 @@
    "bertscore": 0.8143008947372437
   },
   {
-   "id": "nt248_ruido",
-   "categoria": "Tarifários",
+   "id": "nt248_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -5345,8 +5345,8 @@
    "bertscore": 0.8501126170158386
   },
   {
-   "id": "nt253_ruido",
-   "categoria": "Tarifários",
+   "id": "nt253_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.25,
@@ -5355,8 +5355,8 @@
    "bertscore": 0.8029685020446777
   },
   {
-   "id": "nt254_ruido",
-   "categoria": "Tarifários",
+   "id": "nt254_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -5365,8 +5365,8 @@
    "bertscore": 0.6768959760665894
   },
   {
-   "id": "nt255_ruido",
-   "categoria": "Tarifários",
+   "id": "nt255_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
@@ -5375,8 +5375,8 @@
    "bertscore": 0.7235342264175415
   },
   {
-   "id": "nt256_ruido",
-   "categoria": "Tarifários",
+   "id": "nt256_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.0,
@@ -5385,8 +5385,8 @@
    "bertscore": 0.7714489698410034
   },
   {
-   "id": "nt261_ruido",
-   "categoria": "Tarifários",
+   "id": "nt261_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 1.0,
@@ -5395,8 +5395,8 @@
    "bertscore": 0.8293359279632568
   },
   {
-   "id": "nt264_ruido",
-   "categoria": "Tarifários",
+   "id": "nt264_noisy",
+   "category": "Tarifários",
    "strict": "Faturação",
    "constrained": "Faturação",
    "coverage": 0.6666666666666666,
@@ -5405,8 +5405,8 @@
    "bertscore": 0.7567407488822937
   },
   {
-   "id": "nt267_ruido",
-   "categoria": "Tarifários",
+   "id": "nt267_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.3333333333333333,
@@ -5417,8 +5417,8 @@
    "bertscore": 0.7243779301643372
   },
   {
-   "id": "nt269_ruido",
-   "categoria": "Tarifários",
+   "id": "nt269_noisy",
+   "category": "Tarifários",
    "strict": "Tarifários",
    "constrained": "Tarifários",
    "coverage": 0.5,

@@ -42,6 +42,6 @@ P, R, F = score(["Olá, tudo bem"], ["Olá, está tudo bem"], model_type="bert-b
 print("bertscore ok", float(F[0]))
 
 import ollama
-r = ollama.chat(model="qwen2.5:7b-instruct", messages=[{"role": "user", "content": "Responde só 'ok'."}],
+r = ollama.chat(model="qwen2.5:7b-instruct", messages=[{"role": "user", "content": "Reply with just 'ok'."}],
                 options={"temperature": 0})
 print("ollama judge:", r["message"]["content"])

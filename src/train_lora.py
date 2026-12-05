@@ -1,6 +1,6 @@
-"""Supervised fine-tuning with LoRA (Proj2 recipe), loss only on the assistant answer.
+"""Supervised fine-tuning with LoRA, loss only on the assistant answer.
 
-Recipe (Proj2): r=8, alpha=16, dropout=0.05, target q_proj/v_proj, AdamW lr=2e-4,
+Recipe: r=8, alpha=16, dropout=0.05, target q_proj/v_proj, AdamW lr=2e-4,
 effective batch 4, up to 5 epochs, early stopping on validation loss with patience 2.
 Locally (Intel Arc XPU) the base is bf16 = LoRA; on a CUDA GPU pass --qlora for 4-bit NF4 = QLoRA.
 """
@@ -32,7 +32,7 @@ dev, DTYPE = device_and_dtype()
 from transformers import AutoModelForCausalLM, AutoTokenizer  # noqa: E402
 
 tok = AutoTokenizer.from_pretrained(MODEL_ID)
-if args.qlora:  # Colab / NVIDIA path
+if args.qlora:  # NVIDIA / Colab path
     from transformers import BitsAndBytesConfig
     from peft import prepare_model_for_kbit_training
     bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
@@ -55,7 +55,7 @@ model.print_trainable_parameters()
 
 def encode(row):
     """Prompt tokens get label -100 (no loss); answer tokens + <|im_end|> get loss."""
-    prompt = tok.apply_chat_template(build_messages(row["pedido"]), add_generation_prompt=True, tokenize=False)
+    prompt = tok.apply_chat_template(build_messages(row["request"]), add_generation_prompt=True, tokenize=False)
     answer = target_json(row) + tok.eos_token  # eos teaches the model to stop
     p_ids = tok(prompt, add_special_tokens=False).input_ids
     a_ids = tok(answer, add_special_tokens=False).input_ids
@@ -64,7 +64,7 @@ def encode(row):
 
 train = [encode(r) for r in read_jsonl(DATA / "splits" / "train.jsonl")]
 val = [encode(r) for r in read_jsonl(DATA / "splits" / "val.jsonl")]
-print(f"train={len(train)} val={len(val)} prompt≈{len(train[0][0])} tokens")
+print(f"train={len(train)} val={len(val)} prompt~{len(train[0][0])} tokens")
 
 opt = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad], lr=args.lr, weight_decay=0.0)
 steps_per_epoch = math.ceil(len(train) / args.batch)

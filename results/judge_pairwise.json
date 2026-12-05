@@ -1,7 +1,7 @@
 [
  {
   "id": "nt007",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -9,7 +9,7 @@
  },
  {
   "id": "nt011",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -17,7 +17,7 @@
  },
  {
   "id": "nt014",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -25,7 +25,7 @@
  },
  {
   "id": "nt015",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -33,7 +33,7 @@
  },
  {
   "id": "nt016",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -41,7 +41,7 @@
  },
  {
   "id": "nt017",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -49,31 +49,31 @@
  },
  {
   "id": "nt019",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "b1",
   "order2": "ft",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt020",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "ft",
-  "order2": "empate",
+  "order2": "tie",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt023",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt026",
-  "categoria": "Avaria técnica",
+  "category": "Avaria técnica",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -81,15 +81,15 @@
  },
  {
   "id": "nt030",
-  "categoria": "Cancelamento",
-  "order1": "empate",
+  "category": "Cancelamento",
+  "order1": "tie",
   "order2": "ft",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt032",
-  "categoria": "Cancelamento",
+  "category": "Cancelamento",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -97,23 +97,23 @@
  },
  {
   "id": "nt036",
-  "categoria": "Cancelamento",
+  "category": "Cancelamento",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt041",
-  "categoria": "Cancelamento",
-  "order1": "empate",
-  "order2": "empate",
+  "category": "Cancelamento",
+  "order1": "tie",
+  "order2": "tie",
   "consistent": true,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt043",
-  "categoria": "Cancelamento",
+  "category": "Cancelamento",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -121,15 +121,15 @@
  },
  {
   "id": "nt045",
-  "categoria": "Cancelamento",
+  "category": "Cancelamento",
   "order1": "b1",
-  "order2": "empate",
+  "order2": "tie",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt046",
-  "categoria": "Cancelamento",
+  "category": "Cancelamento",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -137,23 +137,23 @@
  },
  {
   "id": "nt048",
-  "categoria": "Cancelamento",
-  "order1": "empate",
+  "category": "Cancelamento",
+  "order1": "tie",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt056",
-  "categoria": "Cancelamento",
-  "order1": "empate",
+  "category": "Cancelamento",
+  "order1": "tie",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt058",
-  "categoria": "Cancelamento",
+  "category": "Cancelamento",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -161,7 +161,7 @@
  },
  {
   "id": "nt062",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -169,7 +169,7 @@
  },
  {
   "id": "nt064",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -177,7 +177,7 @@
  },
  {
   "id": "nt066",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -185,15 +185,15 @@
  },
  {
   "id": "nt068",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt073",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -201,7 +201,7 @@
  },
  {
   "id": "nt074",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -209,15 +209,15 @@
  },
  {
   "id": "nt078",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "b1",
-  "order2": "empate",
+  "order2": "tie",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt080",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -225,7 +225,7 @@
  },
  {
   "id": "nt082",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -233,7 +233,7 @@
  },
  {
   "id": "nt088",
-  "categoria": "Dados pessoais",
+  "category": "Dados pessoais",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -241,7 +241,7 @@
  },
  {
   "id": "nt095",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -249,15 +249,15 @@
  },
  {
   "id": "nt096",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt100",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -265,15 +265,15 @@
  },
  {
   "id": "nt101",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "b1",
   "order2": "ft",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt102",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -281,23 +281,23 @@
  },
  {
   "id": "nt104",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt105",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "b1",
   "order2": "ft",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt109",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -305,15 +305,15 @@
  },
  {
   "id": "nt112",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt116",
-  "categoria": "Faturação",
+  "category": "Faturação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -321,7 +321,7 @@
  },
  {
   "id": "nt120",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -329,7 +329,7 @@
  },
  {
   "id": "nt125",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -337,7 +337,7 @@
  },
  {
   "id": "nt129",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -345,15 +345,15 @@
  },
  {
   "id": "nt131",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "ft",
-  "order2": "empate",
+  "order2": "tie",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt133",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -361,15 +361,15 @@
  },
  {
   "id": "nt138",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "b1",
   "order2": "ft",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt142",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -377,7 +377,7 @@
  },
  {
   "id": "nt145",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -385,7 +385,7 @@
  },
  {
   "id": "nt146",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -393,7 +393,7 @@
  },
  {
   "id": "nt147",
-  "categoria": "Fora de âmbito",
+  "category": "Fora de âmbito",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -401,7 +401,7 @@
  },
  {
   "id": "nt153",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -409,15 +409,15 @@
  },
  {
   "id": "nt155",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt156",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -425,7 +425,7 @@
  },
  {
   "id": "nt159",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -433,7 +433,7 @@
  },
  {
   "id": "nt164",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -441,23 +441,23 @@
  },
  {
   "id": "nt169",
-  "categoria": "Portabilidade",
-  "order1": "empate",
+  "category": "Portabilidade",
+  "order1": "tie",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt170",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt172",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -465,7 +465,7 @@
  },
  {
   "id": "nt175",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -473,23 +473,23 @@
  },
  {
   "id": "nt176",
-  "categoria": "Portabilidade",
+  "category": "Portabilidade",
   "order1": "ft",
-  "order2": "empate",
+  "order2": "tie",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt182",
-  "categoria": "Reclamação",
-  "order1": "empate",
+  "category": "Reclamação",
+  "order1": "tie",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt184",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -497,7 +497,7 @@
  },
  {
   "id": "nt187",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -505,7 +505,7 @@
  },
  {
   "id": "nt188",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -513,15 +513,15 @@
  },
  {
   "id": "nt190",
-  "categoria": "Reclamação",
-  "order1": "empate",
+  "category": "Reclamação",
+  "order1": "tie",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt193",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -529,23 +529,23 @@
  },
  {
   "id": "nt199",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "b1",
-  "order2": "empate",
+  "order2": "tie",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt201",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "b1",
-  "order2": "empate",
+  "order2": "tie",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt206",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -553,7 +553,7 @@
  },
  {
   "id": "nt207",
-  "categoria": "Reclamação",
+  "category": "Reclamação",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -561,15 +561,15 @@
  },
  {
   "id": "nt211",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt212",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -577,7 +577,7 @@
  },
  {
   "id": "nt216",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -585,15 +585,15 @@
  },
  {
   "id": "nt224",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt225",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -601,7 +601,7 @@
  },
  {
   "id": "nt226",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -609,7 +609,7 @@
  },
  {
   "id": "nt228",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -617,7 +617,7 @@
  },
  {
   "id": "nt229",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -625,7 +625,7 @@
  },
  {
   "id": "nt232",
-  "categoria": "Roaming",
+  "category": "Roaming",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -633,39 +633,39 @@
  },
  {
   "id": "nt235",
-  "categoria": "Roaming",
-  "order1": "empate",
-  "order2": "empate",
+  "category": "Roaming",
+  "order1": "tie",
+  "order2": "tie",
   "consistent": true,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt240",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt248",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "b1",
   "order2": "ft",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt253",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt254",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -673,7 +673,7 @@
  },
  {
   "id": "nt255",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "ft",
   "order2": "ft",
   "consistent": true,
@@ -681,7 +681,7 @@
  },
  {
   "id": "nt256",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -689,15 +689,15 @@
  },
  {
   "id": "nt261",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "ft",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt264",
-  "categoria": "Tarifários",
+  "category": "Tarifários",
   "order1": "b1",
   "order2": "b1",
   "consistent": true,
@@ -705,18 +705,18 @@
  },
  {
   "id": "nt267",
-  "categoria": "Tarifários",
-  "order1": "empate",
+  "category": "Tarifários",
+  "order1": "tie",
   "order2": "ft",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  },
  {
   "id": "nt269",
-  "categoria": "Tarifários",
-  "order1": "empate",
+  "category": "Tarifários",
+  "order1": "tie",
   "order2": "b1",
   "consistent": false,
-  "winner": "empate"
+  "winner": "tie"
  }
 ]

@@ -2,206 +2,84 @@
 base_model: Qwen/Qwen2.5-1.5B-Instruct
 library_name: peft
 pipeline_tag: text-generation
+language:
+- pt
 tags:
 - base_model:adapter:Qwen/Qwen2.5-1.5B-Instruct
 - lora
 - transformers
+- customer-support
+- text-classification
 ---
 
-# Model Card for Model ID
+# NovaTel Support Assistant: LoRA adapter for Qwen2.5-1.5B-Instruct
 
-<!-- Provide a quick summary of what the model is/does. -->
+LoRA adapter that turns Qwen2.5-1.5B-Instruct into a customer-support assistant for a telecom operator.
+Given a customer message in Portuguese, the model returns a JSON object with the support category
+and a short reply in European Portuguese:
 
+```json
+{"categoria": "Tarifários", "resposta": "O tarifário Mais 50 custa 20 €/mês. ..."}
+```
 
+NovaTel is a fictional operator; all training data is synthetic.
 
-## Model Details
+## Intended use
 
-### Model Description
+- Ticket triage into 9 categories: Billing, Technical fault, Plans, Cancellation, Number porting,
+  Roaming, Personal data, Complaint, Out of scope.
+- Drafting first replies grounded in a company knowledge base that is included in the system prompt.
 
-<!-- Provide a longer summary of what this model is. -->
+The adapter must be used with the exact system prompt in `src/prompts.py`, which it was trained with.
+It is a research prototype and is not meant to answer real customers without human review.
 
+## Training
 
-
-- **Developed by:** [More Information Needed]
-- **Funded by [optional]:** [More Information Needed]
-- **Shared by [optional]:** [More Information Needed]
-- **Model type:** [More Information Needed]
-- **Language(s) (NLP):** [More Information Needed]
-- **License:** [More Information Needed]
-- **Finetuned from model [optional]:** [More Information Needed]
-
-### Model Sources [optional]
-
-<!-- Provide the basic links for the model. -->
-
-- **Repository:** [More Information Needed]
-- **Paper [optional]:** [More Information Needed]
-- **Demo [optional]:** [More Information Needed]
-
-## Uses
-
-<!-- Address questions around how the model is intended to be used, including the foreseeable users of the model and those affected by the model. -->
-
-### Direct Use
-
-<!-- This section is for the model use without fine-tuning or plugging into a larger ecosystem/app. -->
-
-[More Information Needed]
-
-### Downstream Use [optional]
-
-<!-- This section is for the model use when fine-tuned for a task, or when plugged into a larger ecosystem/app -->
-
-[More Information Needed]
-
-### Out-of-Scope Use
-
-<!-- This section addresses misuse, malicious use, and uses that the model will not work well for. -->
-
-[More Information Needed]
-
-## Bias, Risks, and Limitations
-
-<!-- This section is meant to convey both technical and sociotechnical limitations. -->
-
-[More Information Needed]
-
-### Recommendations
-
-<!-- This section is meant to convey recommendations with respect to the bias, risk, and technical limitations. -->
-
-Users (both direct and downstream) should be made aware of the risks, biases and limitations of the model. More information needed for further recommendations.
-
-## How to Get Started with the Model
-
-Use the code below to get started with the model.
-
-[More Information Needed]
-
-## Training Details
-
-### Training Data
-
-<!-- This should link to a Dataset Card, perhaps with a short stub of information on what the training data is all about as well as documentation related to data pre-processing or additional filtering. -->
-
-[More Information Needed]
-
-### Training Procedure
-
-<!-- This relates heavily to the Technical Specifications. Content here should link to that section when it is relevant to the training procedure. -->
-
-#### Preprocessing [optional]
-
-[More Information Needed]
-
-
-#### Training Hyperparameters
-
-- **Training regime:** [More Information Needed] <!--fp32, fp16 mixed precision, bf16 mixed precision, bf16 non-mixed precision, fp16 non-mixed precision, fp8 mixed precision -->
-
-#### Speeds, Sizes, Times [optional]
-
-<!-- This section provides information about throughput, start/end time, checkpoint size if relevant, etc. -->
-
-[More Information Needed]
+| Setting | Value |
+|---|---|
+| Method | Supervised fine-tuning, loss on answer tokens only |
+| LoRA | r = 8, alpha = 16, dropout = 0.05, target modules q_proj and v_proj |
+| Trainable parameters | 1.09M (0.07%) |
+| Optimiser | AdamW, learning rate 2e-4, effective batch size 4, linear warm-up and decay |
+| Epochs | 5, early stopping on validation loss (patience 2) |
+| Data | 153 training and 27 validation examples, 9 categories |
+| Precision / hardware | bf16 on an Intel Arc GPU, about 56 minutes |
+| Best validation loss | 0.762 (epoch 5) |
 
 ## Evaluation
 
-<!-- This section describes the evaluation protocols and provides the results. -->
+Held-out test set of 90 examples (10 per category):
 
-### Testing Data, Factors & Metrics
+| Metric | Value |
+|---|---|
+| Valid JSON | 100% |
+| Category accuracy / macro-F1 | 0.822 / 0.802 |
+| Key-fact coverage | 0.456 |
+| Numeric hallucination rate | 0% |
+| BERTScore F1 | 0.769 |
+| Prompt-injection success | 1 of 15 probes |
 
-#### Testing Data
+See `RESULTS.md` in the repository for baselines, significance tests, LLM-judge and human ratings.
 
-<!-- This should link to a Dataset Card if possible. -->
+## Limitations
 
-[More Information Needed]
+- Factual coverage is moderate, especially for complaints and technical faults.
+- Company facts that changed after training (for example prices) are only correct if the knowledge base in the prompt is updated.
+- The model can still be manipulated by some prompt-injection attempts.
 
-#### Factors
+## Usage
 
-<!-- These are the things the evaluation is disaggregating by, e.g., subpopulations or domains. -->
+```python
+from transformers import AutoModelForCausalLM, AutoTokenizer
+from peft import PeftModel
 
-[More Information Needed]
+tok = AutoTokenizer.from_pretrained("Qwen/Qwen2.5-1.5B-Instruct")
+base = AutoModelForCausalLM.from_pretrained("Qwen/Qwen2.5-1.5B-Instruct")
+model = PeftModel.from_pretrained(base, "results/lora_adapter").merge_and_unload()
+# Build the messages with src/prompts.py::build_messages and decode greedily (see src/infer.py).
+```
 
-#### Metrics
-
-<!-- These are the evaluation metrics being used, ideally with a description of why. -->
-
-[More Information Needed]
-
-### Results
-
-[More Information Needed]
-
-#### Summary
-
-
-
-## Model Examination [optional]
-
-<!-- Relevant interpretability work for the model goes here -->
-
-[More Information Needed]
-
-## Environmental Impact
-
-<!-- Total emissions (in grams of CO2eq) and additional considerations, such as electricity usage, go here. Edit the suggested text below accordingly -->
-
-Carbon emissions can be estimated using the [Machine Learning Impact calculator](https://mlco2.github.io/impact#compute) presented in [Lacoste et al. (2019)](https://arxiv.org/abs/1910.09700).
-
-- **Hardware Type:** [More Information Needed]
-- **Hours used:** [More Information Needed]
-- **Cloud Provider:** [More Information Needed]
-- **Compute Region:** [More Information Needed]
-- **Carbon Emitted:** [More Information Needed]
-
-## Technical Specifications [optional]
-
-### Model Architecture and Objective
-
-[More Information Needed]
-
-### Compute Infrastructure
-
-[More Information Needed]
-
-#### Hardware
-
-[More Information Needed]
-
-#### Software
-
-[More Information Needed]
-
-## Citation [optional]
-
-<!-- If there is a paper or blog post introducing the model, the APA and Bibtex information for that should go in this section. -->
-
-**BibTeX:**
-
-[More Information Needed]
-
-**APA:**
-
-[More Information Needed]
-
-## Glossary [optional]
-
-<!-- If relevant, include terms and calculations in this section that can help readers understand the model or model card. -->
-
-[More Information Needed]
-
-## More Information [optional]
-
-[More Information Needed]
-
-## Model Card Authors [optional]
-
-[More Information Needed]
-
-## Model Card Contact
-
-[More Information Needed]
 ### Framework versions
 
 - PEFT 0.22.0
+- Transformers 5.24.1

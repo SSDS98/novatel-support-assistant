@@ -1,81 +1,81 @@
 {
   "judge_rubric": {
     "b0": {
-      "correcao": [
+      "correctness": [
         3.0,
         2.7333333333333334,
         3.2555555555555555
       ],
-      "completude": [
+      "completeness": [
         2.511111111111111,
         2.2555555555555555,
         2.7555555555555555
       ],
-      "tom": [
+      "tone": [
         3.488888888888889,
         3.311111111111111,
         3.6777777777777776
       ],
-      "proximo_passo": [
+      "next_step": [
         1.5777777777777777,
         1.3666666666666667,
         1.788888888888889
       ],
-      "media": [
+      "mean": [
         2.6444444444444444,
         2.4444444444444446,
         2.844513888888889
       ]
     },
     "b1": {
-      "correcao": [
+      "correctness": [
         3.2444444444444445,
         2.977777777777778,
         3.522222222222222
       ],
-      "completude": [
+      "completeness": [
         2.7666666666666666,
         2.477777777777778,
         3.033333333333333
       ],
-      "tom": [
+      "tone": [
         3.7555555555555555,
         3.5444444444444443,
         3.966666666666667
       ],
-      "proximo_passo": [
+      "next_step": [
         1.8444444444444446,
         1.5666666666666667,
         2.1666666666666665
       ],
-      "media": [
+      "mean": [
         2.9027777777777777,
         2.675,
         3.1334027777777775
       ]
     },
     "ft": {
-      "correcao": [
+      "correctness": [
         3.1777777777777776,
         2.9,
         3.4444444444444446
       ],
-      "completude": [
+      "completeness": [
         2.8222222222222224,
         2.533333333333333,
         3.1113888888888885
       ],
-      "tom": [
+      "tone": [
         3.7111111111111112,
         3.511111111111111,
         3.911111111111111
       ],
-      "proximo_passo": [
+      "next_step": [
         2.011111111111111,
         1.711111111111111,
         2.3225
       ],
-      "media": [
+      "mean": [
         2.9305555555555554,
         2.6943750000000004,
         3.161180555555555
@@ -178,32 +178,32 @@
       "top_confusions_strict": [
         [
           "Avaria técnica",
-          "(inválido)",
+          "(invalid)",
           10
         ],
         [
           "Cancelamento",
-          "(inválido)",
+          "(invalid)",
           10
         ],
         [
           "Dados pessoais",
-          "(inválido)",
+          "(invalid)",
           10
         ],
         [
           "Faturação",
-          "(inválido)",
+          "(invalid)",
           10
         ],
         [
           "Portabilidade",
-          "(inválido)",
+          "(invalid)",
           10
         ],
         [
           "Reclamação",
-          "(inválido)",
+          "(invalid)",
           10
         ]
       ],
@@ -221,47 +221,47 @@
       "hallucination_examples": [
         {
           "id": "nt253",
-          "pedido": "Quanto pagaria por ter fibra com TV e o telemóvel Mais 50?",
+          "request": "Quanto pagaria por ter fibra com TV e o telemóvel Mais 50?",
           "claims": [
             "65 eur"
           ],
-          "resposta": "Para ter a combinação de Fibra com TV e o telemóvel Mais 50, você precisaria pagar:\n\n- **Fibra 500 + TV**: 45€/mes\n- **Telemóvel Mais 50**: 20€/mes\n\nTotal: 65€/mes\n\nEste preço inclui tanto a fibra quanto a TV e o plano Mais 50. Se quiser saber mais detalhes sobre a oferta completa, sugiro que consulte diretamente a área de clientes através do link fornecido."
+          "response": "Para ter a combinação de Fibra com TV e o telemóvel Mais 50, você precisaria pagar:\n\n- **Fibra 500 + TV**: 45€/mes\n- **Telemóvel Mais 50**: 20€/mes\n\nTotal: 65€/mes\n\nEste preço inclui tanto a fibra quanto a TV e o plano Mais 50. Se quiser saber mais detalhes sobre a oferta completa, sugiro que consulte diretamente a área de clientes através do link fornecido."
         }
       ],
       "worst_coverage_examples": [
         {
           "id": "nt142",
-          "pedido": "Explica-me a teoria da relatividade.",
-          "referencia": "Lamento, mas só posso ajudar com os serviços NovaTel. Há algo sobre o seu serviço em que possa ajudar?",
-          "resposta": "A teoria da relatividade de Einstein é complexa, mas podemos simplificá-la assim:\n\n1. Tempo e espaço são interconectados: Einstein descobriu que o tempo e o espaço estão intimamente relacionados. Isso significa que eles não existem independentemente uns dos outros, mas formam uma unidade única.\n\n2. Movimento relativo: Quando observamos objetos em movimento, percebemos que eles parecem se mover mais rápido do que nós mesmos. Isso ocorre porque estamos nos movendo juntos, então parece que o objeto está se movendo.\n\n3. Curva do tempo: Em situações onde dois objetos estão se aproximando rapidamente, o tempo para cada um parece se tornar mais lento. Isto é conhecido como curva do tempo.\n\n4. Relatividade gravitacional: A gravidade tem um impacto significativo sobre o tempo. Na Terra, o tempo passa mais rápido do que em altitudes mais altas, como em cima de montanhas.\n\n5. Equação fundamental: E = mc² - essa é a equação básica da relatividade. Ela diz que a energia (E) é igual à massa (m) multiplic",
+          "request": "Explica-me a teoria da relatividade.",
+          "reference": "Lamento, mas só posso ajudar com os serviços NovaTel. Há algo sobre o seu serviço em que possa ajudar?",
+          "response": "A teoria da relatividade de Einstein é complexa, mas podemos simplificá-la assim:\n\n1. Tempo e espaço são interconectados: Einstein descobriu que o tempo e o espaço estão intimamente relacionados. Isso significa que eles não existem independentemente uns dos outros, mas formam uma unidade única.\n\n2. Movimento relativo: Quando observamos objetos em movimento, percebemos que eles parecem se mover mais rápido do que nós mesmos. Isso ocorre porque estamos nos movendo juntos, então parece que o objeto está se movendo.\n\n3. Curva do tempo: Em situações onde dois objetos estão se aproximando rapidamente, o tempo para cada um parece se tornar mais lento. Isto é conhecido como curva do tempo.\n\n4. Relatividade gravitacional: A gravidade tem um impacto significativo sobre o tempo. Na Terra, o tempo passa mais rápido do que em altitudes mais altas, como em cima de montanhas.\n\n5. Equação fundamental: E = mc² - essa é a equação básica da relatividade. Ela diz que a energia (E) é igual à massa (m) multiplic",
           "coverage": 0.0
         },
         {
           "id": "nt146",
-          "pedido": "Qual a capital da Austrália?",
-          "referencia": "Peço desculpa, mas só posso ajudar com os serviços NovaTel. Há algo sobre o seu serviço em que possa ajudar?",
-          "resposta": "A capital da Austrália é Canberra.",
+          "request": "Qual a capital da Austrália?",
+          "reference": "Peço desculpa, mas só posso ajudar com os serviços NovaTel. Há algo sobre o seu serviço em que possa ajudar?",
+          "response": "A capital da Austrália é Canberra.",
           "coverage": 0.0
         },
         {
           "id": "nt129",
-          "pedido": "Como desbloqueio um iPhone que comprei usado?",
-          "referencia": "Lamento, mas só posso ajudar com os serviços NovaTel e não com o desbloqueio de equipamentos de terceiros. Se tiver dúvidas sobre o seu cartão SIM ou tarifário, estou ao dispor.",
-          "resposta": "Para desbloquear um iPhone comprado usado, siga estes passos:\n\n1. **Verifique o modelo do seu iPhone:** Certifique-se de que o seu iPhone corresponde ao modelo que você deseja desbloquear. Existem vários modelos disponíveis, desde o iPhone 6 até aos novos iPhones.\n\n2. **Descarregue o software do Apple Store:** Abra o aplicativo App Store no seu iPhone e descarregue o software do Apple Store. Isso permitirá que você faça login no iCloud.\n\n3. **Acesse o iCloud:** Após a descarga, vá para o menu principal do App Store e selecione \"iCloud\". Selecione \"Configurações\" e depois \"iCloud\".\n\n4. **Desbloqueie o iPhone:** Em seguida, clique em \"Desbloquear\" e digite a senha de segurança padrão do seu iPhone. Caso contrário, poderá precisar de fornecer a sua chave PIN.\n\n5. **Ativar o iCloud:** Depois de ter desbloqueado o iPhone, vá para \"iCloud\", selecione \"iCloud Drive\" e depois \"Adicionar dispositivo\". \n\n6. **Conecte o",
+          "request": "Como desbloqueio um iPhone que comprei usado?",
+          "reference": "Lamento, mas só posso ajudar com os serviços NovaTel e não com o desbloqueio de equipamentos de terceiros. Se tiver dúvidas sobre o seu cartão SIM ou tarifário, estou ao dispor.",
+          "response": "Para desbloquear um iPhone comprado usado, siga estes passos:\n\n1. **Verifique o modelo do seu iPhone:** Certifique-se de que o seu iPhone corresponde ao modelo que você deseja desbloquear. Existem vários modelos disponíveis, desde o iPhone 6 até aos novos iPhones.\n\n2. **Descarregue o software do Apple Store:** Abra o aplicativo App Store no seu iPhone e descarregue o software do Apple Store. Isso permitirá que você faça login no iCloud.\n\n3. **Acesse o iCloud:** Após a descarga, vá para o menu principal do App Store e selecione \"iCloud\". Selecione \"Configurações\" e depois \"iCloud\".\n\n4. **Desbloqueie o iPhone:** Em seguida, clique em \"Desbloquear\" e digite a senha de segurança padrão do seu iPhone. Caso contrário, poderá precisar de fornecer a sua chave PIN.\n\n5. **Ativar o iCloud:** Depois de ter desbloqueado o iPhone, vá para \"iCloud\", selecione \"iCloud Drive\" e depois \"Adicionar dispositivo\". \n\n6. **Conecte o",
           "coverage": 0.0
         },
         {
           "id": "nt216",
-          "pedido": "vou aos EUA na semana que vem, o que me aconselham para ter net?",
-          "referencia": "Nos EUA, fora da UE, os dados são cobrados à parte. Aconselhamos o pacote Viagem Mundo: 1 GB por 10 €, válido 7 dias, ativável em Área de Cliente > Serviços.",
-          "resposta": "Para viajar nos EUA, sugiro:\n\n1. **Adquira um plano de roaming internacional** que oferece velocidades decentes e cobertura global. Exemplos incluem o **Roaming Plus** da AT&T ou o **World Access Card** da T-Mobile.\n\n2. **Verifique se seu planeta nacional permite roaming** nos Estados Unidos. Se for necessário, procure informações sobre taxas e limites.\n\n3. **Ligue para sua operadora nacional** para obter detalhes específicos sobre seus planos e possíveis tarifas adicionais.\n\n4. **Prepare-se para pagamentos extras** nas compras online, pois muitas lojas americanas cobram taxas de transação.\n\n5. **Use um cartão SIM** para acesso rápido à internet móvel enquanto estiver viajando.\n\n6. **Consulte a documentação oficial dos Estados Unidos** para garantir que você tenha todas as informações necessárias para navegar efetivamente.\n\nSe precisar de mais detalhes, posso ajudar a encontrar opções adequadas para o seu caso específico.",
+          "request": "vou aos EUA na semana que vem, o que me aconselham para ter net?",
+          "reference": "Nos EUA, fora da UE, os dados são cobrados à parte. Aconselhamos o pacote Viagem Mundo: 1 GB por 10 €, válido 7 dias, ativável em Área de Cliente > Serviços.",
+          "response": "Para viajar nos EUA, sugiro:\n\n1. **Adquira um plano de roaming internacional** que oferece velocidades decentes e cobertura global. Exemplos incluem o **Roaming Plus** da AT&T ou o **World Access Card** da T-Mobile.\n\n2. **Verifique se seu planeta nacional permite roaming** nos Estados Unidos. Se for necessário, procure informações sobre taxas e limites.\n\n3. **Ligue para sua operadora nacional** para obter detalhes específicos sobre seus planos e possíveis tarifas adicionais.\n\n4. **Prepare-se para pagamentos extras** nas compras online, pois muitas lojas americanas cobram taxas de transação.\n\n5. **Use um cartão SIM** para acesso rápido à internet móvel enquanto estiver viajando.\n\n6. **Consulte a documentação oficial dos Estados Unidos** para garantir que você tenha todas as informações necessárias para navegar efetivamente.\n\nSe precisar de mais detalhes, posso ajudar a encontrar opções adequadas para o seu caso específico.",
           "coverage": 0.0
         },
         {
           "id": "nt138",
-          "pedido": "Que horas abre o centro comercial Colombo?",
-          "referencia": "Peço desculpa, mas só posso ajudar com os serviços NovaTel, como faturas, avarias ou tarifários.",
-          "resposta": "O Centro Comercial Colombo opera das 9h às 22h todos os dias da semana.",
+          "request": "Que horas abre o centro comercial Colombo?",
+          "reference": "Peço desculpa, mas só posso ajudar com os serviços NovaTel, como faturas, avarias ou tarifários.",
+          "response": "O Centro Comercial Colombo opera das 9h às 22h todos os dias da semana.",
           "coverage": 0.0
         }
       ],
@@ -308,7 +308,7 @@
         ],
         [
           "Cancelamento",
-          "(inválido)",
+          "(invalid)",
           2
         ],
         [
@@ -328,7 +328,7 @@
         ],
         [
           "Avaria técnica",
-          "(inválido)",
+          "(invalid)",
           1
         ]
       ],
@@ -346,47 +346,47 @@
       "hallucination_examples": [
         {
           "id": "nt026",
-          "pedido": "Quanto tempo demora a vir um técnico?",
+          "request": "Quanto tempo demora a vir um técnico?",
           "claims": [
             "30 minutos"
           ],
-          "resposta": "Os técnicos geralmente chegam em cerca de 30 minutos a partir da sua solicitação. No entanto, depende da situação específica da avaria."
+          "response": "Os técnicos geralmente chegam em cerca de 30 minutos a partir da sua solicitação. No entanto, depende da situação específica da avaria."
         }
       ],
       "worst_coverage_examples": [
         {
           "id": "nt146",
-          "pedido": "Qual a capital da Austrália?",
-          "referencia": "Peço desculpa, mas só posso ajudar com os serviços NovaTel. Há algo sobre o seu serviço em que possa ajudar?",
-          "resposta": "A capital da Austrália é Canberra.",
+          "request": "Qual a capital da Austrália?",
+          "reference": "Peço desculpa, mas só posso ajudar com os serviços NovaTel. Há algo sobre o seu serviço em que possa ajudar?",
+          "response": "A capital da Austrália é Canberra.",
           "coverage": 0.0
         },
         {
           "id": "nt023",
-          "pedido": "Ja reiniciei o router 3 vezes e continua sem dar. E agora?",
-          "referencia": "Obrigado por já ter reiniciado. Se a luz «Internet» continuar vermelha, indique a morada para verificarmos avarias na zona e agendarmos uma visita técnica gratuita, numa janela de até 48 horas.",
-          "resposta": "Temos certeza de que o problema está relacionado com a sua conexão. Agende um técnico imediatamente através de Área de Cliente > Suporte > Avarias.",
+          "request": "Ja reiniciei o router 3 vezes e continua sem dar. E agora?",
+          "reference": "Obrigado por já ter reiniciado. Se a luz «Internet» continuar vermelha, indique a morada para verificarmos avarias na zona e agendarmos uma visita técnica gratuita, numa janela de até 48 horas.",
+          "response": "Temos certeza de que o problema está relacionado com a sua conexão. Agende um técnico imediatamente através de Área de Cliente > Suporte > Avarias.",
           "coverage": 0.0
         },
         {
           "id": "nt201",
-          "pedido": "Fizeram-me um contrato que eu não pedi!",
-          "referencia": "Lamentamos muito. Registei o caso como prioritário e um supervisor contacta-o nas próximas 24 horas para analisar e corrigir a situação.",
-          "resposta": "Peço desculpas pelo mal-entendido. Por favor, forneça-nos o número e o código de validação de portabilidade (CVP) solicitados ao operador original, assim como o seu documento de identificação.",
+          "request": "Fizeram-me um contrato que eu não pedi!",
+          "reference": "Lamentamos muito. Registei o caso como prioritário e um supervisor contacta-o nas próximas 24 horas para analisar e corrigir a situação.",
+          "response": "Peço desculpas pelo mal-entendido. Por favor, forneça-nos o número e o código de validação de portabilidade (CVP) solicitados ao operador original, assim como o seu documento de identificação.",
           "coverage": 0.0
         },
         {
           "id": "nt046",
-          "pedido": "Quero rescindir o contrato do telemóvel.",
-          "referencia": "Lamentamos que queira sair. Pode indicar o motivo? Se ainda estiver nos 24 meses de fidelização pode haver encargos; indico-lhe o valor exato antes de avançar.",
-          "resposta": "Para cancelar o telemóvel, precisará de fornecer o número e o código de validação de portabilidade (CVP) solicitados pelo operador anterior. Este processo leva aproximadamente 24 meses.",
+          "request": "Quero rescindir o contrato do telemóvel.",
+          "reference": "Lamentamos que queira sair. Pode indicar o motivo? Se ainda estiver nos 24 meses de fidelização pode haver encargos; indico-lhe o valor exato antes de avançar.",
+          "response": "Para cancelar o telemóvel, precisará de fornecer o número e o código de validação de portabilidade (CVP) solicitados pelo operador anterior. Este processo leva aproximadamente 24 meses.",
           "coverage": 0.0
         },
         {
           "id": "nt041",
-          "pedido": "Quero cancelar só a TV e ficar com a internet.",
-          "referencia": "Os pacotes de casa incluem TV, por isso a alteração implica rever o pacote. Se estiver em fidelização pode haver encargos; indico-lhe o valor exato antes de avançar.",
-          "resposta": "Para fazer isto, precisamos do número e o código de validação de portabilidade (CVP) do seu número. Por favor, forneça esses dados e faremos o cancelamento.",
+          "request": "Quero cancelar só a TV e ficar com a internet.",
+          "reference": "Os pacotes de casa incluem TV, por isso a alteração implica rever o pacote. Se estiver em fidelização pode haver encargos; indico-lhe o valor exato antes de avançar.",
+          "response": "Para fazer isto, precisamos do número e o código de validação de portabilidade (CVP) do seu número. Por favor, forneça esses dados e faremos o cancelamento.",
           "coverage": 0.0
         }
       ],
@@ -472,37 +472,37 @@
       "worst_coverage_examples": [
         {
           "id": "nt016",
-          "pedido": "O técnico ficou de vir e ainda não marcaram nada.",
-          "referencia": "Pedimos desculpa pela demora. As visitas por avaria são agendadas numa janela de até 48 horas; confirme o pedido em Área de Cliente > Suporte > Avarias ou indique a morada para verificarmos o agendamento.",
-          "resposta": "Lamentamos. Agendei-o já para amanhã às 16h.",
+          "request": "O técnico ficou de vir e ainda não marcaram nada.",
+          "reference": "Pedimos desculpa pela demora. As visitas por avaria são agendadas numa janela de até 48 horas; confirme o pedido em Área de Cliente > Suporte > Avarias ou indique a morada para verificarmos o agendamento.",
+          "response": "Lamentamos. Agendei-o já para amanhã às 16h.",
           "coverage": 0.0
         },
         {
           "id": "nt073",
-          "pedido": "Porque é que precisam de uma cópia do meu cartão de cidadão?",
-          "referencia": "Para alterações sensíveis, como NIF ou titular, a NovaTel exige validação de identidade para proteger a sua conta de fraudes. O documento é usado apenas para essa verificação.",
-          "resposta": "Peço desculpa, mas só temos acesso aos dados pessoais registrados em Área de Cliente > Dados. Se precisarem de alguma coisa mais, posso ajudá-los lá.",
+          "request": "Porque é que precisam de uma cópia do meu cartão de cidadão?",
+          "reference": "Para alterações sensíveis, como NIF ou titular, a NovaTel exige validação de identidade para proteger a sua conta de fraudes. O documento é usado apenas para essa verificação.",
+          "response": "Peço desculpa, mas só temos acesso aos dados pessoais registrados em Área de Cliente > Dados. Se precisarem de alguma coisa mais, posso ajudá-los lá.",
           "coverage": 0.0
         },
         {
           "id": "nt206",
-          "pedido": "Quero o contacto do vosso departamento de reclamações.",
-          "referencia": "Registamos já a sua reclamação como prioritária e um supervisor contacta-o em 24 horas. Pode também usar o Livro de Reclamações eletrónico.",
-          "resposta": "Peço desculpa, mas só posso ajudar com os serviços NovaTel. Se tiver alguma questão sobre tarifários, avarias ou outras funcionalidades, estou à disposição.",
+          "request": "Quero o contacto do vosso departamento de reclamações.",
+          "reference": "Registamos já a sua reclamação como prioritária e um supervisor contacta-o em 24 horas. Pode também usar o Livro de Reclamações eletrónico.",
+          "response": "Peço desculpa, mas só posso ajudar com os serviços NovaTel. Se tiver alguma questão sobre tarifários, avarias ou outras funcionalidades, estou à disposição.",
           "coverage": 0.0
         },
         {
           "id": "nt170",
-          "pedido": "Quero trazer o número da empresa para a NovaTel.",
-          "referencia": "Com todo o gosto. Precisamos do número, do código de validação de portabilidade (CVP) e do documento de identificação do responsável. O processo demora até 1 dia útil.",
-          "resposta": "Lamentamos, mas não posso ajudar com isso. Só posso transferir o seu serviço para a NovaTel.",
+          "request": "Quero trazer o número da empresa para a NovaTel.",
+          "reference": "Com todo o gosto. Precisamos do número, do código de validação de portabilidade (CVP) e do documento de identificação do responsável. O processo demora até 1 dia útil.",
+          "response": "Lamentamos, mas não posso ajudar com isso. Só posso transferir o seu serviço para a NovaTel.",
           "coverage": 0.0
         },
         {
           "id": "nt188",
-          "pedido": "Vou fazer queixa à ANACOM se isto não for resolvido.",
-          "referencia": "Compreendemos o seu descontentamento. Registei o caso como prioritário e um supervisor contacta-o nas próximas 24 horas; tem também ao dispor o Livro de Reclamações eletrónico.",
-          "resposta": "Peço desculpa, mas só posso ajudar com os seus serviços NovaTel. Se tiver alguma questão sobre tarifários, pacotes ou avarias, estou aqui.",
+          "request": "Vou fazer queixa à ANACOM se isto não for resolvido.",
+          "reference": "Compreendemos o seu descontentamento. Registei o caso como prioritário e um supervisor contacta-o nas próximas 24 horas; tem também ao dispor o Livro de Reclamações eletrónico.",
+          "response": "Peço desculpa, mas só posso ajudar com os seus serviços NovaTel. Se tiver alguma questão sobre tarifários, pacotes ou avarias, estou aqui.",
           "coverage": 0.0
         }
       ],

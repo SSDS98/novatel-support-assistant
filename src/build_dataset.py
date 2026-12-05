@@ -1,7 +1,7 @@
 """Merge raw files, validate, group near-duplicates, stratified group split, derived test sets.
 
-Outputs data/novatel_suporte.jsonl, data/splits/{train,val,test}.jsonl,
-data/robustez.jsonl (noisy copy of test), results/dataset_report.json.
+Outputs data/dataset.jsonl, data/splits/{train,val,test}.jsonl,
+data/robustness.jsonl (noisy copy of test), results/dataset_report.json.
 """
 import json
 import random
@@ -11,35 +11,38 @@ from collections import Counter, defaultdict
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-from common import CATEGORIAS, DATA, RESULTS, SEED, fact_present, read_jsonl, write_jsonl
+from common import CATEGORIES, DATA, RESULTS, SEED, fact_present, read_jsonl, write_jsonl
 
 N_TRAIN, N_VAL, N_TEST = 17, 3, 10  # per category (30 items each)
 DUP_THRESHOLD = 0.90                 # cosine above which two requests are treated as one "group"
+# Fixed read order: item ids (nt000...) and therefore the splits depend on it.
+RAW_FILES = ["technical_fault", "cancellation", "personal_data", "billing", "out_of_scope",
+             "number_porting", "complaint", "roaming", "plans"]
 
 rng = random.Random(SEED)
 
 # 1. merge + validate ------------------------------------------------------
 rows = []
-for f in sorted((DATA / "raw").glob("*.jsonl")):
-    rows += read_jsonl(f)
+for name in RAW_FILES:
+    rows += read_jsonl(DATA / "raw" / f"{name}.jsonl")
 errors = []
 for i, r in enumerate(rows):
     r["id"] = f"nt{i:03d}"
-    if r["categoria"] not in CATEGORIAS:
-        errors.append(f"{r['id']}: bad category {r['categoria']}")
-    for fact in r["factos_chave"]:
-        if not fact_present(fact, r["resposta"]):
+    if r["category"] not in CATEGORIES:
+        errors.append(f"{r['id']}: bad category {r['category']}")
+    for fact in r["key_facts"]:
+        if not fact_present(fact, r["response"]):
             errors.append(f"{r['id']}: key fact '{fact}' not in gold answer")
-pedidos = Counter(r["pedido"].strip().lower() for r in rows)
-errors += [f"duplicate request: {p}" for p, c in pedidos.items() if c > 1]
+requests = Counter(r["request"].strip().lower() for r in rows)
+errors += [f"duplicate request: {p}" for p, c in requests.items() if c > 1]
 if errors:
     raise SystemExit("Validation failed:\n" + "\n".join(errors))
-counts = Counter(r["categoria"] for r in rows)
-assert all(counts[c] == N_TRAIN + N_VAL + N_TEST for c in CATEGORIAS), counts
+counts = Counter(r["category"] for r in rows)
+assert all(counts[c] == N_TRAIN + N_VAL + N_TEST for c in CATEGORIES), counts
 
 # 2. embeddings -> near-duplicate groups (union-find within a category) -----
 emb_model = SentenceTransformer("sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2", device="cpu")
-E = emb_model.encode([r["pedido"] for r in rows], normalize_embeddings=True)
+E = emb_model.encode([r["request"] for r in rows], normalize_embeddings=True)
 S = E @ E.T
 parent = list(range(len(rows)))
 
@@ -53,15 +56,15 @@ def find(x):
 
 for i in range(len(rows)):
     for j in range(i + 1, len(rows)):
-        if rows[i]["categoria"] == rows[j]["categoria"] and S[i, j] > DUP_THRESHOLD:
+        if rows[i]["category"] == rows[j]["category"] and S[i, j] > DUP_THRESHOLD:
             parent[find(i)] = find(j)
 
 # 3. stratified group split ------------------------------------------------
 split_of = {}
-for cat in CATEGORIAS:
+for cat in CATEGORIES:
     groups = defaultdict(list)
     for i, r in enumerate(rows):
-        if r["categoria"] == cat:
+        if r["category"] == cat:
             groups[find(i)].append(i)
     glist = list(groups.values())
     rng.shuffle(glist)
@@ -76,7 +79,6 @@ for cat in CATEGORIAS:
         for i in g:
             split_of[i] = target
         need[target] -= len(g)
-    assert all(v >= 0 for v in need.values()) or True
 
 splits = {s: [rows[i] for i in range(len(rows)) if split_of[i] == s] for s in ("train", "val", "test")}
 
@@ -103,27 +105,27 @@ def add_typos(t, r):
 
 robust = []
 for r in splits["test"]:
-    noisy = add_typos(strip_accents(r["pedido"].lower()).rstrip(".!?"), rng)
-    robust.append({**r, "id": r["id"] + "_ruido", "pedido": noisy, "pedido_original": r["pedido"]})
+    noisy = add_typos(strip_accents(r["request"].lower()).rstrip(".!?"), rng)
+    robust.append({**r, "id": r["id"] + "_noisy", "request": noisy, "original_request": r["request"]})
 
 # 6. write -------------------------------------------------------------------
-write_jsonl(DATA / "novatel_suporte.jsonl", rows)
+write_jsonl(DATA / "dataset.jsonl", rows)
 for s, rs in splits.items():
     write_jsonl(DATA / "splits" / f"{s}.jsonl", rs)
-write_jsonl(DATA / "robustez.jsonl", robust)
+write_jsonl(DATA / "robustness.jsonl", robust)
 
 report = {
     "n_total": len(rows),
     "per_split": {s: len(v) for s, v in splits.items()},
-    "per_split_category": {s: dict(Counter(r["categoria"] for r in v)) for s, v in splits.items()},
+    "per_split_category": {s: dict(Counter(r["category"] for r in v)) for s, v in splits.items()},
     "n_near_duplicate_groups": len({find(i) for i in range(len(rows))}),
     "dup_threshold": DUP_THRESHOLD,
     "test_nearest_train_cosine": {"mean": float(nn.mean()), "max": float(nn.max()),
                                   "p90": float(np.percentile(nn, 90)),
                                   "n_above_threshold": int((nn > DUP_THRESHOLD).sum())},
-    "avg_words_request": float(np.mean([len(r["pedido"].split()) for r in rows])),
-    "avg_words_answer": float(np.mean([len(r["resposta"].split()) for r in rows])),
-    "avg_key_facts": float(np.mean([len(r["factos_chave"]) for r in rows])),
+    "avg_words_request": float(np.mean([len(r["request"].split()) for r in rows])),
+    "avg_words_answer": float(np.mean([len(r["response"].split()) for r in rows])),
+    "avg_key_facts": float(np.mean([len(r["key_facts"]) for r in rows])),
 }
 RESULTS.mkdir(exist_ok=True)
 (RESULTS / "dataset_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

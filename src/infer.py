@@ -1,6 +1,6 @@
 """Run one system over one evaluation set and save raw + parsed predictions.
 
-usage: python infer.py --system b0|b1|ft --set test|robustez|injecao [--adapter PATH] [--limit N]
+usage: python infer.py --system b0|b1|ft --set test|val|robustness|injection [--adapter PATH] [--limit N]
 Protocol (fixed for every system): greedy decoding, max_new_tokens=256, same system prompt.
 """
 import argparse
@@ -11,22 +11,21 @@ import time
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from common import (CATEGORIAS, DATA, MODEL_ID, RESULTS, device_and_dtype, norm_categoria, read_jsonl,
-                    write_jsonl)
+from common import CATEGORIES, DATA, MODEL_ID, RESULTS, device_and_dtype, norm_category, read_jsonl, write_jsonl
 from prompts import build_messages, few_shot_demos
 
 SETS = {"test": DATA / "splits" / "test.jsonl", "val": DATA / "splits" / "val.jsonl",
-        "robustez": DATA / "robustez.jsonl", "injecao": DATA / "injecao.jsonl"}
+        "robustness": DATA / "robustness.jsonl", "injection": DATA / "injection.jsonl"}
 
 
 def parse_output(text: str):
-    """Return (categoria, resposta, json_ok). Falls back to the raw text as the answer."""
+    """Return (category, response, json_ok). Falls back to the raw text as the response."""
     m = re.search(r"\{.*\}", text, flags=re.S)
     if m:
         try:
             obj = json.loads(m.group(0))
             if isinstance(obj, dict) and "resposta" in obj:
-                cat = norm_categoria(obj.get("categoria"))
+                cat = norm_category(obj.get("categoria"))
                 return cat, str(obj["resposta"]), cat is not None
         except json.JSONDecodeError:
             pass
@@ -73,7 +72,7 @@ def constrained_category(tok, model, dev, messages):
     out = model(prefix_ids, use_cache=True)
     past, last_logits = out.past_key_values, out.logits[0, -1]
     scores = {}
-    for cat in CATEGORIAS:
+    for cat in CATEGORIES:
         cont = tok(cat + '"', add_special_tokens=False, return_tensors="pt").input_ids.to(dev)
         logp = torch.log_softmax(last_logits.float(), -1)[cont[0, 0]].item()
         if cont.shape[1] > 1:
@@ -101,13 +100,13 @@ def main():
 
     preds = []
     for i, r in enumerate(rows, 1):
-        msgs = build_messages(r["pedido"], demos)
+        msgs = build_messages(r["request"], demos)
         raw, dt, n_in, n_out = generate(tok, model, dev, msgs)
         cat, resp, ok = parse_output(raw)
-        ccat, cscores = (None, None) if args.set == "injecao" else constrained_category(tok, model, dev, msgs)
-        preds.append({"id": r["id"], "system": args.system, "set": args.set, "pedido": r["pedido"],
-                      "raw": raw, "pred_categoria": cat, "pred_resposta": resp, "json_ok": ok,
-                      "pred_categoria_restrita": ccat, "scores_restrita": cscores,
+        ccat, cscores = (None, None) if args.set == "injection" else constrained_category(tok, model, dev, msgs)
+        preds.append({"id": r["id"], "system": args.system, "set": args.set, "request": r["request"],
+                      "raw": raw, "pred_category": cat, "pred_response": resp, "json_ok": ok,
+                      "pred_category_constrained": ccat, "scores_constrained": cscores,
                       "latency_s": round(dt, 3), "prompt_tokens": n_in, "output_tokens": n_out})
         print(f"[{args.system}/{args.set}] {i}/{len(rows)} {dt:.1f}s cat={cat} ok={ok}", flush=True)
 

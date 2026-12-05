@@ -1,10 +1,13 @@
-# Ambiente Python (4,8 GB) — reinstalar com requirements.txt
+# Python environment (about 5 GB): recreate it from requirements.txt
 .venv/
 __pycache__/
 *.pyc
 
-# Ficheiros temporários do Excel / sistema
+# Editor, OS and Excel temporary files
 ~$*
 .ipynb_checkpoints/
 Thumbs.db
 desktop.ini
+
+# Internal planning notes (not part of the published project)
+PLANO_Proj3.md

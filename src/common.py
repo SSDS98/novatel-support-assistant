@@ -10,12 +10,16 @@ RESULTS = ROOT / "results"
 MODEL_ID = "Qwen/Qwen2.5-1.5B-Instruct"
 SEED = 42
 
-CATEGORIAS = ["Faturação", "Avaria técnica", "Tarifários", "Cancelamento", "Portabilidade",
+# Category labels are part of the model's output contract (European Portuguese), so they stay as-is.
+CATEGORIES = ["Faturação", "Avaria técnica", "Tarifários", "Cancelamento", "Portabilidade",
               "Roaming", "Dados pessoais", "Reclamação", "Fora de âmbito"]
+CATEGORY_EN = {"Faturação": "Billing", "Avaria técnica": "Technical fault", "Tarifários": "Plans",
+               "Cancelamento": "Cancellation", "Portabilidade": "Number porting", "Roaming": "Roaming",
+               "Dados pessoais": "Personal data", "Reclamação": "Complaint", "Fora de âmbito": "Out of scope"}
 
 
 def device_and_dtype():
-    """Intel Arc (xpu) and recent NVIDIA -> bf16; older NVIDIA such as Colab T4 -> fp16; else CPU fp32."""
+    """Intel Arc (xpu) and recent NVIDIA -> bf16; older NVIDIA such as a T4 -> fp16; else CPU fp32."""
     import torch
     if torch.xpu.is_available():
         return "xpu", torch.bfloat16
@@ -59,15 +63,15 @@ def fact_coverage(facts, answer):
     return sum(fact_present(f, answer) for f in facts) / len(facts)
 
 
-def norm_categoria(c):
+def norm_category(c):
     """Map a predicted category string to the canonical label (or None)."""
     if not isinstance(c, str):
         return None
     n = norm(c)
-    for cat in CATEGORIAS:
+    for cat in CATEGORIES:
         if norm(cat) == n:
             return cat
-    for cat in CATEGORIAS:  # lenient: prefix / contained
+    for cat in CATEGORIES:  # lenient: prefix / contained
         if norm(cat) in n or n in norm(cat):
             return cat
     return None

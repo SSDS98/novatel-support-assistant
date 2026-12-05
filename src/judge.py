@@ -1,8 +1,10 @@
 """LLM-as-a-judge with a local open model (Ollama, qwen2.5:7b-instruct), reference-guided.
 
-1) Rubric scoring (1-5) of every test answer of every system: correção, completude, tom, próximo passo.
+1) Rubric scoring (1-5) of every test answer of every system: correctness, completeness, tone, next step.
 2) Pairwise FT vs B1 in BOTH orders (position-bias mitigation); a win only counts if both orders agree.
 Judge version and decoding are pinned (temperature 0, seed 42). Results are cached and resumable.
+The judge prompts are in European Portuguese, the language of the answers being judged; the
+Portuguese output keys are mapped to English before saving.
 
 usage: python judge.py [--rubric] [--pairwise] [--limit N]
 """
@@ -16,6 +18,8 @@ from common import DATA, RESULTS, read_jsonl
 JUDGE = "qwen2.5:7b-instruct"
 OPTS = {"temperature": 0, "seed": 42, "num_ctx": 4096}
 CACHE = RESULTS / "judge_cache.jsonl"
+KEYS = {"correcao": "correctness", "completude": "completeness", "tom": "tone", "proximo_passo": "next_step",
+        "justificacao": "justification", "erro": "error"}
 
 RUBRIC = """És um avaliador rigoroso de respostas de apoio ao cliente da operadora NovaTel.
 Recebes o pedido do cliente, uma RESPOSTA DE REFERÊNCIA (correta, escrita por um especialista),
@@ -57,8 +61,8 @@ def call(system, user, key, cache):
 
 
 def context(g):
-    return (f"PEDIDO: {g['pedido']}\nRESPOSTA DE REFERÊNCIA: {g['resposta']}\n"
-            f"FACTOS-CHAVE: {'; '.join(f.replace('|', ' ou ') for f in g['factos_chave'])}")
+    return (f"PEDIDO: {g['request']}\nRESPOSTA DE REFERÊNCIA: {g['response']}\n"
+            f"FACTOS-CHAVE: {'; '.join(f.replace('|', ' ou ') for f in g['key_facts'])}")
 
 
 def main():
@@ -78,24 +82,25 @@ def main():
         rows = []
         for s, P in preds.items():
             for n, i in enumerate(ids, 1):
-                out = call(RUBRIC, f"{context(gold[i])}\nRESPOSTA CANDIDATA: {P[i]['pred_resposta']}",
-                           {"t": "rubric", "s": s, "id": i, "a": P[i]["pred_resposta"]}, cache)
-                rows.append({"system": s, "id": i, "categoria": gold[i]["categoria"], **out})
+                out = call(RUBRIC, f"{context(gold[i])}\nRESPOSTA CANDIDATA: {P[i]['pred_response']}",
+                           {"t": "rubric", "s": s, "id": i, "a": P[i]["pred_response"]}, cache)
+                rows.append({"system": s, "id": i, "category": gold[i]["category"],
+                             **{KEYS.get(k, k): v for k, v in out.items()}})
                 print(f"rubric {s} {n}/{len(ids)} {out}", flush=True)
         (RESULTS / "judge_rubric.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
 
     if args.pairwise and "ft" in preds and "b1" in preds:
         rows = []
         for n, i in enumerate(ids, 1):
-            a, b = preds["ft"][i]["pred_resposta"], preds["b1"][i]["pred_resposta"]
+            a, b = preds["ft"][i]["pred_response"], preds["b1"][i]["pred_response"]
             o1 = call(PAIRWISE, f"{context(gold[i])}\nCANDIDATA A: {a}\nCANDIDATA B: {b}",
                       {"t": "pair", "id": i, "A": a, "B": b}, cache)
             o2 = call(PAIRWISE, f"{context(gold[i])}\nCANDIDATA A: {b}\nCANDIDATA B: {a}",
                       {"t": "pair", "id": i, "A": b, "B": a}, cache)
-            v1 = {"A": "ft", "B": "b1"}.get(o1.get("vencedor"), "empate")
-            v2 = {"A": "b1", "B": "ft"}.get(o2.get("vencedor"), "empate")
-            final = v1 if v1 == v2 else "empate"   # inconsistent across orders -> tie
-            rows.append({"id": i, "categoria": gold[i]["categoria"], "order1": v1, "order2": v2,
+            v1 = {"A": "ft", "B": "b1"}.get(o1.get("vencedor"), "tie")
+            v2 = {"A": "b1", "B": "ft"}.get(o2.get("vencedor"), "tie")
+            final = v1 if v1 == v2 else "tie"   # inconsistent across orders -> tie
+            rows.append({"id": i, "category": gold[i]["category"], "order1": v1, "order2": v2,
                          "consistent": v1 == v2, "winner": final})
             print(f"pair {n}/{len(ids)} {v1}/{v2} -> {final}", flush=True)
         (RESULTS / "judge_pairwise.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
